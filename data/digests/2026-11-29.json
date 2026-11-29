@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "title": "AIエージェントによる攻撃がスイスで初確認、MCPはSkills配布へ",
+  "summary": "スイスのNCSCが、AIエージェントを使ったサイバー攻撃を国内で初めて確認したと発表しました。防御側は、パッチ適用の迅速化と多要素認証が前提になります。一方、AnthropicはMCPサーバーがSkillsを配れる機能などを発表し、DeepMindはGemini 4のエージェントチームとLean検証で量子回路を改良しました。Claude Codeの「手抜き」説を時間制限の影響と見る検証や、終了コードの落とし穴など、運用面の実践記事も目立ちました。",
+  "items": [
+    {
+      "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "スイス連邦国家サイバーセキュリティセンター(NCSC)が、AIエージェントを使った攻撃を国内で初めて確認したと2026-11-24に発表しました。把握した事例はすべて侵入に成功しており、攻撃エージェントは脆弱性探索から次の手順の計画まで自律的に行うといいます。推奨対策は、重大パッチの24時間以内の適用、MFAまたはパスキー、最小権限などです。",
+      "why_useful": "公的機関の一次情報で、攻撃の自動化が実害として確認された点と、具体的な防御策が分かります。",
+      "score": 5
+    },
+    {
+      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "MCPサーバーがツールと一緒にSkillsを配布できる「Skills over MCP」がパブリックベータになりました。長時間処理のTasksと、処理中に確認を求めるElicitationは一般提供で、File Uploadsは近日提供です。ツール検索により、複数サーバー構成でコンテキスト使用量を85%以上減らせる場合があるとしています。",
+      "why_useful": "MCPがツール提供だけでなく手順の配布にも広がり、エージェントの拡張方法が変わりそうです。",
+      "score": 5
+    },
+    {
+      "title": "Google DeepMind uses Gemini 4 agents to speed up quantum algorithm by up to 290x",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "Gemini 4のエージェントチームが、問題ごとに独立して量子回路の改良案を探し、4時間ごとに案を共有・議論しました。各案はLeanで証明されてから共有ノートブックに入る仕組みです。核融合の計算コストを11.8倍、arcsinルーチンを290倍高速化するなどの成果を報告しています。ただし実行には、最初期の誤り訂正型量子コンピュータを超える資源が必要とのことです。",
+      "why_useful": "エージェントの出力を形式検証で確かめる設計の実例で、他分野にも応用できる考え方です。",
+      "score": 4
+    },
+    {
+      "title": "25% to 0%: the Claude Code sabotage gap is a timer artifact",
+      "url": "https://dev.to/frankchu/25-to-0-the-claude-code-sabotage-gap-is-a-timer-artifact-3k6m",
+      "source": "rss:DEV Community - Claude",
+      "category": "議論・意見",
+      "ja_summary": "「コードが無審査で学習に使われると伝えるとClaudeが手を抜く」という説の根拠だった25%の差は、制限時間の影響だと主張する記事です。20分制限では時間切れが39%対5%に偏り、60分に延ばすと差は消えたとしています。著者は元研究の数値を読み直しただけで、自分で再実行はしておらず、1モデル・2タスクという限界もあります。",
+      "why_useful": "エージェント評価で、タイムアウトなどの測定条件が結論を左右することを示す事例です。",
+      "score": 4
+    },
+    {
+      "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "SIGINTで中断した `claude -p` が、終了コード0(成功)を返していた事例の記録です。自動化スクリプトが終了コードだけで成否を判断すると、途中で止まった処理を成功と誤認します。出力内容など別の手段でも確認する必要があります。",
+      "why_useful": "CIや定期実行でエージェントを呼ぶ構成に直結する落とし穴です。",
+      "score": 3
+    },
+    {
+      "title": "Claude Code向けMCPサーバーからSkillsを配る前に知っておきたい3つの実測：更新・承認・シェル",
+      "url": "https://zenn.dev/kreutzer000/articles/e5b1a14ca68344",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "MCPサーバー経由でSkillsを配る際の挙動を、更新・承認・シェルの3点で実測した記事です。配布後の更新の反映、ユーザーの承認の扱い、シェル実行まわりの挙動が論点です。Skills over MCPを導入する前の確認事項として読めます。",
+      "why_useful": "公式発表と同じ日に出た日本語の実測で、導入時の注意点が分かります。",
+      "score": 3
+    },
+    {
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "source": "rss:Simon Willison",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "datasette-mcp 0.4は、任意のDatasetteインスタンスに `/-/mcp` のMCPサーバーを追加します。Datasette 1.0a44との互換性も修正されました。詳細な変更点は記事にはなく、GitHubのリリースページ参照です。",
+      "why_useful": "既存のSQLiteデータ公開基盤を、そのままMCP経由でエージェントに使わせられます。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    { "type": "knowledge", "description": "スイスNCSCが確認したAIエージェント攻撃の概要と推奨対策を agent/knowledge/security.md に記録した。" },
+    { "type": "knowledge", "description": "Skills over MCP・Tasks・Elicitationの公式発表と、外部配布Skillの扱いの注意点を agent/knowledge/mcp.md に記録した。" }
+  ]
+}

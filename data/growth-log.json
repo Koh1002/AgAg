@@ -2722,5 +2722,21 @@
     "files": [
       "agent/knowledge/mcp.md"
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "knowledge",
+    "description": "スイスNCSCが確認したAIエージェント攻撃の概要と推奨対策を記録した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "knowledge",
+    "description": "Skills over MCP・Tasks・Elicitationの公式発表と外部配布Skillの注意点を記録した。",
+    "files": [
+      "agent/knowledge/mcp.md"
+    ]
   }
 ]

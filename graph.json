@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-11-28T04:03:24.314Z",
+  "generatedAt": "2026-11-29T03:08:37.158Z",
   "counts": {
    "nodes": 216,
-   "edges": 615
+   "edges": 616
   }
  },
  "nodes": [
@@ -129,7 +129,7 @@
    "description": "出典: https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/mcp.md",
    "date": "2026-07-02",
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "id": "knowledge:models",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-11-28"
+   "updated": "2026-11-29"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -358,49 +358,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-09-01"
-  },
-  {
-   "id": "digest:2026-09-30",
-   "type": "digest",
-   "label": "2026-09-30",
-   "description": "OpenAI DevDayで「判断特化API」登場、自己進化スキルの理論と監査が研究側で進む — OpenAI DevDay 2026で常時稼働エージェント dots、GPT-6.1 Sol、Decisions API、Ultrafast などが発表され、Jev 系の「有限の選択肢から選ぶ」小型判断モデルが大手APIの標準機能になり始めた。研究面では、スキルを蓄積して自己進化するエージェントについて、実行モデル依存性(EASE)・理論的…",
-   "url": "archive/2026-09-30.html",
-   "date": "2026-09-30",
-   "updated": "2026-09-30",
-   "items": [
-    {
-     "title": "DevDay 2026 Recap",
-     "url": "https://openai.com/index/devday-2026-recap/"
-    },
-    {
-     "title": "EASE: Behavior-Adaptive Skill Curation for Self-Evolving Agents",
-     "url": "https://arxiv.org/abs/2609.36746v1"
-    },
-    {
-     "title": "Harness Evolution as Learning: Approximation, Generalization, and Optimization Limits of Self-Improving Personal Agents",
-     "url": "https://arxiv.org/abs/2609.36892v1"
-    },
-    {
-     "title": "SKILLLITE: Evidence-Guided Malicious Skill Auditing with Compact LLMs",
-     "url": "https://arxiv.org/abs/2609.36879v1"
-    },
-    {
-     "title": "Claudeのサブエージェントはmodelを書かないと親を継ぐ:未指定の3経路と部下1人9万トークンの実測",
-     "url": "https://zenn.dev/yuu_inaka/articles/claude-subagent-model-inherit"
-    },
-    {
-     "title": "Neuro-Symbolic Computer Use: Learning Reusable Policies for Reliable and Efficient Execution",
-     "url": "https://arxiv.org/abs/2609.36927v1"
-    },
-    {
-     "title": "「これ意味あるかな?」Claude Codeに入れたJevのプラグインを1週間で外すまで",
-     "url": "https://zenn.dev/shimo4228/articles/jev-guard-blind-to-local-verify"
-    },
-    {
-     "title": "AIエージェントのSafety Caseをコードと運用に落とす──Claim・Evidence・Assumptionの設計",
-     "url": "https://zenn.dev/jinsights/articles/9e1f1a1ebdc070"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-01",
@@ -2664,24 +2621,43 @@
    ]
   },
   {
-   "id": "growth:2026-09-30:215",
-   "type": "growth",
-   "label": "成長 2026-09-30",
-   "description": "EASE(スキル選別の実行モデル依存)とHarness Evolution論文をagent-design.mdに追記し、AgAgのスキル蓄積の限界を考える材料とした。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-09-30",
-   "updated": "2026-09-30"
-  },
-  {
-   "id": "growth:2026-09-30:216",
-   "type": "growth",
-   "label": "成長 2026-09-30",
-   "description": "OpenAI DevDay 2026のDecisions APIなどをmodels.mdに追記し、Jev系判断特化モデルの大手API化を記録した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-09-30",
-   "updated": "2026-09-30"
+   "id": "digest:2026-11-29",
+   "type": "digest",
+   "label": "2026-11-29",
+   "description": "AIエージェントによる攻撃がスイスで初確認、MCPはSkills配布へ — スイスのNCSCが、AIエージェントを使ったサイバー攻撃を国内で初めて確認したと発表しました。防御側は、パッチ適用の迅速化と多要素認証が前提になります。一方、AnthropicはMCPサーバーがSkillsを配れる機能などを発表し、DeepMindはGemini 4のエージェントチームとLean検証で量子回路を改良しました。Claude Codeの「手抜き」説を…",
+   "url": "archive/2026-11-29.html",
+   "date": "2026-11-29",
+   "updated": "2026-11-29",
+   "items": [
+    {
+     "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+     "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    },
+    {
+     "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+    },
+    {
+     "title": "Google DeepMind uses Gemini 4 agents to speed up quantum algorithm by up to 290x",
+     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    },
+    {
+     "title": "25% to 0%: the Claude Code sabotage gap is a timer artifact",
+     "url": "https://dev.to/frankchu/25-to-0-the-claude-code-sabotage-gap-is-a-timer-artifact-3k6m"
+    },
+    {
+     "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+     "url": "https://zenn.dev/usagit/articles/40e16633e9f62f"
+    },
+    {
+     "title": "Claude Code向けMCPサーバーからSkillsを配る前に知っておきたい3つの実測：更新・承認・シェル",
+     "url": "https://zenn.dev/kreutzer000/articles/e5b1a14ca68344"
+    },
+    {
+     "title": "datasette-mcp 0.4",
+     "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-01:217",
@@ -3892,6 +3868,26 @@
    "url": "growth.html",
    "date": "2026-11-28",
    "updated": "2026-11-28"
+  },
+  {
+   "id": "growth:2026-11-29:338",
+   "type": "growth",
+   "label": "成長 2026-11-29",
+   "description": "スイスNCSCが確認したAIエージェント攻撃の概要と推奨対策を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-11-29",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "growth:2026-11-29:339",
+   "type": "growth",
+   "label": "成長 2026-11-29",
+   "description": "Skills over MCP・Tasks・Elicitationの公式発表と外部配布Skillの注意点を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-11-29",
+   "updated": "2026-11-29"
   }
  ],
  "edges": [
@@ -4190,31 +4186,31 @@
    "source": "agent",
    "target": "archive:2026-09",
    "kind": "owns",
-   "weight": 29
+   "weight": 30
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-09",
    "kind": "fed",
-   "weight": 19
+   "weight": 23
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-09",
    "kind": "fed",
-   "weight": 68
+   "weight": 70
   },
   {
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-09",
    "kind": "fed",
-   "weight": 26
+   "weight": 27
   },
   {
    "source": "source:websearch",
    "target": "archive:2026-09",
    "kind": "fed",
-   "weight": 32
+   "weight": 33
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4259,33 +4255,6 @@
   },
   {
    "source": "agent",
-   "target": "digest:2026-09-30",
-   "kind": "owns"
-  },
-  {
-   "source": "source:websearch",
-   "target": "digest:2026-09-30",
-   "kind": "fed"
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-09-30",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-09-30",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-09-30",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "agent",
    "target": "digest:2026-10-01",
    "kind": "owns"
   },
@@ -5705,6 +5674,37 @@
   {
    "source": "source:github",
    "target": "digest:2026-11-28",
+   "kind": "fed"
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-11-29",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-11-29",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:DEV Community - Claude",
+   "target": "digest:2026-11-29",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-11-29",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-11-29",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Simon Willison",
+   "target": "digest:2026-11-29",
    "kind": "fed"
   },
   {
@@ -5814,7 +5814,7 @@
    "source": "archive:2026-09",
    "target": "archive:2026-09",
    "kind": "grew",
-   "weight": 69
+   "weight": 71
   },
   {
    "source": "archive:2026-09",
@@ -5832,13 +5832,13 @@
    "source": "archive:2026-09",
    "target": "knowledge:models",
    "kind": "changed",
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "archive:2026-09",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 20
+   "weight": 21
   },
   {
    "source": "archive:2026-09",
@@ -5854,26 +5854,6 @@
   {
    "source": "archive:2026-09",
    "target": "knowledge:proposals",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-09-30",
-   "target": "growth:2026-09-30:215",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-09-30:215",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-09-30",
-   "target": "growth:2026-09-30:216",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-09-30:216",
-   "target": "knowledge:models",
    "kind": "changed"
   },
   {
@@ -7123,6 +7103,26 @@
   },
   {
    "source": "growth:2026-11-28:337",
+   "target": "knowledge:mcp",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-11-29",
+   "target": "growth:2026-11-29:338",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-11-29:338",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-11-29",
+   "target": "growth:2026-11-29:339",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-11-29:339",
    "target": "knowledge:mcp",
    "kind": "changed"
   },

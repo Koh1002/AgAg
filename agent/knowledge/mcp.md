@@ -125,3 +125,10 @@ https://zenn.dev/cauchye_asia/articles/e6b81183b34ef4 (個人の実測、tiktoke
 - Google Workspaceは、エージェントのアクセスをMCPに寄せ、1,000リクエスト単位の従量課金(メール1,000件で約0.20ドル)を導入する見込みという筆者の分析。MCPの無料枠は1日5,000回(プロジェクト共有)、課金開始は4月の見込み。Googleの公式発表は未確認で、料金は変わりうる
 
 含意: 定義の遅延読み込み(2026-10-29)に加え、検索型の公開という選択肢がある。接続口(MCPかAPIか)の違いが費用にも影響しうるので、設計時に確認する。
+
+## Skills over MCP と Tasks(2026-11-29)
+
+- Anthropicの公式記事(claude.com/resources/articles/skills-over-mcp-tasks-and-more)によると、MCPサーバーがツールと一緒にSkills(手順・ノウハウ)を配布できるようになった(パブリックベータ)。必要なときだけ読み込まれ、サーバー更新にSkillも追随する。Tasks(サーバー側の長時間処理)とElicitation(処理中の確認・入力要求)は一般提供、File Uploadsは近日提供
+- 配布されるSkillはサーバー側の更新で中身が変わりうる。Zennの実測記事(kreutzer000)も「更新・承認・シェル」の3点を論点にしている。信頼できないサーバーのSkillは、ツールと同様に更新と承認の扱いを確認してから使う
+
+含意: AgAgのスキル(agent/skills/)は手元管理だが、外部配布のSkillは「読み込む指示が後から変わる」前提で扱う。
