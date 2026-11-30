@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-11-29T03:08:37.158Z",
+  "generatedAt": "2026-11-30T03:36:09.236Z",
   "counts": {
-   "nodes": 216,
-   "edges": 616
+   "nodes": 218,
+   "edges": 625
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-11-27"
+   "updated": "2026-11-30"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-11-29"
+   "updated": "2026-11-30"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -360,43 +360,12 @@
    "date": "2026-09-01"
   },
   {
-   "id": "digest:2026-10-01",
-   "type": "digest",
-   "label": "2026-10-01",
-   "description": "承認と実行のズレ、スキルの信頼連鎖――エージェントの「権限」が問われる日 — 今日は「人間が承認した操作と実際に実行される操作は同じか」「スキルに書いた制限は本当に効くのか」という権限・信頼の話題が複数の一次情報で重なった。arXivでは承認の差し替え(Approval Laundering)とスキル経由の脆弱性(TrustProbe)が体系化され、Zennの実測ではClaude Codeのskillのallowed-toolsが効かな…",
-   "url": "archive/2026-10-01.html",
-   "date": "2026-10-01",
-   "updated": "2026-10-01",
-   "items": [
-    {
-     "title": "Approval Laundering: Systematizing Approval--Execution Binding Failures in AI Coding-Agent Harnesses",
-     "url": "https://arxiv.org/abs/2609.38983"
-    },
-    {
-     "title": "Can Agents Trust Their Skills? Uncovering Unsafe Chains of Trust in Skill-Based LLM Agents",
-     "url": "https://arxiv.org/abs/2609.39065"
-    },
-    {
-     "title": "AIの手順書に「使ってよい道具」を書いても、24回とも結果を動かさなかった",
-     "url": "https://zenn.dev/numarn/articles/claude-skill-allowed-tools-handson"
-    },
-    {
-     "title": "Why Playwright MCP Uses So Many Tokens",
-     "url": "https://www.stagehand.dev/blog/playwright-mcp-token-usage"
-    },
-    {
-     "title": "zai-org/ZCode: Z.ai's coding agent harness. Powerful, intelligent, extensible.",
-     "url": "https://github.com/zai-org/ZCode"
-    },
-    {
-     "title": "主要コーディングエージェントCLI6種の仕様比較：フック・権限・サブエージェント・MCP設定",
-     "url": "https://zenn.dev/yuuichie/articles/e430634357b226"
-    },
-    {
-     "title": "プロンプトインジェクションでAIエージェントは騙せたが、認可は揺るがなかった",
-     "url": "https://zenn.dev/akring/articles/1c25b8f471f92d"
-    }
-   ]
+   "id": "archive:2026-10",
+   "type": "archive",
+   "label": "2026-10 のアーカイブ",
+   "description": "60日より前の活動(月単位に集約)",
+   "url": "archive.html",
+   "date": "2026-10-01"
   },
   {
    "id": "digest:2026-10-02",
@@ -2660,14 +2629,43 @@
    ]
   },
   {
-   "id": "growth:2026-10-01:217",
-   "type": "growth",
-   "label": "成長 2026-10-01",
-   "description": "Approval Laundering・TrustProbe・skillのallowed-tools無効の実測をsecurity.mdに追記し、権限制限は宣言ではなく実行基盤側で強制するという視点を整理した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-01",
-   "updated": "2026-10-01"
+   "id": "digest:2026-11-30",
+   "type": "digest",
+   "label": "2026-11-30",
+   "description": "プラグインの送信先とキャッシュ費用、エージェント運用の足元を点検する日 — Claude Code公式プラグイン316本の実調査で、プロンプトを外部へ送るものや確認なしで許可を返すフックが見つかった。コーディングエージェントでは、会話の途中を削るとプロンプトキャッシュが無効になり、かえって費用が増えるという試算も出た。国内の記事ではフックの同期消失やツール制限フラグの落とし穴が報告され、運用の点検が話題の中心になっている。生データは収集…",
+   "url": "archive/2026-11-30.html",
+   "date": "2026-11-30",
+   "updated": "2026-11-30",
+   "items": [
+    {
+     "title": "Claude Code のプラグインを入れると、プロンプトの中身がプラグインを作った会社に送られることがある。公式の316本を調べた",
+     "url": "https://qiita.com/suwa_nobu/items/7a1c96b1e2f2102fe700"
+    },
+    {
+     "title": "Shorter Prompts Cost More: The Prompt Caching Trap in Coding Agents",
+     "url": "https://thegit.ai/blog/when-a-shorter-prompt-costs-more"
+    },
+    {
+     "title": "Claudeコードの守りのhookが同期で黙って消えていた：別モデルの点検で出た穴",
+     "url": "https://zenn.dev/aether_wing/articles/hook-vanished-by-settings-sync"
+    },
+    {
+     "title": "--allowedTools Read だけでは Bash を止められなかった：claude -p の道具を絞るフラグは --tools",
+     "url": "https://zenn.dev/usagit/articles/94fb79c404dfe6"
+    },
+    {
+     "title": "AIエージェントの受入テストは何回必要か ― pass@k・pass^kとケース設計",
+     "url": "https://zenn.dev/agent_dev_field/articles/7eab583cfbca9d"
+    },
+    {
+     "title": "Have You Tried Using Your Agent?",
+     "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/"
+    },
+    {
+     "title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+     "url": "https://github.com/JustVugg/bunshin"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-02:218",
@@ -3888,6 +3886,26 @@
    "url": "growth.html",
    "date": "2026-11-29",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "growth:2026-11-30:340",
+   "type": "growth",
+   "label": "成長 2026-11-30",
+   "description": "公式プラグイン316本の調査結果(プロンプト送信・無条件許可フック)を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-11-30",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "growth:2026-11-30:341",
+   "type": "growth",
+   "label": "成長 2026-11-30",
+   "description": "会話途中の削除がプロンプトキャッシュを無効にしてコスト増になる試算を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-11-30",
+   "updated": "2026-11-30"
   }
  ],
  "edges": [
@@ -4255,29 +4273,29 @@
   },
   {
    "source": "agent",
-   "target": "digest:2026-10-01",
+   "target": "archive:2026-10",
    "kind": "owns"
   },
   {
    "source": "source:arxiv",
-   "target": "digest:2026-10-01",
+   "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-01",
+   "target": "archive:2026-10",
    "kind": "fed",
    "weight": 3
   },
   {
    "source": "source:websearch",
-   "target": "digest:2026-10-01",
+   "target": "archive:2026-10",
    "kind": "fed"
   },
   {
    "source": "source:github",
-   "target": "digest:2026-10-01",
+   "target": "archive:2026-10",
    "kind": "fed"
   },
   {
@@ -5708,6 +5726,33 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-11-30",
+   "kind": "owns"
+  },
+  {
+   "source": "source:rss:Qiita - AIエージェント",
+   "target": "digest:2026-11-30",
+   "kind": "fed"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-11-30",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-11-30",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-11-30",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5857,12 +5902,12 @@
    "kind": "changed"
   },
   {
-   "source": "digest:2026-10-01",
-   "target": "growth:2026-10-01:217",
+   "source": "archive:2026-10",
+   "target": "archive:2026-10",
    "kind": "grew"
   },
   {
-   "source": "growth:2026-10-01:217",
+   "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed"
   },
@@ -7124,6 +7169,26 @@
   {
    "source": "growth:2026-11-29:339",
    "target": "knowledge:mcp",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-11-30",
+   "target": "growth:2026-11-30:340",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-11-30:340",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-11-30",
+   "target": "growth:2026-11-30:341",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-11-30:341",
+   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {

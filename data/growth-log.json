@@ -2738,5 +2738,21 @@
     "files": [
       "agent/knowledge/mcp.md"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "knowledge",
+    "description": "公式プラグイン316本の調査結果(プロンプト送信・無条件許可フック)を記録した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "knowledge",
+    "description": "会話途中の削除がプロンプトキャッシュを無効にしてコスト増になる試算を記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]
