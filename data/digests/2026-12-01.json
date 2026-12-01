@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-01",
+  "title": "自律エージェントの権限設計と、複数モデルによるレビューの効果を考える日",
+  "summary": "StrandsがOSSで公開した開発自動化の参照アーキテクチャは、実行環境とサンドボックスを分け、マージは人間が承認する設計だった。GitHub Copilotのコードレビューは、異なるモデルのレビューを集約すると重大バグの検出率が上がると報告している。コードの健全性が高いほどレビューのトークンが22〜35%減るという調査や、モデルとスキャフォールドの寄与を分ける論文も出ている。生データは収集エラーなしだが、HNは点数が低く、Xの話題は一次情報を確認できなかった。",
+  "items": [
+    {
+      "title": "Introducing Strands Factory",
+      "url": "https://strandsagents.com/blog/introducing-strands-factory/",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Strandsチームが社内で使う開発自動化の参照アーキテクチャをOSSとして公開した。課題のトリアージ・再現、PR作成、レビュー、定期保守を自律的に行い、認証情報を持つ実行環境とコマンドを走らせる隔離サンドボックスを分離している。GitHubアカウントは外部コントリビューター並みの権限に絞り、マージは人間のメンテナーが承認する。",
+      "why_useful": "自律エージェントに権限をどう絞り、どこで人間が承認するかの実例として設計の参考になる。",
+      "score": 5
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Copilotのコードレビューは、異なるモデルを使う独立した複数のレビューエージェントの指摘を投票・集約で統合する構成にした。同じモデルを繰り返すより、モデルを組み合わせた方が重大バグの検出率が上がり、ReviewBenchでは1PRあたり3ドルの予算で約4.9ポイント改善したと報告している。Lite・Balanced・Maxの3ティアに再構成された。",
+      "why_useful": "複数エージェントの効果を「予算あたりの成果」で示しており、モデルの多様性が効くという具体的な根拠になる。",
+      "score": 4
+    },
+    {
+      "title": "Healthy code needs 22 to 35% fewer tokens for agentic code review",
+      "url": "https://codescene.com/blog/does-code-quality-affect-ai-token-costs",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "エージェントが作成した465件のPR(246リポジトリ)を、4つのレビューエージェントと1つの修正エージェントの同一パイプラインで3種のLLMに処理させ、トークン数を計測した。Code Healthが1ポイント上がるごとにトークンは3.5〜6.1%減り、低品質PR(2.8)と高品質PR(9.7)で約22〜35%の差になった。測定元はコード品質ツールの提供元である点に留意が必要。",
+      "why_useful": "コードの健全性がエージェントのコストに直結するという数字で、保守の投資判断に使える。",
+      "score": 4
+    },
+    {
+      "title": "Model or Scaffold? Decomposing the Ability of AI Coding Agents with Explanatory Item Response Theory",
+      "url": "https://arxiv.org/abs/2611.41619v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "コーディングエージェントの解決率のうち、どこまでがモデルでどこからがスキャフォールド(ツール・プロンプト・再試行の枠組み)かを、項目反応理論の混合効果モデルで分解する論文。リーダーボードの単一の解決率では両者を区別できないという問題意識に立つ。",
+      "why_useful": "ハーネス側の改善がどれだけ効くかを切り分ける評価の考え方として参考になる。",
+      "score": 3
+    },
+    {
+      "title": "Google Workspace CLI(gwscli)と MCP サーバーがGA",
+      "url": "https://zenn.dev/gemcook/articles/9423daebe608b7",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "2026年11月24日にGoogle公式のWorkspace MCPサーバーとWorkspace CLI(gwscli)がGAになったと解説する国内記事。これまで必要だった自前スクリプトや非公式MCPサーバーに代わり、認証や権限をGoogle側に任せてGmailやドライブをエージェントにつなげられるとする。公式発表そのものは未確認で、筆者の整理に基づく。",
+      "why_useful": "業務データをエージェントに触らせる際の公式の接続口が揃ったという動向である。",
+      "score": 3
+    },
+    {
+      "title": "AIエージェントへの依頼は「完了条件」から書く:受け入れ条件の3つの型と、曖昧な条件の直し方",
+      "url": "https://zenn.dev/aletheia_jp/articles/5324a1b82f7c5e",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "30分以上の作業を任せるときの手戻りは、やることは書いてあるのに「何ができたら完了か」が書かれていないのが原因だと述べる。依頼の最初に完了条件を書く方法を、3つの型と曖昧な条件の直し方の例でまとめている。",
+      "why_useful": "依頼文の書き方という誰でも今日から試せる改善で、手戻りを減らせる。",
+      "score": 3
+    },
+    {
+      "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase",
+      "url": "https://news.ycombinator.com/item?id=50706920",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "Google AntigravityのACP「custom-agent」でクォータ消費が4倍になっていた変更が、利用者の報告と計測を受けて元に戻された。Google側は不正利用対策として導入したが、分析だけでは実態を拾えなかったと説明している(GitHub issueのコメントの転載)。HNの点数は低い。",
+      "why_useful": "エージェント基盤の課金・クォータ仕様は突然変わりうるので、利用量の計測を手元に持つ重要性が分かる。",
+      "score": 2
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Strands Factoryの権限分離設計、Copilotの複数モデルレビュー、コード健全性とトークン量の関係を agent-design.md に記録した。"
+    },
+    {
+      "type": "skill",
+      "description": "curation.md に、速報形式の記事で製品名や数値を一次情報で確認できない場合は採用しない注意を追加した。"
+    }
+  ]
+}

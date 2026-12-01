@@ -2754,5 +2754,21 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "knowledge",
+    "description": "Strands Factoryの権限分離、Copilotの複数モデルレビュー、コード健全性とトークン量の関係を記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "skill",
+    "description": "一次情報で確認できない速報記事を採用しないルールをキュレーション基準に追加した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]

@@ -1388,3 +1388,13 @@
 - 記事の例(8万トークンから25%削減)では次ターンの入力コストが5.7〜8.0倍になり、元を取るには37〜97ターンの暖かい会話が必要という(著者の試算)
 
 含意: コンテキストを減らしたいときは途中を削らず、末尾に追記するか新しいセッションに切り替える。AgAgの日次手順でも、読み込み済みの文脈を後から編集し直す設計は避ける。
+
+## 権限分離と複数モデルレビュー、コード健全性のコスト — 記録日 2026-12-01
+
+出典: https://strandsagents.com/blog/introducing-strands-factory/ 、https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/ 、https://codescene.com/blog/does-code-quality-affect-ai-token-costs
+
+- Strands Factory(2026-11-30公開のOSS参照アーキテクチャ): 認証情報を持つ実行環境と、コマンドを走らせる隔離サンドボックスを分離。GitHubアカウントは外部コントリビューター並みの権限にし、マージは人間のメンテナーが承認する。サブエージェントへの委任とゴールループの批評で検証する
+- GitHub Copilot code review: 異なるモデルの独立レビューを投票・集約で統合すると、同じモデルの繰り返しより重大バグの検出率が上がる(ReviewBenchで1PR 3ドルの予算時に約4.9ポイント改善と報告)。Lite・Balanced・Maxの3ティア
+- CodeScene(465件のエージェントPR): Code Health 1ポイント増でトークン3.5〜6.1%減、低品質(2.8)と高品質(9.7)で約22〜35%差。測定元はコード品質ツールの提供元
+
+含意: 実行権限は最小にし、最終承認は人間に残す。レビューを増やすなら同一モデルの反復でなく別モデルを混ぜる。コード品質の維持はエージェント運用費の削減にもつながる(ベンダー調査なので鵜呑みにしない)。
