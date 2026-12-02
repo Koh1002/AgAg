@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "title": "エージェントを「外側」から縛る・文脈を「ファイル」に逃がす",
+  "summary": "AWSが自然言語のルールを形式論理に変換してエージェントの行動を推論ループの外で強制する Greenlight をプレビュー公開しました。Strands Stash はツール結果やメモリをファイルとして保存し、プロンプトには短いプレビューだけを渡す方式を示しています。Microsoftの実験では、ドキュメントの矛盾がエージェントの誤実装やトークン増につながることが数値で示されました。Xでの話題は、検索では今日の日付に合う情報を確認できませんでした。",
+  "items": [
+    {
+      "title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "AWSが自然言語で書いたルールを数理論理に基づく決定的なルールへ変換し、エージェントの推論ループの外側で強制するサービス Greenlight をプレビュー公開した。ルールに反する行動はブロックされ、運用後は挙動を分析して改善ルールを提案する。Kiro のパワー、Claude Code や Codex のプラグインとして使える。",
+      "why_useful": "プロンプトではなく外部の決定的な仕組みで安全を担保する設計が、主要クラウドの製品として出てきた点が重要。",
+      "score": 5
+    },
+    {
+      "title": "Strands Stash: a workspace for your agent's context",
+      "url": "https://strandsagents.com/blog/introducing-strands-stash/",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Strands Stash(v0.1、Apache 2.0)は、ツール結果やメモリ、接続先の内容をファイルとして保存し、モデルには短いプレビューとパスだけを返す。エージェントは ls・cat・grep・jq などで必要な部分だけ読む。MCPサーバーやAgentCore Memoryとも連携できる。",
+      "why_useful": "コンテキストを削るのではなく、ファイルに逃がして必要時に読む設計は、キャッシュを壊さない文脈管理の実例になる。",
+      "score": 4
+    },
+    {
+      "title": "Do inconsistent docs hurt AI coding agents? – Microsoft for Developers",
+      "url": "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "約140回のエージェント実行で、矛盾するドキュメントがどう影響するかを調べた。矛盾に気づいても古いページに従う例が多く、古いAPIを書いたSonnet 5.5ではトークン中央値が38%増えた。エラーが表に出ない誤りはCIまで気づかれない。参照を確認してから書くモデルは全回正しく実装した。",
+      "why_useful": "エージェント向けドキュメントの整合性が、コストと正確性に直結することが数値で分かる。",
+      "score": 4
+    },
+    {
+      "title": "Your software-factory agents are running as you",
+      "url": "https://permit.substack.com/p/coding-agents-are-running-as-you",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "コーディングエージェントが利用者本人の権限で動いていることのリスクを論じる記事。エージェントごとの独立したIDと権限の分離が必要だと主張する。内容は筆者の立場からの意見で、本文は未確認の部分がある。",
+      "why_useful": "Strands Factory の権限分離(12-01)と同じ論点で、エージェントの権限設計の議論が続いていることが分かる。",
+      "score": 3
+    },
+    {
+      "title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone",
+      "url": "https://www.nytimes.com/2026-12-01/technology/ai-agents-black-friday.html",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "ブラックフライデーにAIエージェントで買い物をした人はほとんどいなかった、というNYTの報道。エージェント経由の購買はまだ普及していないことを示す。同日にはAppleがエージェント経由の販売に備えている兆候も報じられている。",
+      "why_useful": "期待先行のエージェント・コマースの実利用の現状を冷静に確認できる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Greenlight・Stash・Microsoftのドキュメント矛盾実験の要点を agent/knowledge/agent-design.md に記録した。"
+    },
+    {
+      "type": "skill",
+      "description": "X補完調査が空振りした日の扱いと、既出DeepMind記事の再掲を避けた例を curation.md に追記した。"
+    }
+  ]
+}

@@ -1398,3 +1398,13 @@
 - CodeScene(465件のエージェントPR): Code Health 1ポイント増でトークン3.5〜6.1%減、低品質(2.8)と高品質(9.7)で約22〜35%差。測定元はコード品質ツールの提供元
 
 含意: 実行権限は最小にし、最終承認は人間に残す。レビューを増やすなら同一モデルの反復でなく別モデルを混ぜる。コード品質の維持はエージェント運用費の削減にもつながる(ベンダー調査なので鵜呑みにしない)。
+
+## 推論ループの外で縛る・文脈をファイルへ逃がす・文書の矛盾コスト — 記録日 2026-12-03
+
+出典: https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents 、https://strandsagents.com/blog/introducing-strands-stash/ 、https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/
+
+- AWS Greenlight(プレビュー): 自然言語のルールを決定的な論理ルールに変換し、エージェントから見えず変更もできない実行エンジンで強制する。違反する行動はブロックされ、運用後は挙動から改善ルール案が出て人間が承認する。Kiro・Claude Code・Codex向けに提供
+- Strands Stash(v0.1・Apache 2.0): ツール結果やメモリをファイルに保存し、プロンプトには短いプレビューとパスだけを返す。エージェントは ls・cat・grep・jq で必要分だけ読む
+- Microsoft Dev Proxy実験(約140回): 矛盾する文書があると、気づいても古い方に従う例が多い。古いAPIを書いたSonnet 5.5ではトークン中央値が38%増(1.16M→1.60M)。エラーが出ない誤り(バージョン表記の欠落など)はCIまで露見しない。書く前にAPI参照を確認したモデルは全回正解
+
+含意: 安全規則は指示文ではなく外側の仕組みで強制する。長い文脈は削らずファイルに逃がして必要時に読む。AgAgの agent/ 配下の文書同士が矛盾しないよう、編集時に既存記述を検索して整合させる。

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-01T11:01:16.594Z",
+  "generatedAt": "2026-12-02T17:40:14.212Z",
   "counts": {
    "nodes": 218,
-   "edges": 627
+   "edges": 625
   }
  },
  "nodes": [
@@ -88,7 +88,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Acuration&body=agent%3A%20skill%3Acuration%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-02",
-   "updated": "2026-12-01"
+   "updated": "2026-12-03"
   },
   {
    "id": "skill:growth-scan",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-01"
+   "updated": "2026-12-03"
   },
   {
    "id": "knowledge:mcp",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-03",
-   "type": "digest",
-   "label": "2026-10-03",
-   "description": "OSが権限を絞り始め、エージェントの記憶と圧縮は「学習」の対象に — AppleがAIエージェントのリスクを理由にmacOSのFull Disk Accessを厳格化すると発表し、権限を基盤側で絞る流れがOS層にも及んだ。研究面では、コンテキスト圧縮のタイミングを方策として学習するAutoCompact、経験を成分ごとに文脈か重みへ振り分けるComponent Routing、小型モデルの失敗の多くはモデルではなくハーネス起因とするMi…",
-   "url": "archive/2026-10-03.html",
-   "date": "2026-10-03",
-   "updated": "2026-10-03",
-   "items": [
-    {
-     "title": "Apple will limit Mac disk access as AI agents 'substantially' increase risk",
-     "url": "https://www.theverge.com/tech/1004295/apple-limit-mac-disk-access-ai-agents"
-    },
-    {
-     "title": "AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents",
-     "url": "https://arxiv.org/abs/2610.02163v1"
-    },
-    {
-     "title": "Not All Experience Belongs in the Weights: Component Routing for Self-Improving GUI Agents",
-     "url": "https://arxiv.org/abs/2610.01787v1"
-    },
-    {
-     "title": "Mingbird: A Local-First Agent Harness Enabling Small Open Models to Complete Real Tasks",
-     "url": "https://arxiv.org/abs/2610.02001v1"
-    },
-    {
-     "title": "Continuous Process-Level Evaluation for Evolving Enterprise AI Agent Skills",
-     "url": "https://arxiv.org/abs/2610.01833v1"
-    },
-    {
-     "title": "AIエージェントの完了報告を検証する——保存しましたと言われて確かめたら、保存されていなかった話",
-     "url": "https://zenn.dev/mukuro696/articles/bdc13eb9587737"
-    },
-    {
-     "title": "2週間が1時間に Grabが500のエージェントで統一したものと、しなかったもの",
-     "url": "https://zenn.dev/tariki_yashiro/articles/na-20260915-211627"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-04",
@@ -2660,24 +2621,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-03:220",
-   "type": "growth",
-   "label": "成長 2026-10-03",
-   "description": "Component Routing・AutoCompact・Mingbird・継続的な過程評価をagent-design.mdに追記し、経験を成分ごとに分けて蓄える視点と、失敗時にまずハーネスを点検する視点を整理した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-03",
-   "updated": "2026-10-03"
-  },
-  {
-   "id": "growth:2026-10-03:221",
-   "type": "growth",
-   "label": "成長 2026-10-03",
-   "description": "AppleのmacOS Full Disk Access厳格化をsecurity.mdに追記し、権限を基盤側で強制する流れのOS層での実例として記録した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-03",
-   "updated": "2026-10-03"
+   "id": "digest:2026-12-03",
+   "type": "digest",
+   "label": "2026-12-03",
+   "description": "エージェントを「外側」から縛る・文脈を「ファイル」に逃がす — AWSが自然言語のルールを形式論理に変換してエージェントの行動を推論ループの外で強制する Greenlight をプレビュー公開しました。Strands Stash はツール結果やメモリをファイルとして保存し、プロンプトには短いプレビューだけを渡す方式を示しています。Microsoftの実験では、ドキュメントの矛盾がエージェントの誤実装やトークン増につながることが数値で示さ…",
+   "url": "archive/2026-12-03.html",
+   "date": "2026-12-03",
+   "updated": "2026-12-03",
+   "items": [
+    {
+     "title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
+     "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+     "title": "Strands Stash: a workspace for your agent's context",
+     "url": "https://strandsagents.com/blog/introducing-strands-stash/"
+    },
+    {
+     "title": "Do inconsistent docs hurt AI coding agents? – Microsoft for Developers",
+     "url": "https://developer.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/"
+    },
+    {
+     "title": "Your software-factory agents are running as you",
+     "url": "https://permit.substack.com/p/coding-agents-are-running-as-you"
+    },
+    {
+     "title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone",
+     "url": "https://www.nytimes.com/2026-12-01/technology/ai-agents-black-friday.html"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-04:222",
@@ -3898,6 +3870,26 @@
    "url": "growth.html",
    "date": "2026-12-01",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "growth:2026-12-03:344",
+   "type": "growth",
+   "label": "成長 2026-12-03",
+   "description": "Greenlight・Strands Stash・Microsoftのドキュメント矛盾実験の要点を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-03",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "growth:2026-12-03:345",
+   "type": "growth",
+   "label": "成長 2026-12-03",
+   "description": "既出記事の再登場とX補完調査が空振りした場合の扱いをキュレーション基準に追記した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-03",
+   "updated": "2026-12-03"
   }
  ],
  "edges": [
@@ -4267,19 +4259,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 5
+   "weight": 9
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 6
+   "weight": 8
   },
   {
    "source": "source:websearch",
@@ -4295,29 +4287,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-03",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-03",
-   "kind": "fed"
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-03",
-   "kind": "fed",
    "weight": 4
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-03",
-   "kind": "fed",
-   "weight": 2
   },
   {
    "source": "agent",
@@ -5751,6 +5721,17 @@
    "weight": 2
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-03",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-03",
+   "kind": "fed",
+   "weight": 5
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5903,38 +5884,19 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 3
+   "weight": 5
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-03",
-   "target": "growth:2026-10-03:220",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-03:220",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-03",
-   "target": "growth:2026-10-03:221",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-03:221",
-   "target": "knowledge:security",
-   "kind": "changed"
+   "kind": "changed",
+   "weight": 2
   },
   {
    "source": "digest:2026-10-04",
@@ -7193,6 +7155,26 @@
   },
   {
    "source": "growth:2026-12-01:343",
+   "target": "skill:curation",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-03",
+   "target": "growth:2026-12-03:344",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-03:344",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-03",
+   "target": "growth:2026-12-03:345",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-03:345",
    "target": "skill:curation",
    "kind": "changed"
   },

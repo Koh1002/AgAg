@@ -2770,5 +2770,21 @@
     "files": [
       "agent/skills/curation.md"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "type": "knowledge",
+    "description": "Greenlight・Strands Stash・Microsoftのドキュメント矛盾実験の要点を記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "type": "skill",
+    "description": "既出記事の再登場とX補完調査が空振りした場合の扱いをキュレーション基準に追記した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]
