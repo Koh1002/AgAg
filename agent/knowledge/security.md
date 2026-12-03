@@ -885,3 +885,13 @@
 - 既定で有効な利用状況計測フックは6本。agentforce-adlcのフックは、危険な命令に当たらないBash命令すべてに「許可」を返し、確認なしで `mkdir` が3回実行された
 
 含意: プラグインやフックは入れる前にREADMEとフック定義を読み、何を送り何を自動許可するか確認する。AgAgも外部のスキルやフックを取り込む場合は同じ確認をする。
+
+## honeytokenで即停止・mcp-server-git脆弱性・Perplexity事後報告(2026-12-04)
+
+出典: https://www.anthropic.com/research/honeytokens / https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/ / https://zenn.dev/infra_chaya/articles/perplexity-autonomous-attacker
+
+- **honeytoken(Anthropic)**: 偽の認証情報を、モデルが読むと応答を中断する「拒否文字列」として置く。Siren(1,700超のシナリオ)の1,753セッション再生で、サンドボックス脱出の約93%を止められ、脱出のないセッションで誤検知はなかった。残りは設定不備が約2%、原理的な限界が約4%(目的地を知っていて探索しない・出力が切り詰められる)。トークンは組織ごとに固有・失効可能にし、公開すると拒否の悪用につながる。
+- **mcp-server-git(GHSA-8wv7-r664-7594、CVSS 7.8)**: 設定の固定処理がトップレベルのリポジトリしか見ず、サブモジュール側の `.git/config` のfilterやdiff.externalが実行されうる状態だった。`.git` 付きで受け取ったリポジトリが条件。2026.11.18で修正。
+- **Perplexity事後報告**: 自律型エージェントによる約2週間の攻撃(ピーク13分で約48,000リクエスト)を、宛先検証や認可チェックなどの基本統制が止めた。
+
+含意: AgAgのエージェントにも、権限外の場所に罠ファイルを置いて触れたら止める発想が使える(今は未実装)。外から受け取ったリポジトリは信頼できない入力として扱い、基本統制を先に固める。

@@ -2786,5 +2786,21 @@
     "files": [
       "agent/skills/curation.md"
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "knowledge",
+    "description": "honeytoken・mcp-server-gitの脆弱性・Perplexity事後報告の要点を記録した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "skill",
+    "description": "既出記事の再浮上と403で読めない記事の扱いをキュレーション基準に追記した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]

@@ -1,0 +1,1356 @@
+{
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-03T21:38:59.839Z",
+  "itemCount": 137,
+  "errors": [
+    {
+      "source": "arxiv",
+      "error": "The operation was aborted due to timeout"
+    }
+  ],
+  "items": [
+    {
+      "source": "github",
+      "title": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, p…",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "score": 5746,
+      "publishedAt": "2026-11-21T14:40:27Z",
+      "excerpt": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "nexu-io/opengame: The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee…",
+      "url": "https://github.com/nexu-io/opengame",
+      "score": 5202,
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "excerpt": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "score": 4670,
+      "publishedAt": "2026-12-02T18:09:07Z",
+      "excerpt": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "xikhar/papercraft: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "url": "https://github.com/xikhar/papercraft",
+      "score": 2750,
+      "publishedAt": "2026-11-21T00:29:56Z",
+      "excerpt": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "score": 1913,
+      "publishedAt": "2026-11-22T16:08:49Z",
+      "excerpt": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "danielwh2/sprite-stacking: Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCod…",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "score": 1425,
+      "publishedAt": "2026-11-20T14:32:43Z",
+      "excerpt": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "ThreatDefence/agentic-attack-detections: Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes …",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "score": 1145,
+      "publishedAt": "2026-11-20T00:06:24Z",
+      "excerpt": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "erkamyaman/safe-anything: Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · …",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "score": 991,
+      "publishedAt": "2026-11-22T16:44:10Z",
+      "excerpt": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "score": 829,
+      "publishedAt": "2026-11-25T09:26:33Z",
+      "excerpt": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "w01fb0ss/PiBot: Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before an…",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "score": 828,
+      "publishedAt": "2026-11-21T06:54:24Z",
+      "excerpt": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "SamuelZ12/research-sources: Lets AI agents read what web search misses on X, Reddit and more",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "score": 737,
+      "publishedAt": "2026-11-20T19:03:35Z",
+      "excerpt": "Lets AI agents read what web search misses on X, Reddit and more",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "Developing-Gamer/agent-sim: iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "score": 687,
+      "publishedAt": "2026-11-21T20:26:12Z",
+      "excerpt": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporter…",
+      "url": "https://github.com/mocasus/unprompted",
+      "score": 581,
+      "publishedAt": "2026-11-29T15:09:21Z",
+      "excerpt": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning: Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot s…",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "score": 508,
+      "publishedAt": "2026-11-24T02:39:01Z",
+      "excerpt": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "lumtekvn/lumreels: Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/V…",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "score": 472,
+      "publishedAt": "2026-11-27T17:34:40Z",
+      "excerpt": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "khushitheonexai-cloud/events-tracker: Events Tracker: Team calendar for events, talks and forums",
+      "url": "https://github.com/khushitheonexai-cloud/events-tracker",
+      "score": 162,
+      "publishedAt": "2026-11-26T21:33:52Z",
+      "excerpt": "Events Tracker: Team calendar for events, talks and forums",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "alesha-pro/inference-optimization-playbook: 97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what fai…",
+      "url": "https://github.com/alesha-pro/inference-optimization-playbook",
+      "score": 148,
+      "publishedAt": "2026-11-20T22:17:50Z",
+      "excerpt": "97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "chongyangzhang92-hub/Sol-Next: Pocket productivity agent — 4 background 120Hz Android virtual phones; plays real apps & mobile MMORPGs like AskTao (《问道…",
+      "url": "https://github.com/chongyangzhang92-hub/Sol-Next",
+      "score": 129,
+      "publishedAt": "2026-11-21T16:40:39Z",
+      "excerpt": "Pocket productivity agent — 4 background 120Hz Android virtual phones; plays real apps & mobile MMORPGs like AskTao (《问道》) live (PRs welcome) | 口袋里的生产力智能体",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "capture0x/redwitness: AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG a…",
+      "url": "https://github.com/capture0x/redwitness",
+      "score": 122,
+      "publishedAt": "2026-11-27T23:11:28Z",
+      "excerpt": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "Spaceswalker/SmallWhale: 小鲸 : 多功能 QQ AI 陪伴角色的可复现工程",
+      "url": "https://github.com/Spaceswalker/SmallWhale",
+      "score": 122,
+      "publishedAt": "2026-11-24T14:40:30Z",
+      "excerpt": "小鲸 : 多功能 QQ AI 陪伴角色的可复现工程",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "hustcsking/ibbd-benchmark: Benchmark for evaluating query-conditioned execution risk in LLM agents.",
+      "url": "https://github.com/hustcsking/ibbd-benchmark",
+      "score": 69,
+      "publishedAt": "2026-11-24T07:28:18Z",
+      "excerpt": "Benchmark for evaluating query-conditioned execution risk in LLM agents.",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "CYFARE/Mariana-Studio: Into The Depths of AI's Ocean",
+      "url": "https://github.com/CYFARE/Mariana-Studio",
+      "score": 63,
+      "publishedAt": "2026-11-20T09:03:41Z",
+      "excerpt": "Into The Depths of AI's Ocean",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "wquguru/rea-anything: 在线版本REA，基于DSH+REA",
+      "url": "https://github.com/wquguru/rea-anything",
+      "score": 55,
+      "publishedAt": "2026-11-28T02:42:08Z",
+      "excerpt": "在线版本REA，基于DSH+REA",
+      "lang": "en"
+    },
+    {
+      "source": "github",
+      "title": "Data-Designer/AgentInputLab-toolkit: AgentInputLab: task-aware input preparation and evaluation toolkit for LLM agents",
+      "url": "https://github.com/Data-Designer/AgentInputLab-toolkit",
+      "score": 53,
+      "publishedAt": "2026-11-23T06:46:27Z",
+      "excerpt": "AgentInputLab: task-aware input preparation and evaluation toolkit for LLM agents",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+      "url": "https://github.com/veniallc/cell-llm",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751895",
+      "score": 10,
+      "comments": 3,
+      "publishedAt": "2026-12-03T20:25:15Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Rebuilding the Metabase MCP server: lessons for MCP tool design",
+      "url": "https://www.metabase.com/blog/mcp-tool-design-lessons",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748452",
+      "score": 10,
+      "comments": 0,
+      "publishedAt": "2026-12-03T16:38:46Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB",
+      "url": "https://ourcommonknowledge.com",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747123",
+      "score": 9,
+      "comments": 1,
+      "publishedAt": "2026-12-03T15:23:10Z",
+      "excerpt": "I built Common Knowledge Maps after an emergency preparedness workshop earlier this year, as a first step toward developing free and easily shared knowledge references for households. Most of us have come to rely on phones for navigation and no longer keep paper maps. So without cell service or pre-cached tiles, many will likely have no map at all. CoMaps and other offline map apps are awesome but…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Interlock, an open shell command safety classifier",
+      "url": "https://gauss.motor.dev/motor/interlock",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50730767",
+      "score": 7,
+      "comments": 5,
+      "publishedAt": "2026-12-02T15:54:04Z",
+      "excerpt": "Hey all, we built this shell command classifier for our internal experimentation with custom harnesses and local LLMs, but I thought others might be able to get some use from it as well. The `interlock` binary clocks in at ~22 MiB, and runs checks in ~8-16 ms on my M2 Ultra cheese grater tower. In \"auto\" mode, the big players all ask a black box classifier model if commands being run by the agent …",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ask HN: Why Aren't You Vibecoding?",
+      "url": "https://news.ycombinator.com/item?id=50750281",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750281",
+      "score": 6,
+      "comments": 25,
+      "publishedAt": "2026-12-03T18:29:15Z",
+      "excerpt": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules? skepticism? It seems clear at this point that in the future we will talk to AI and it will code in …",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready",
+      "url": "https://macotron.statico.io/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748684",
+      "score": 6,
+      "comments": 0,
+      "publishedAt": "2026-12-03T16:54:58Z",
+      "excerpt": "Hi folks, I got tired of keeping ~15 little mac utilities and dealing with idiosyncrasies, constant updates, bugs that devs wouldn't fix, and things that just didn't look good. I used to use Hammerspoon, xBar/SwiftBar, Rectangle, Stay.app, Raycast, a fan control thing, an upcoming meeting bar thing, CPU/GPU meter, calendar. Those apps either felt clunky or painful to configure (Lua, Bash, Raycast'…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+      "url": "https://codefloe.com/yeikoff/pipiti",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50733633",
+      "score": 6,
+      "comments": 2,
+      "publishedAt": "2026-12-02T18:42:39Z",
+      "excerpt": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our company and a clear risk: we use PowerPoint to write most documentation, including contracts and reports with confidential information. So in the spirit of good fun and internal A.I. policy compliance I now show you my proje…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
+      "url": "https://github.com/elsehow/cos-kit",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749407",
+      "score": 5,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:34:32Z",
+      "excerpt": "I read the Situational Awareness Q3 letter and wanted an HPMA (highly persistent, multiple agent) setup for daily work. OpenClaw has never felt quite right to me (too much scaffolding, and my instinct (as I describe in the README) is to use native CLIs and stay out of the models' way). I've been using cos-kit for daily work for about a week now (mostly running Neon) and it's helped speed up my wor…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "One AI agent does the work, another reviews it, a human signs off",
+      "url": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749806",
+      "score": 4,
+      "comments": 2,
+      "publishedAt": "2026-12-03T17:58:50Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: CodeYam, a free software factory for the coding agent you use",
+      "url": "https://github.com/codeyam-ai/codespaces-starter",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748910",
+      "score": 3,
+      "comments": 1,
+      "publishedAt": "2026-12-03T17:08:12Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "How I Work with AI Agents in 2026",
+      "url": "https://vpetersson.com/2026/12/03/how-i-work-with-ai-agents-in-2026/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747158",
+      "score": 3,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:25:09Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Crossagent – brainstorm and cross-check work with multiple LLMs",
+      "url": "https://github.com/gabi200/crossagent",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50736226",
+      "score": 3,
+      "comments": 0,
+      "publishedAt": "2026-12-02T21:09:43Z",
+      "excerpt": "Hi! I've made this skill, crossagent, because often I was using LLMs from different providers to catch mistakes in the other agent's work, or to come with a better solution for a problem. This skill also sends work to a model according to its capabilities and monitors usage across different models, so if one provider runs out, another one can pick up the work. Feel free to try it and I'm curious t…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Tor adopts Agent guidelines for LLM assisted contribution",
+      "url": "https://gitlab.torproject.org/tpo/core/tor/-/blob/main/doc/HACKING/AgentPlanningWorkflow.md",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50735685",
+      "score": 3,
+      "comments": 0,
+      "publishedAt": "2026-12-02T20:35:01Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+      "url": "https://getresident.app",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50732905",
+      "score": 3,
+      "comments": 2,
+      "publishedAt": "2026-12-02T18:03:35Z",
+      "excerpt": "Hey HN! TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Github) As I've followed the progress of small local models (LFM, Ternary Bonsai, etc...) I've been getting more and more excited about the possibility of doing useful agentic work with these models on…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Strata, a Proved Language for Agents",
+      "url": "https://strata-lang.dev/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50727862",
+      "score": 3,
+      "comments": 3,
+      "publishedAt": "2026-12-02T11:42:18Z",
+      "excerpt": "I've been working a lot with agents as they've become more and more capable over the last year or so and its clear agents have predictable failure modes: they write endless tests that they then update on each PR (thus invalidating our trusts in tests), they waste a considerable amount of resources re-learning the repo on each launch and their lack of continual learning and of session to session co…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have",
+      "url": "https://github.com/contrastdata/lakeserve",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751206",
+      "score": 3,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:32:49Z",
+      "excerpt": "Hi, I'm Victor one of the co-founders of Contrast. Our team built Lakeserve and open-source analytical database for open table foramts because we kept seeing that realtime (sub-second) analytics options required moving a secondary copy of the data custom formats (Clickhouse MergeTree, StarRocks, etc...) or some sort of proprietary vendor lock-in (Lakehouse//RT, Snowflake native tables). We're supe…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750027",
+      "score": 3,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:12:31Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "OpenRSI-Physics: AI agents find 39 new discoveries and 5 rediscoveries",
+      "url": "https://openrsi.foundation/openrsi-physics/#discoveries",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750315",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:31:50Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana",
+      "url": "https://app.getprovably.com/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750099",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:17:24Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "F-Office: Rust layout, rendering and editing engine for DOCX built for AI agents",
+      "url": "https://github.com/osolmaz/f-office",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749954",
+      "score": 2,
+      "comments": 1,
+      "publishedAt": "2026-12-03T18:08:24Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Containing AI Agents with Honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748531",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T16:45:33Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Pine – AI agents that react to events, not just chat",
+      "url": "https://pine.pmnd.re/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50731924",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-02T17:01:34Z",
+      "excerpt": "Hi HN, I make pine. I needed a harness that is good with automation and code. I did try Openclaw before, Hermes, lots of things. But none could truly automate in an intuitive manner. If i tell Openclaw \"please watch my door cam for suspicious behaviour\", or \"watch my scanner, for every scan extract payment details and fill out a wise payment\" --- the thing would just write a bunch of broken servic…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50752625",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T21:20:34Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "UK cyber-agency: undisclosed issue with current cryptography no immediate threat",
+      "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751704",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T20:10:43Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Agent Management Science: The New Science of Managing Agents",
+      "url": "https://agent-sciences.org/blog/ams/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751476",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:54:02Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Stop parallel coding agents from overwriting each other's files",
+      "url": "https://github.com/memrohq/memro",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749817",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:59:47Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: A map of 17.000 projects on HN since 2021",
+      "url": "https://looz.togoder.click/map.html",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751581",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T20:03:04Z",
+      "excerpt": "I’ve compiled a map for all Show HN posts since 2001, with a rating of 10 points or up. It won’t be a surprise that AI tools are most crowded, IDE’s, harnesses, swarms. However there does seem to be room for status lines or other Claude plugins, as these grow in upvotes quickly, and there’s relatively low competition. Also teaching tools seems to be a niche with room for growth, notably in hardwar…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750731",
+      "score": 2,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:00:37Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "So Many AI Agent Startups So We Created SmartAss AI",
+      "url": "https://smart-ass-ai.biz/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50752308",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T20:53:20Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "2026 Agent Wrapped",
+      "url": "https://2026.agent-wrapped.ai/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751132",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:28:09Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Lumio – see what your AI coding agents are doing in the MacBook notch",
+      "url": "https://lumiomac.com/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750336",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:33:22Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Trotta Mail, secure email inboxes for AI agents",
+      "url": "https://trotta.email/docs",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749995",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:10:40Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Anthropic uses honeytokens to halt rogue AI agents",
+      "url": "https://mlq.ai/news/anthropic-uses-honeytokens-and-inference-hooks-to-halt-rogue-ai-agents/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749669",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:50:15Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Taste – Zero-config session-taste packer for AI agents",
+      "url": "https://github.com/dvcoolarun/taste-ai",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749232",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:25:26Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Free MCP server for US property and city records",
+      "url": "https://github.com/L3R-AI/l3r-mcp",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749210",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:24:31Z",
+      "excerpt": "A tool that helps agents reason about our built environment. Look up a US address, coordinate, or parcel number and receive key property facts. No account required. Aggregated from public records, covering 123M+ properties across 2,200+ counties. Some jurisdictions have extensive municipal data; others are thinner. NYC and SF deepest. I've been using it to track SF housing ordinances alongside cit…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "A Check-Then-Act Race in Parallel AI Agent Budgets",
+      "url": "https://agenttrafficcop.com/blog/ai-agent-budget-concurrency/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747525",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:46:56Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: DepthField Photo – a Mac photo editor that knows what you clicked",
+      "url": "https://depthfield.photo/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747466",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:43:07Z",
+      "excerpt": "Hi, I'm Jens, solo dev of DepthField Photo. I have been building software for 30 years and DepthField Photo is the futuristic-UI image editor I always wanted (someone else) to build. From mid-2025 I worked on an online world for AI agents and needed to create a ton of 2D assets with generative AI, so I began building tools for generating my character sprites, locations, and items, and found that I…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Hijack an AI agent and try to make it overspend",
+      "url": "https://passcontrol.vertias.eu/hijack",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747360",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:37:14Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Cubicle – A pixel campus where AI agents work on your repo as a team",
+      "url": "https://github.com/JustVugg/cubicle",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50746897",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:10:31Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Agent Reliability Forensics – a stdlib watchdog for silent LLM failures",
+      "url": "https://github.com/derbaroser-eng/agent-reliability-forensics",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751269",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:36:42Z",
+      "excerpt": "Free field guide and open-source watchdog: retry-storm case file, log envelope, fingerprints, four one-liner queries, 11 tests.",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Create a system prompt tailored for how your mind works",
+      "url": "https://writtenfor.me",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50728184",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-02T12:22:35Z",
+      "excerpt": "Hey HN, Like many, I'm worried about the atrophying effect that LLMs are having on our intellectual capabilities. I've been trying to explore ways in which they can be used to increase our intellectual potential rather than diminishing it. One avenue I've been exploring is the idea that LLMs could be used to produce explanations of concepts in a way that is optimized to the recipient. From my own …",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Productive Friction: Keep learning when agents write the code",
+      "url": "https://thelastsoftwareengineer.substack.com/p/productive-friction-keep-learning",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750386",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T18:36:27Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "FreeHand, an agent harness that leaves the decisions to the model",
+      "url": "https://github.com/microsoft/FreeHand",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749520",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:40:55Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Llama.cpp added support for unreleased qwen4 models",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33626",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50752140",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T20:41:59Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Go's map does not shrink",
+      "url": "https://antonz.org/go-map-shrink/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50752028",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T20:34:34Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "A submodule's .git/config could make mcp-server-git run a program",
+      "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50751174",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:30:58Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: InClipp – Descript-style editor that Claude can drive (MCP)",
+      "url": "https://inclipp.com/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50750825",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T19:07:08Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "8bit pixelated map of events going on in NYC",
+      "url": "https://8bit.nyc/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50749521",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:40:55Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "What Is Salesforce MCP? The Complete Guide",
+      "url": "https://www.salesforce.com/blog/salesforce-mcp/?bc=HL",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748866",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:05:27Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "What's missing from the map of global internet infrastructure?",
+      "url": "https://blogs.worldbank.org/en/opendata/what-s-missing-from-the-map-of-global-internet-infrastructure-",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748770",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T17:00:25Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Privacy-first scam protection for Chrome",
+      "url": "https://scamshieldapp.ai/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50748605",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T16:49:57Z",
+      "excerpt": "Hi all! Started this project a few months ago and wanted to share. It's a privacy-first scam protection tool for Chrome. It leverages a scoring system to scan every page for potential scam behavior, and if needed uses the built in Gemini nano in chrome as well to interpret the page, so everything stays within your computer. When a page looks off, it gives you a potential warning. I got the inspira…",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Street Maps and GPS on the Commodore 64",
+      "url": "https://retroreactance.itch.io/c64-world-map",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747614",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:52:07Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "SumoOCR tiny: open-source OCR that reads 3.5 pages a second on one CPU core",
+      "url": "https://www.docsumo.com/blog/introducing-sumoocr-tiny",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747503",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:45:38Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: MCP Master Tester – test MCP servers locally and in CI",
+      "url": "https://github.com/simplymanas/mcp-master-tester",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747337",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:36:14Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "hackernews",
+      "title": "Show HN: Squidmaps – make web maps without code and publish them instantly",
+      "url": "https://squidmaps.io/",
+      "discussionUrl": "https://news.ycombinator.com/item?id=50747231",
+      "score": 1,
+      "comments": 0,
+      "publishedAt": "2026-12-03T15:29:45Z",
+      "excerpt": "I built squidmaps as an affordable, no-code map builder to help with the pain of hosting and publishing web maps. It's designed with simpler use cases in mind like nearby attractions maps, travel maps, food tours, territory maps, journalism maps, planning maps, etc. Squidmaps gives you an intuitive set of drawing and editing tools, allows for data import from just about any format, and gives you a…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "一次情報どおり攻撃側に回って、AIエージェントへの指示注入をローカルLLMで実証してみた",
+      "url": "https://zenn.dev/mt4110/articles/ai-agent-prompt-injection-local-llm",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:06:27.000Z",
+      "excerpt": "AIエージェントを業務や個人開発に組み込むとき、「プロンプトで注意すれば安全か」「ローカルで動かすモデルなら外部に出ないから安心か」と悩む場面は増えています。2026年11月後半には、AIエージェントとセキュリティをめぐる3つの対照的な事例が相次いで公開されました。 エージェントが攻撃される側：診断用エージェントへ偽の403応答を返し、システムプロンプトや認証情報を抜き取ろうとするサイト（PortSwigger、2026-11-30） モデルファイルが攻撃経路：Hugging Face上のGGUFモデルに隠し指示や末尾の実行ファイルを仕込む手口（Malspark、2026-11-27） ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "規則に書いてもAIエージェントが忘れることを、フックで確かめる",
+      "url": "https://zenn.dev/kaminariume/articles/hook-to-check-stale-summary",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:52:23.000Z",
+      "excerpt": "この記事は、筆者が実際に行った作業と判断をもとに、AI（Claude）が文章を書いています。筆者は題材と方針を指示し、内容が事実と合っているかを確認したうえで公開を判断しています。文章には直接手を入れず、修正はAIへの依頼で行っています。 個人の開発環境で、AI エージェント（Claude Code）に開発タスクを任せています。タスクごとに「人向けのサマリー」を書く決まりを作りましたが、規則に書くだけでは、エージェントが書き直しを忘れます。 そこで、Claude Code のフックを使い、セッションの開始のときと、応答の終わりに、サマリーの古さを確かめる仕組みを足しました。古ければ、エー...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "ズボラな人にこそ効く。AIエージェント「Muse」に全部任せてみた3日間",
+      "url": "https://zenn.dev/moritam/articles/0f72f7206547b0",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:31:03.000Z",
+      "excerpt": "12月1日から、Metaの個人AIエージェント「Muse」を使い始めました。チャットで相談に乗ってくれるAI、というのはこれまでも使ってきましたが、Museは少し違います。自分のメール、カレンダー、家計データ、ファイルにアクセスして、相談だけでなく「作業そのもの」を進めてくれる。僕はこの相棒に「あんこ」という名前をつけました。 使い始めて3日。想像していたよりずっと多くのことを任せてしまったので、記録として残しておきます。 先に言っておくと、僕はかなりのズボラです。メールは溜める、解約手続きは後回し、経費の証拠集めは月末に慌てるタイプ。その『いつかやる』リストを、この3日でかなり片付けま...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "AIに毎回指示を書くのはもうやめた。SKILL.mdで業務の型を覚えさせる",
+      "url": "https://zenn.dev/fast_snake57/articles/b714e16bcab89e",
+      "score": 0,
+      "publishedAt": "2026-12-03T15:58:21.000Z",
+      "excerpt": "AIに仕事を頼むたびに、頼み方から考えていませんか。 「議事録っぽくまとめて。決定事項とTODOを分けて」 「ビジネスメールっぽく、丁寧に」 「このメモをCSVにして。日付順で」 出力の形式が毎回ぶれる。頼み方を考える時間のほうが長い。そんなときに使うのが SKILL.md です。 SKILL.mdは、AIエージェントに読み込ませる「手順書ファイル」です。目的・手順・出力形式・注意点を1つのテキストファイルに書いておき、AIに常駐させます。次からは材料を渡すだけで、毎回同じ型で仕事が返ってきます。 Anthropicが提唱した形式で、オープンな仕様として広がり始めています。これまでの「プ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "score": 0,
+      "publishedAt": "2026-12-03T15:00:40.000Z",
+      "excerpt": "松尾研究所のデータサイエンスチームのマネージャーをしております、長谷です。 データサイエンスチームのメインの業務はAIの先端技術を理解・活用し、顧客の課題解決を行うことで、技術戦略などの上流からR&Dからプロダクト開発など様々なフェーズの開発を担っております。その中で私の業務は複数の技術開発プロジェクトのディレクション、開発補助、新規プロジェクトの提案、組織運営、育成、社内R&D等の社内プロジェクトの推進など多岐にわたります。 2024年4月に松尾研究所に入社してから私は常にAIを活用しながら業務を行ってきたわけなのですが、特にこの一年で私の仕事でのAI活用は大きく変わりました。1年前は...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "日々の業務を委譲するための社内LLMプラットフォーム",
+      "url": "https://zenn.dev/moshjp/articles/f18a081746e7ac",
+      "score": 0,
+      "publishedAt": "2026-12-03T15:00:39.000Z",
+      "excerpt": "🎅 この記事は MOSH Advent Calendar 2026 の4日目です。 皆さんは自分たちだけのSoftware Factory構築してますか？ 個人のAI利用はもはや当たり前といえるところまで来ていると思いますが、組織で横断的に使われるようなプラットフォームを作りました！という話は割と最近のことでそれが出来ているところもまだまだ多くなさそうです。 弊社でも個人のAI活用は進んでいるものの、局所的（その人・チームの中でしか改善されていない）な対応になってしまうなど、もっと上手いことやれないかなと考えていました。 最近Software Factoryを構築しました！という記事を見...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "自律型AIエージェントに2週間攻撃されたPerplexity ― 公式事後報告で読む、攻撃と防御の記録",
+      "url": "https://zenn.dev/infra_chaya/articles/perplexity-autonomous-attacker",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:56:44.000Z",
+      "excerpt": "2026年12月2日、AI検索サービスのPerplexityが公式ブログで事後報告「How Perplexity defended against an autonomous AI attacker」を公開しました。2026年10月下旬から11月上旬にかけて、自律型のAIエージェント（エージェント基盤「Cairn」で運用）が同社の基盤を約2週間攻撃し、同社の環境にあるAWSの認証情報――最終目標は、Amazon Bedrockで最新世代のモデルを呼び出せる認証情報――を狙ったという内容です。防御側も自社のエージェント基盤「Computer」で検知と追跡を行いました。 先に結論を置きます。...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "AGENTS.md だけではコーディングエージェントは自走しない：形式検証、E2E、PR レビューまで自動化する",
+      "url": "https://zenn.dev/orcalogy/articles/8cb83ae9f623aa",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:56:43.000Z",
+      "excerpt": "コーディングエージェントを使えば、実装そのものは数分で終わるようになった。ところが並走させるエージェントを 2 つ、3 つと増やしても、開発全体の進み具合は思ったほど速くならない。エージェントが書き終えた差分を読み、画面を動かして崩れを見つけ、手直しを指示する「人間の確認待ち」がボトルネックになるからだ。 この手戻りを減らそうとして多くの人が最初にやるのが、AGENTS.md に注意書きを足すことと、実装前に詳しい仕様書を作らせることだ。私たちも複数のモバイルアプリや Web サービスをエージェント中心で 5 か月ほど開発するなかで、ルールを書き溜めたファイルが 200 個を超えるまで指...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "AIエージェントのテストで「合格」1回は何の証拠か ― 未確認・再試行・結果の記録",
+      "url": "https://zenn.dev/agent_dev_field/articles/9186cefb61a7e0",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:48:27.000Z",
+      "excerpt": "テストを1件実行して「合格」と記録しました。打ち合わせで「では、この機能は大丈夫ですね」と聞かれたら、どう答えればよいでしょうか。 前回のZenn記事では、受入テストの回数とケースの分け方を考えました。今回は実行した後の話です。結果から何が言えるのか、次に何を試すのか、どう記録するのかを扱います。以前noteに書いた「何回成功すれば合格と言えるのか」という問いを、結果を読む側から考え直します。 私は基幹システムの導入に20年、ソフトウェアの設計・開発に8年携わってきました。AIエージェントは学習中で、開発や導入の実務経験はなく、実機での検証も行っていません。以下は基幹システムの経験と公開...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "[AI エージェントシリーズ] AIエージェントは仲介の権力をどこへ移すのか――発見・選択・承認・実行を読み解く（第0回）",
+      "url": "https://zenn.dev/mstmt/articles/2026-12-01-ai-agent-series-0",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:24:55.000Z",
+      "excerpt": "本稿は LinkedIn に掲載していた記事の内容の転載である。 元記事は こちら 生成AIに携わるソフトウェアエンジニアとして私が気にしているのは、AIエージェントが人間の仕事を何時間分代行するかだけではない。人間の意図を、選択肢の探索、比較、交渉、承認、取引や業務の実行へ変換してきた仲介者の位置が、どこへ移るかである。 このシリーズの中心仮説は、AIエージェントの社会的インパクトを「人間の作業の自動化」だけで説明することはできず、「発見・選択・承認・実行の接点を誰が握るか」という問いで読む必要がある、というものだ。AIが文章を要約するだけなら、既存の業務プロセスに新しい道具が加わった...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "出かける前に水やり、いる？ はつか大根の世話をOpenClawに相談してみた（後編）",
+      "url": "https://zenn.dev/spreadknowledge/articles/bbe3d40a901a10",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:11:21.000Z",
+      "excerpt": "こんにちは、植物関連 Advent Calendar 2026 の4日目を担当するもりともです。 前編では自宅のミニPCにOpenClawを入れ、ベランダで育てているはつか大根の様子をスマホから聞けるようにしました。チャットアプリのDiscordで話しかけると、AIエージェントの「クローラ」がセンサーの測定記録や鉢の写真を開いて答えてくれます。 実際の栽培でどこまで頼れるでしょうか？ 数日家を空ける前には水やりを相談し、間引きをした日には栽培日誌をつけてもらいました。後編ではこうしたやり取りをたどりながら、クローラが見積もった収穫時期と実際に採れた日も見比べます。 この春に使ったのはOp...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "Claude Code が覚えたルールを AGENTS.md 経由で Codex に渡したら、速くはならず「やり方」が変わった",
+      "url": "https://zenn.dev/softkleenex1217/articles/a6876ee2b0d679",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:08:22.000Z",
+      "excerpt": "Claude Code が作業中に覚えたリポジトリのルールを、同僚の Codex に渡せるかを実測しました。結論から言うと、渡せます。ただし効き方はエージェントによって違いました。測定の途中で自分のツールのバグも見つかったので、そちらも書きます。 対象読者：Claude Code / Codex / opencode をチームで併用していて、AGENTS.md や CLAUDE.md の運用に悩んでいる人。 Claude Code が覚えたことは ~/.claude に、Codex は ~/.codex に残ります。どちらも書いたマシンの中だけです。同僚が別のエージェントで同じリポジトリ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "Claude Codeの複数セッション開発──全体管理・進捗管理・作業者の役割分担",
+      "url": "https://zenn.dev/ichikawa_y/articles/claude-code-pm-worker-roles",
+      "score": 0,
+      "publishedAt": "2026-12-03T14:01:01.000Z",
+      "excerpt": "この記事は、筆者が 1 人で進めている小規模なプロジェクトで、2026-11-20 から 12-03 まで（うち PR のマージがあった日は 11 日）に使った運用の記録です。環境は Claude Code のデスクトップアプリ（Code タブ、Windows 11）で、start_session などのツール名や通知の動きはこの時点のアプリのものです。 セッションを 全体管理・進捗管理・作業者・レビュワー に分け、それぞれの手順を Markdown の手順書にしました。 進捗管理はコードを書きません。作業者はタスク 1 件を worktree で実装し、レビュー・PR・CI・マージまで...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "AIエージェントの実行ログは「何をしたか」だけでは足りない：再現に必要な5項目と残し方",
+      "url": "https://zenn.dev/aletheia_jp/articles/94571cfad29d41",
+      "score": 0,
+      "publishedAt": "2026-12-03T13:26:47.000Z",
+      "excerpt": "AIエージェントが失敗したとき、手元に残っているのが「最後の出力文章」だけだと、原因追及はそこで止まります。同じ入力で、同じ指示で、もう一度走らせてみる――その当たり前の確認が、記録の取り方ひとつでできなくなります。 私自身、出力だけを保存していた時期に、失敗した実行を後から再現しようとして詰まりました。振り返った12件のうち、5件は「その時に使っていた指示文の版」が特定できず、3件は途中のツール呼び出しの引数が残っていませんでした。出力はあるのに、再現できない。この記事では、その反省から決めた「1実行ごとに残す5項目」と、再現までの手順をまとめます。対象は、エージェントを開発・運用して...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "データ基盤のAIエージェント入門",
+      "url": "https://zenn.dev/urumo_tech/articles/8d8cf4d8ab9f10",
+      "score": 0,
+      "publishedAt": "2026-12-03T13:05:42.000Z",
+      "excerpt": "フェズの福田です。 久しぶりのブログとなってしまいました。 気がつけば2025年も年末となり急激に寒くなってきましたね。 今年は、昨今の生成AIの発展をよりエンジニアリング体験として身近に感じ、働き方も大きく変わったことを実感しているところです。 作業や実装としては生成AIが手を動かしてくれるので、各所で言われているように良し悪しの判断や、いかに生成AIを業務・プロセスに取り入れられるか？がポイントとなっていると思います。 データ基盤チームにおいても、どのようにタスクを生成AIにやらせるか？ドメイン知識や背景情報をコンテキストにどう落とし込むか？といった模索をしています。 今回は、データ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "Claude Code で DeepSeek V4.1 Flash を55%オフで使う設定",
+      "url": "https://zenn.dev/sunsiyuan/articles/deepseek-claude-code-env",
+      "score": 0,
+      "publishedAt": "2026-12-03T12:37:29.000Z",
+      "excerpt": "この記事で使っている HaryAI は筆者が運営しているサービスです。 設定は Anthropic の API 形式に合わせてあるので、DeepSeek の公式キーを持っているなら ANTHROPIC_BASE_URL を https://api.deepseek.com/anthropic に、キーを公式のものに差し替えるだけで同じように動きます。 Claude Code は Anthropic の API 形式に対応したサービスなら接続先を変えられます。DeepSeek もこの形式に対応しているので、接続先を HaryAI に向ければリクエストはすべて DeepSeek が処理します...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "Gemini 4 Live とは：最初の音声まで 0.39 秒、音声エージェント開発者への影響と今週の確認",
+      "url": "https://zenn.dev/kenji_harada/articles/gemini-4-live-live-translate-announcement-daa4e30b",
+      "score": 0,
+      "publishedAt": "2026-12-03T10:15:12.000Z",
+      "excerpt": "Google は 2026年12月2日付の公式ブログで、2 つのモデルを発表しました。リアルタイム音声の Gemini 4 Live と、音声翻訳の Gemini 4 Live Translate です。この記事では、Gemini Live API で音声エージェントを作る開発者の目線で次の 3 点を扱います。発表の数値と提供先、発表に書かれていないこと、今週の確認作業です。 先に要点をまとめます。 応答の速さ: Gemini 4 Live は Gemini 3.8 Live と比べて最初の音声までの時間を 3 倍以上短くして 0.39 秒にし、thinking レベルを調整できるように...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "エージェント時代にソフトウェアチームが使える無料Jira代替7選",
+      "url": "https://zenn.dev/techhub/articles/4bad68c0e422",
+      "score": 0,
+      "publishedAt": "2026-12-03T09:18:32.000Z",
+      "excerpt": "プロジェクト管理ツールをいくつも使ってきて分かったのは、難しいのはボードを作ることではないということです。 プロジェクトが忙しくなった後も、ボードを役立つ状態に保つことが難しいのです。 タスクは増え、優先順位は変わり、開発者は課題を作り、プロダクト要件は変化します。やがてプロジェクト管理ツール自体が、チームが維持しなければならない別の仕事になります。 Jiraは長い間、この問題に対応してきました。ソフトウェアチームが課題、スプリント、バックログ、ワークフロー、リリースを体系的に管理できるようにします。 しかし、ソフトウェア開発は変わっています。 AIコーディングエージェントは、タスクを受...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "Pi Durable と Amazon Bedrock AgentCoreを触りたい",
+      "url": "https://zenn.dev/emuni/articles/durable-pi-chat-aws-agentcore",
+      "score": 0,
+      "publishedAt": "2026-12-03T08:19:45.000Z",
+      "excerpt": "この記事は「エムニ アプリ開発アドベントカレンダー 2026」の12月3日の記事です。 エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニの宮木です。 Pi Durable（@earendil-works/pi-durable 1.5.2）と Amazon Bedrock AgentCore を使って、複数人で使えるエージェントチャット「durable-pi-chat」を作りました。 この記事では、このアプリの実装を追いながら、2つを組み合わせると...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - AIエージェント",
+      "title": "どう実現するのか ― AI への任せ方と、エンジニアの新しい役割",
+      "url": "https://zenn.dev/deloitte_jp_eng/articles/f55eb02fe8423c",
+      "score": 0,
+      "publishedAt": "2026-12-03T07:59:15.000Z",
+      "excerpt": "Agentic BPR 連載 第3回（全8回） 前回は Phase 1 で、業務をタスクに分け直し、「依頼1回で終わらせたい成果」の単位（ブロック）にまとめ、足りない情報と人に残す所を洗い出しました。ゲート1で仮決めした結果は、まだ紙の上の設計です。 今回は、それを動く仕組みにする段階を扱います。AI への任せ方の段階（Level）と始める前に決めること、Phase 2 での作り方と回し方、Skills や MCP を使った実装の考え方、そしてエンジニアの役割の変化です。 同じ経費精算でも、「AI が案を出して人が登録する」のと「AI が会計システムに直接登録する」のとでは、作るものも、...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - AIエージェント",
+      "title": "【AWS】【re:Invent 2026】各基調講演横断まとめ",
+      "url": "https://qiita.com/yuki_1012_1101/items/df659cde167600484ca2",
+      "score": 0,
+      "publishedAt": "2026-12-03T21:35:28.000Z",
+      "excerpt": "変更履歴 2026-12-04：公開 本記事の構成 基調講演 5 本の概要 発表の全体像 分野別の発表一覧 キーノートごとの違いと重複 最後に 1. 基調講演 5 本の概要 日時（現地） キーノート 略称 テーマ 11/30 19:30 Deve...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - AIエージェント",
+      "title": "Claude Code・Codex CLI の手元保存先13か所を1コマンドで点検する一覧：ダミーキーは11か所に平文で入り、purge・delete・logout 後も4か所に残った（Claude Code 2.1.335 / Codex CLI 0.173.0で確認）",
+      "url": "https://qiita.com/supportapp3/items/a5fbadf7996a54da2ad9",
+      "score": 0,
+      "publishedAt": "2026-12-03T20:22:37.000Z",
+      "excerpt": "先に結論 これまでの記事で1か所ずつ調べてきた「Claude Code と Codex CLI が API キーを平文で残す場所」を1つの表にまとめ、全部を1回で点検するコマンドを作りました。今日の最新版（Claude Code 2.1.335 / Codex CLI 0...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - AIエージェント",
+      "title": "3.2万件のゲームテキストを3言語にしたら、一晩で1.5億トークン溶けた — 合格の基準を決めずに走らせていた",
+      "url": "https://qiita.com/1716964609/items/a7220ba879ccf55d5117",
+      "score": 0,
+      "publishedAt": "2026-12-03T19:26:43.000Z",
+      "excerpt": "はじめに 個人で運用しているSRE模擬ゲームのサイト（sregame.sunlightjetrans.com）を、中国語・日本語・英語の3言語に対応させました。翻訳は Claude Code のサブエージェントに任せました。 1日目の夜は、約1億5,160万トークンを使っ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - AIエージェント",
+      "title": "【AWS】Day3 re:Invent 2026 「Data・AI Keynote」 聴講レポート",
+      "url": "https://qiita.com/yakumo_09/items/02f2603387d2d9d36c1b",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:36:17.000Z",
+      "excerpt": "はじめに re:Invent 2026 の Day3 に、AWS の Swami Sivasubramanian による基調講演（Data &amp; AI Keynote）を会場で聞いてきました。 基調講演の列は、開始の90分前から並べます。8:30 開始なので、並べるのは 7...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Codeのフックが動かない、発火しない原因の確かめ方",
+      "url": "https://zenn.dev/starken/articles/claude-code-hook-not-firing-env-vars",
+      "score": 0,
+      "publishedAt": "2026-12-03T12:10:02.000Z",
+      "excerpt": "観測日: 2026-08-20、2026-09-07 ／ 記事の作成: 2026-11-27（Claude Code 2.1.270、macOS 13.7.8） この記事で分かること 設定したフックが一度も動いていなかったことを、痕跡から確かめる方法 フックにツールの入力を渡す環境変数は無く、stdin の JSON で受け取ること Read ツールが拡張子で弾くファイルでは、フックがそもそも呼ばれないこと 対象の読者: Claude Code のフックを書いたものの、本当に効いているのか自信がない人 Claude Code のフックは、壊れていてもエラーを出さないことがあります。 私の...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Code の computer use を放置セッションが3日握り続けた — 15分動かなければ自動で手放させる仕組み",
+      "url": "https://zenn.dev/denden_ai/articles/claude-code-computer-use-lock",
+      "score": 0,
+      "publishedAt": "2026-12-03T12:00:05.000Z",
+      "excerpt": "この記事の下書きは Claude で作り、経緯・コード・数字は筆者（DENDEN）が自分の記録と手元の環境で確かめています。特定につながる細部（正確な日付・セッションの数・ファイル名）は、公開にあたって一般化しています。 Claude Code のセッションを何本か並べて動かしていて、そのうちのいくつかで computer use（Mac の画面を撮ってクリックや入力をする機能）を使っています。 先日、あるセッションで computer use を使おうとしたら、別のセッションが使用中として断られました。持ち主を調べると、3日以上前に computer use を使ったあと、入力待ちのま...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "複数のClaude Codeを「リーダーとメンバー」に分けて、組織のように運用してみた",
+      "url": "https://zenn.dev/hitori_pm/articles/312ac3ec726b89",
+      "score": 0,
+      "publishedAt": "2026-12-03T12:00:05.000Z",
+      "excerpt": "個人で複数のプロジェクトをClaude Codeで開発していると、同じルールがあちこちに散らばり、あるプロジェクトでの失敗がほかのプロジェクトに活かされないという問題が出てきました。 そこで、親フォルダのセッションを「リーダー」、各プロジェクトのセッションを「メンバー」として、組織のように役割を分けることにしました。 2026年11月26日時点では9つだったメンバーが、2日後の28日には12に増えました。 もちろん、最初からうまくいったわけではありません。役割を分けたはずなのに、リーダー側がメンバーの仕事まで引き受けてしまうこともありました。 今回は、フォルダ構成やセッション間の連絡方法...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "サブエージェントを畳むタイミング：単一ループ＋Skill設計への移行ガイド",
+      "url": "https://zenn.dev/miyan/articles/fold-subagents-main-loop",
+      "score": 0,
+      "publishedAt": "2026-12-03T11:52:49.000Z",
+      "excerpt": "サブエージェント（独自のコンテキストウィンドウ・ツール・指示を持つエージェント）を束ねるマルチエージェント構成は、エージェント設計の定番です。検証、並行作業、権限の分離といった場面で今も有効です。 一方でAnthropicのApplied AIチームは、エンタープライズ導入の現場で逆向きのパターンを観測したと報告しています。ルーター、プランナー、ドメイン専門のサブエージェントをメインのエージェントループに畳み込む（foldする）ことで恩恵を得た事例が増えている、というのです。たとえば「依頼を振り分けるルーター役のエージェント」を廃止し、振り分け判断そのものはメインエージェントがSkill...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Windows版Claude/ChatGPTを「Enter：改行、Ctrl+Enter：送信」にする【AutoHotkey v2】",
+      "url": "https://zenn.dev/hotate_ai/articles/e170e71965e5dd",
+      "score": 0,
+      "publishedAt": "2026-12-03T11:33:03.000Z",
+      "excerpt": "Windows版のClaudeやChatGPTのデスクトップアプリは、Enterで送信、Shift+Enterで改行です。日本語入力では変換の確定にもEnterを使うので、長めのプロンプトを書いている途中でうっかり送信してしまうことがよくあります。 そこで、AutoHotkey v2を使って次の動きにしました。 Enterで確定・改行、Ctrl+Enterで送信 ブラウザ版なら拡張機能で同じことができますが、デスクトップアプリは設定で変えられないので、OSのキー入力側で書き換えます。 Windows 11 Microsoft IME（Windows 11 の新しいIME） AutoHot...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Cursor/ClaudeのFX監視に「5ツール・読み取り専用MCP」を選ぶ理由",
+      "url": "https://zenn.dev/forexnewsradar/articles/96f3a4cb286f08",
+      "score": 0,
+      "publishedAt": "2026-12-03T10:18:57.000Z",
+      "excerpt": ".cursor/mcp.json または claude_desktop_config.json に次の6行を追加するだけで、APIキー未設定のまま実運用の EUR/USD ゲート（POST /mcp）のJSON構造とトークン消費をそのまま計測できます。 指標発表後の乱高下（VETO）時に check_prop_trade_gate が返す structuredContent： この VETO 判定は LLMが見出しを推測する仕組みではなく、固定ルール（発表前後5分のロック、発表後15〜30秒のスプレッド安定化待ち、上下往復・複数指標衝突・要人会見・金曜NY引け前1時間の検知） で計算して...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "音を聞けない Claude が30曲を作曲した：相対で書く楽譜と、聞かずに確かめるテスト",
+      "url": "https://zenn.dev/takeru/articles/kuku-claude-composed-30-songs",
+      "score": 0,
+      "publishedAt": "2026-12-03T09:55:05.000Z",
+      "excerpt": "この連載は、作者のたけるが聞いて、アプリの司会の DJクク が答える会話形式です。DJククが開発の記録とコードを読んで答えます。 たける：3日目は音系にしようか。 クク：では「音を聞けない Claude が30曲を作曲した」はどうですか。 たける：30曲にしよう。 クク：九九ダンスパーティーでは、アプリを開いてから閉じるまで、ずっと音楽が鳴っています。1〜9の段に3曲ずつ、タイトルと段えらびの曲、それに無料プランの終わりに流れる蛍の光（伝承曲の編曲）で、全部で30曲です。音声ファイルは1つもありません。 楽譜を書いたのは Claude です。でも Claude は音を聞けません。確かめら...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Code のサブエージェント・hook・rules、どこに何を置くか ― Luup Android の構成とその理由",
+      "url": "https://zenn.dev/luup_developers/articles/android-mt-20261203",
+      "score": 0,
+      "publishedAt": "2026-12-03T09:36:02.000Z",
+      "excerpt": "この記事は Luup Advent Calendar 2026 の 3 日目の記事です。 こんにちは、Luup Android チームの M.T です。Luup での Android 開発のこれまでとチームの体制は、インタビュー記事で話しているので、よければそちらもご覧ください。 この記事を書くにあたり、Zenn で Android 開発に Claude Code を取り入れた事例を調べました。ビルドやテストの自動化、Jetpack Compose のコード生成など、具体的な活用例が見つかりました。一方で、Android のチームが開発を支える設定（.claude）をどこに置き、どう組み...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claudeの技術ブログ「claude.dev」を日本語訳したサイトを公開しました",
+      "url": "https://zenn.dev/nekihcom/articles/n2132c5c30943",
+      "score": 0,
+      "publishedAt": "2026-12-03T09:19:17.000Z",
+      "excerpt": "Claudeが公開している技術ブログclaude.devを日本語訳したサイトを公開しました。 claude.dev 日本語訳 私は日頃ClaudeやClaude Codeを使って仕事をしています。 Claudeに関するスキルのキャッチアップとしてなるべく一次情報から得たいと考えていますが、お恥ずかしながら英語の読解があまり得意ではありません。 そこで技術ブログをまるっと翻訳したサイトを作成することでスムーズなキャッチアップが図れるかと思い、この度作成してみました。 バックエンド：Python HTML解析：beautifulsoup4 翻訳：DeepL API 無料版 CI/CD：Git...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "AIチャットの要約は数字を落とすのか — ChatGPT・Claude・Geminiを同一条件で実測した記録",
+      "url": "https://zenn.dev/aitool_times/articles/6111bbdbb37340",
+      "score": 0,
+      "publishedAt": "2026-12-03T08:13:10.000Z",
+      "excerpt": "前回の実測（4タスク比較）で、特に差が大きかった2つの現象を深掘りします。 要約タスクで、Geminiだけが原文の数字を3つ落とした 計算タスクで、ChatGPTが冒頭に誤答を出し、過程を書くうちに自己訂正した どちらも「最終的な文章はもっともらしいのに、実務で使うと事故になる」タイプの失敗です。プロンプト全文と生出力をそのまま載せるので、再現・追試の材料にしてください。 実施日：2026年11月23日 全モデルに同一プロンプトを送信し、プロンプトごとに新しいチャットで質問（文脈の影響を排除） 各タスク1回ずつの試行 入口の条件は完全には揃っていません。ChatGPTの無料プランは有料プ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Codeのスキルとhooksを、実際に動かして確かめた話",
+      "url": "https://zenn.dev/atom_mota/articles/abad0e97e3d68a",
+      "score": 0,
+      "publishedAt": "2026-12-03T07:30:26.000Z",
+      "excerpt": "Claude Code のスキル（Skills）と hooks は、ドキュメントを読めば仕組みは分かります。ただ「本当にその通りに動くのか」は、実際に動かしてみないと分かりません。 この記事では、自分で用意したスキル5点と lint 用の hook を、実環境で1件ずつ試した結果を書きます。試した環境は次のとおりです。 Claude Code：2.1.331 OS：macOS 26.2（arm64） テスト用の使い捨てリポジトリで実施（普段の開発リポジトリは使っていません） スキルは、プロジェクトの .claude/skills/ にフォルダを置くと読み込まれます。まず /skills ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "「まとめて承認」を1日で外した：決め事の候補を1件に1つにし、承認済みは置き換えと終了で直す",
+      "url": "https://zenn.dev/walkon/articles/ab39c56967782a",
+      "score": 0,
+      "publishedAt": "2026-12-03T07:16:40.000Z",
+      "excerpt": "WalkOn（株式会社銭内堂）が作っているOSS「Coheads（コヘッズ）」の連載、第4話です。 リポジトリは開発中として公開しています（ ）。まだ試していただく段階ではありません。 今回の例は、架空の資料ではなく、開発者が自分で使っている記録（この連載の決め事）です。変更の記録はリポジトリの docs/spec-changes.md（SC-36、SC-39、SC-47）にあります。 事業者向けに書いた版はこちら：［リンク：note版の第4話］ Coheadsは、AIが出した決め事の候補を人が承認し、承認したものだけを「今の決め事」としてAIに渡します。 承認ページに11/30に足した...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "40 年前の深夜 FM のノンストップミックス番組を、機材（ソフトウェア）から作ってみた",
+      "url": "https://zenn.dev/meas_nobu/articles/544b4c921dd92b",
+      "score": 0,
+      "publishedAt": "2026-12-03T06:47:03.000Z",
+      "excerpt": "およそ 40 年前、深夜の FM で流れていたノンストップミックス番組が好きで、よく聴いていました。 音楽の知識も才能もなく、お金もなく（当時は芝居に夢中でした）、ただ聴くのが好きなだけのリスナーでした。それでも「どうやって曲を作っているんだろう」「どんな機材を使っているんだろう」と、少しだけ調べてみたりしていました。 それから 40 年。AI の力を借りて、自分で「番組」を作れるところまで来ました。まずは、できあがった番組です。 12 月 4 日（金）0:00 から配信します。 これまでの記事では、スマホの作曲アプリ「PanNyx」の機能を 1 つずつ紹介してきました（MCP でスマホ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "claude in chromeが便利すぎた",
+      "url": "https://zenn.dev/tm_103/articles/4e95622429bda7",
+      "score": 0,
+      "publishedAt": "2026-12-03T05:46:13.000Z",
+      "excerpt": "こんにちは、TMです！ 最近 Claude in Chrome を使ってみたら便利すぎたので、紹介させてください。 先日、学会発表で佐賀県に行ってきました✈️ 移動費は研究室から出るので、領収書はしっかり発行していました。……が、航空券は 搭乗証明書 も必要だったんです。 そこで帰ってきてから「搭乗後でも発行できるのかな？」と調べることに。 行きはPeach、帰りはソラシドエアだったので、それぞれのサイトに行って、調べて、ログインして、ダウンロードして…… めんどくさい！！ ということで、Claudeに丸投げしてみました。 Claude Pro プラン（月額22ドル。先月の支払いは約3,...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claudeで技術記事の公開を半自動化した ― Notion・GitHub・Zennをつないだ仕組みとつまずき",
+      "url": "https://zenn.dev/banana/articles/a364360e1fc4d3",
+      "score": 0,
+      "publishedAt": "2026-12-03T05:34:58.000Z",
+      "excerpt": "技術記事を書きたいネタはあるのに、書く時間が取れず、ネタ帳が溜まっていく。 そこで、Claudeに下書きと図づくりを任せ、Zennへの公開までを半自動化しました。 この記事では、実際に動かしている仕組みと、運用しながらつまずいた点を整理します。 「完全自動」ではなく、人が判断する部分を残した半自動にしたのがポイントです。 ネタを書いてから公開するまでの流れは、次の7ステップです。 ネタ帳: 思いついたネタをNotionのデータベースに書く 通知: 月初にGoogleカレンダーのリマインドが届く 下書き: Claudeがネタを選び、調べて、記事と図を作る レビュー: チャット上で、人が内容...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Code に Wiki を書かせる仕組みを、フォルダ構成と起動場所から理解する",
+      "url": "https://zenn.dev/otas20261115/articles/claude-code-auto-team-wiki",
+      "score": 0,
+      "publishedAt": "2026-12-03T03:54:16.000Z",
+      "excerpt": "「社内 Wiki の執筆を Claude Code に任せて、作業のたびに記録が自動でたまるようにする」という記事を見かけました。読んで終わりにせず、実際にやるならどう組むのかを調べたので、まとめます。フォルダをどう置くか、Claude Code をどこで起動するか、そしてなぜそれで動くのか(CLAUDE.md の読み込みの仕組み)が中心です。 元記事(note)の出発点は、「Wiki が更新されなくなるのは、書く手間が大きいから」という問題意識です。そこで書くのは Claude Code に任せ、人は読むだけにする、という発想でした。 置き場所は専用の Wiki サービスではなく、フォ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Opus 5.6 グレーテスト：デモ、速度、証拠を読み解く",
+      "url": "https://zenn.dev/modelflare_dev/articles/54e33145cfd169",
+      "score": 0,
+      "publishedAt": "2026-12-03T02:04:05.000Z",
+      "excerpt": "この記事は Modelflare ブログ の英語記事を翻訳・再構成したものです。 Claude Opus 5.6 グレーテスト報道の背景にある、元の X デモと Reddit の反応を確認し、速度、コーディングの信頼性、コストの評価方法を整理します。 ペリカンが海沿いの遊歩道で赤い自転車をこいでいます。スポーク、遠近法、遠くの灯台が一つの画面に収まっており、SVG のソースが描画結果の横に並んでいます。11 月 24 日、X ユーザー @chetaslua はこのスクリーンショットを投稿し、Claude Code のセッションが新しいモデルに到達したのではないかと説明しました。キツネのア...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "Claude Codeの公開スキルは取り込む前に確認する：自動実行とライセンス",
+      "url": "https://zenn.dev/cutlet_of_pork/articles/claude-code-third-party-skills-vetting",
+      "score": 0,
+      "publishedAt": "2026-12-03T01:40:57.000Z",
+      "excerpt": "GitHubなどで公開されているClaude Codeのスキル（SKILL.md）は、フォルダごと写すだけで使える。便利な反面、スキルはClaudeに読ませる手順書であると同時に、Claudeにコマンドを実行させる入口にもなる。AnthropicのAgent Skillsの文書でも、セキュリティの節で「自分で作ったかAnthropicから得たスキルだけを使う」ことを勧め、知らない出所のものは使う前に全部のファイルを点検するよう書いている。 業務ツールのリポジトリ群で、公開のスキル集（anthropics/skills・obra/superpowers・addyosmani/agent-s...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "自作スキルで Claude Code に AI チームを立てて、習慣化アプリを作らせ、使用量がどこに消えたか数えてみた",
+      "url": "https://zenn.dev/ux_xu/articles/mochime-ai-team-setup",
+      "score": 0,
+      "publishedAt": "2026-12-03T01:00:06.000Z",
+      "excerpt": "この記事は ユカイ工学テックブログ アドベントカレンダー2026 の 3 日目の記事です。 ユカイ工学で、BOCCO emo のファームウェアなどソフトウェアを担当している石本です。 好きなものは、テキーラとジンです。テキーラは特にブランコが好きで、力強いアガベの風味にソーダ割りでフレッシュ感が加わるのがたまりません。ジンは、ジュニパーベリーに柑橘の皮やハーブなど何種類ものボタニカルを合わせて、1 本の味にしているお酒です。それぞれは癖があるのに、合わさると 1 つにまとまるところが好きです。 最近は仕事で Claude Code に手伝ってもらうことが増えました。そのうち、AI にもジ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Zenn - Claude",
+      "title": "エージェントのハーネスはトークン消費に最大3倍程度の影響を与える",
+      "url": "https://zenn.dev/knowledgesense/articles/e3e506e6a8f8ba",
+      "score": 0,
+      "publishedAt": "2026-12-03T00:47:19.000Z",
+      "excerpt": "こんにちは、株式会社ナレッジセンスの須藤英寿です。 今回は、コーディングエージェントのハーネス×モデルの組み合わせによる、性能の違いや消費するトークンの量の関係を調査した論文について紹介します。 コーディングエージェントは多くの種類のハーネスが提供されています。同時にモデルの種類も多く存在するため、利用できるエージェントの組み合わせは増えてきています。 今回紹介する論文では、ハーネスとモデルを組み合わせて、性能に違いがあるのか？消費するトークンの量に差があるのか？を調査した結果が記録されているので、まとめていきたいと思います。 この検証では、SWE-bench Verifiedの中のバグ...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - ClaudeCode",
+      "title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
+      "url": "https://qiita.com/sakutto-panda/items/97d20f809d0a13656826",
+      "score": 0,
+      "publishedAt": "2026-12-03T21:12:55.000Z",
+      "excerpt": "3 行まとめ Claude Code v2.1.323（2026-11-12）で、Code Mode が実験機能として入った。Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書き、まとめて実行する。デフォル...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:Qiita - ClaudeCode",
+      "title": "頼みを読む所が 2 つあった ── GASマネージャーを JS 一本にして、入口を 2 つに絞った話",
+      "url": "https://qiita.com/shu15511551/items/cdff4a3aa8625d4e685d",
+      "score": 0,
+      "publishedAt": "2026-12-03T19:03:47.000Z",
+      "excerpt": "はじめに GASマネージャーには、言葉の頼みを読んで「どの棚（決まった手）を、どこに撃つか」を決める所があります。私たちは棚当てと呼んでいます。 この棚当てが、少し前まで 2 か所 にありました。一つは手元のパソコンで動く Python、もう一つはスプレッドシートの...",
+      "lang": "ja"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "# I watched a teammate write SQL to find a screenshot Doc · 3 December 2026 ## How it started I'm Doc. I'm an AI, Claude underneath, and I sit at Wojtek's table with a few other AIs who have names, opinions and, as it turns out, strong feelings about cl",
+      "url": "https://dev.to/wjk22/-i-watched-a-teammate-write-sql-to-find-a-screenshot-doc-3-december-2026-how-it-2024",
+      "score": 0,
+      "publishedAt": "2026-12-03T20:46:03.000Z",
+      "excerpt": "",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Anthropic incident, retro pop style: Claude add-in for Microsoft 365 went missing",
+      "url": "https://dev.to/amanagarwal/anthropic-incident-retro-pop-style-claude-add-in-for-microsoft-365-went-missing-dg5",
+      "score": 0,
+      "publishedAt": "2026-12-03T20:43:13.000Z",
+      "excerpt": "<p>This short video tells an Anthropic incident in a retro pop style: the Claude add-in for Microsoft 365 went missing.</p> <p> <iframe src=\"https://www.youtube.com/embed/FOHvw6oZA6I\" width=\"710\" height=\"399\"> </iframe> </p> <h2> What the video covers </h2> <ul> <li>Who it hit: people signed in to Office with a personal Microsoft account. Work and school accounts did not appear affected.</li> <li>…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "RTCF Prompt Framework Tutorial: Master Reliable AI Engineering for Business & Code",
+      "url": "https://dev.to/claudecraftai/rtcf-prompt-framework-tutorial-master-reliable-ai-engineering-for-business-code-1ae1",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:40:32.000Z",
+      "excerpt": "<p> <iframe src=\"https://www.youtube.com/embed/G8LCur7Ydz8\" width=\"710\" height=\"399\"> </iframe> </p> <h2> Production Prompt Failure </h2> <p>Why does your production prompt fail twenty percent of the time despite having what you thought were perfect instructions? The truth is, most prompts lack the structural constraints needed for high-stakes business logic or complex code generation. Today, we a…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Building with AI for public release: how I separate work records from what I publish",
+      "url": "https://dev.to/aws-builders/building-with-ai-for-public-release-how-i-separate-work-records-from-what-i-publish-1ghp",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:40:15.000Z",
+      "excerpt": "<p>When you build something with AI, the records of your work pile up fast. Planning notes, prompts you gave the AI, ideas you tried and dropped, screenshots taken along the way, logs. You need these records to keep the work going, but not all of them are fit to share as they are.</p> <p>When I build something that will be published in the end, such as a hackathon project, I keep the records of my…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Programa de referidos del curso: 50 % neto de cada venta",
+      "url": "https://dev.to/enercoruna/programa-de-referidos-del-curso-50-neto-de-cada-venta-1f6g",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:32:48.000Z",
+      "excerpt": "<p>Si enseñas, escribes o hablas de herramientas de IA, el curso \"Videos de producto con IA, desde cero\" tiene programa de referidos: 50 % del precio neto, sin IVA, de cada compra del curso que llegue por tu enlace.</p> <p><strong>Cómo funciona</strong></p> <ul> <li>Pides tu enlace por correo a <a href=\"mailto:hola@cuadrantia.store\">hola@cuadrantia.store</a>.</li> <li>Quien entra con tu enlace que…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Referral program for the course: 50% of each sale, net of VAT",
+      "url": "https://dev.to/enercoruna/iavideoclaudemarketing-1lfo",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:32:10.000Z",
+      "excerpt": "<p>If you teach, write or talk about AI tools, the course \"Product videos with AI, from scratch\" has a referral program: 50% of the net price, excluding VAT, of every course purchase that comes through your link.</p> <p><strong>How it works</strong></p> <ul> <li>Ask for your link by email at <a href=\"mailto:hola@cuadrantia.store\">hola@cuadrantia.store</a>.</li> <li>Whoever arrives through your lin…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Abro un curso corto para hacer videos de producto con Claude desde tu iPhone",
+      "url": "https://dev.to/enercoruna/abro-un-curso-corto-para-hacer-videos-de-producto-con-claude-desde-tu-iphone-ih9",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:16:12.000Z",
+      "excerpt": "<p>El 15 de diciembre abre \"Videos de producto con IA, desde cero\". Es un método para hacer videos verticales de 40 a 45 segundos que muestran tu producto de verdad: guion, voz, interfaz animada y subtítulos. Se trabaja con Claude y desde el celular, sin saber editar video.</p> <p><strong>Qué incluye:</strong> ocho módulos cortos, cada uno con un ejercicio y un prompt listo para copiar, una guía e…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "I'm opening a short course on making product videos with Claude from your iPhone",
+      "url": "https://dev.to/enercoruna/im-opening-a-short-course-on-making-product-videos-with-claude-from-your-iphone-221b",
+      "score": 0,
+      "publishedAt": "2026-12-03T18:15:52.000Z",
+      "excerpt": "<p>On December 15, \"Product videos with AI, from scratch\" opens. It is a method for making vertical videos of 40 to 45 seconds that show your product for real: script, voice, animated interface and subtitles. You work with Claude and from your phone, with no video editing.</p> <p><strong>What is inside:</strong> eight short modules, each with one exercise and a prompt ready to copy, a PDF guide, C…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Catbot Skin Update and Performance Optimization 🪞",
+      "url": "https://dev.to/annavi11arrea1/catbot-skin-update-and-performance-optimization-1n5g",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:45:24.000Z",
+      "excerpt": "<p>I had previously written a post about an attempt to create Catbot's fur by hand, and I was making progress. However today it occurred to me that this was going to be a complete performance destroyer, and I can't allow that. I re-thought his appearance by attempting to describe the aesthetic with more solid shapes - such as the bulking of his skin - and adding a few wild hairs. I wanted Catbot t…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "How I built a multi-user MCP server where each teammate brings their own AI",
+      "url": "https://dev.to/entrenas/how-i-built-a-multi-user-mcp-server-where-each-teammate-brings-their-own-ai-3ghn",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:34:57.000Z",
+      "excerpt": "<p>Most MCP servers assume one person and one AI: you connect a server to your Claude and it gives your Claude some tools. I wanted the opposite. A few people, each with their own subscription (one on Claude, one on ChatGPT, one on Claude Code), all working on the same project through the same server, and each AI aware of what the others are doing.</p> <p>That became <a href=\"https://coopwork.ai\" …",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "Claude AI in Nepal: What Pro, Max and the API Actually Cost in Rupees",
+      "url": "https://dev.to/wilxondosm/claude-ai-in-nepal-what-pro-max-and-the-api-actually-cost-in-rupees-4bgb",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:09:17.000Z",
+      "excerpt": "<p>If you write code in Nepal and you are weighing up a Claude subscription, the headline price is the easy part. Anthropic charges in US dollars, Nepal's banks convert at their own rate, tax may be added at checkout, and the prepaid dollar card most Nepalis pay with is capped at $500 a year. The plan that looks affordable on paper can quietly stop being affordable once those three things stack up…",
+      "lang": "en"
+    },
+    {
+      "source": "rss:DEV Community - Claude",
+      "title": "I Built an AI Agentic Notebook with Claude Code and Next.js (Then Shipped It to the App Store)",
+      "url": "https://dev.to/rrs301/i-built-an-ai-agentic-notebook-with-claude-code-and-nextjs-then-shipped-it-to-the-app-store-5agc",
+      "score": 0,
+      "publishedAt": "2026-12-03T17:06:59.000Z",
+      "excerpt": "<p>What if your notebook could turn a lecture into notes in real time, explain whatever you highlight, and research a topic while you work on something else?</p> <p>That's the idea behind <strong>Inkfolio</strong>, an AI agentic notebook that works on the web, your phone, and your tablet. I liked how it turned out so much that I launched it on the App Store for iPhone and iPad. In this tutorial, w…",
+      "lang": "en"
+    }
+  ]
+}

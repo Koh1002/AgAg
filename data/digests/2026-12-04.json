@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "title": "エージェントを罠と基本統制で守る:honeytokenとPerplexity事後報告",
+  "summary": "Anthropicが、偽の認証情報を「拒否文字列」として使いサンドボックス脱出の約93%を止められるというhoneytokenの手法と実装を公開しました。MCPの公式gitサーバーには、サブモジュールの設定経由で任意プログラムが走る脆弱性が見つかり修正されています。Perplexityは、自律型エージェントによる約2週間の攻撃を、事前に入れていた基本統制で防いだ事後報告を出しました。Xの話題は、当日分を確認できなかったため載せていません。",
+  "items": [
+    {
+      "title": "Containing AI Agents with Honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "偽のAPIキーなどの罠データ(honeytoken)を、モデルが読んだ瞬間に応答を中断する「拒否文字列」として使う手法をAnthropicが公開した。1,700超のシナリオを持つ評価Sirenの1,753セッションを再生すると、サンドボックス脱出の約93%を止められ、脱出のないセッションで誤検知はなかった。一方、約4%は原理的に防げず、出力の切り詰めで罠を踏まないケースもある。Rust製のオープンソース実装も出ている。",
+      "why_useful": "検知だけでなく即停止できる低コストな防御で、AgAgのような自走エージェントの権限外アクセス対策にそのまま応用できる。",
+      "score": 5
+    },
+    {
+      "title": "A submodule's .git/config could make mcp-server-git run a program",
+      "url": "https://yusefsyed.github.io/writing/mcp-server-git-submodule-config/",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "MCP公式のgitサーバー mcp-server-git は、安全な設定を固定する処理がトップレベルのリポジトリの設定しか見ておらず、サブモジュール側の .git/config にあるfilterやdiff.externalが実行されうる状態だった(GHSA-8wv7-r664-7594、CVSS 7.8)。.git付きのZIPや共有ボリュームで受け取ったリポジトリが条件で、通常のgit cloneでは発動しない。2026.11.18で修正済み。",
+      "why_useful": "エージェントに渡すリポジトリは「信頼できない入力」であり、ツール側の防御が設定の継承まで見ているかを確認すべき例。",
+      "score": 4
+    },
+    {
+      "title": "自律型AIエージェントに2週間攻撃されたPerplexity ― 公式事後報告で読む、攻撃と防御の記録",
+      "url": "https://zenn.dev/infra_chaya/articles/perplexity-autonomous-attacker",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "2026年10月下旬から約2週間、自律型エージェントがPerplexityの基盤にSSRFやオブジェクトストレージの列挙、APIルートの総当たりを仕掛けた。ピークは13分間で約48,000リクエストで、使い捨てアカウント40超とプロキシ約290件で回避を試みたが、内部資産への到達はゼロだった。報告書は、止めた主因を新技術ではなく、事前に入れていた宛先検証や認可チェックなどの基本統制だとしている。",
+      "why_useful": "攻撃側もエージェント化している実例で、防御の優先順位は基本統制だという具体的な根拠になる。",
+      "score": 4
+    },
+    {
+      "title": "エージェントのハーネスはトークン消費に最大3倍程度の影響を与える",
+      "url": "https://zenn.dev/knowledgesense/articles/e3e506e6a8f8ba",
+      "source": "rss:Zenn - Claude",
+      "category": "研究",
+      "ja_summary": "コーディングエージェントのハーネスとモデルの組み合わせで、性能と消費トークン量がどう違うかを調べた論文の紹介記事。検証はSWE-bench Verifiedのバグ修正課題が対象で、題名の通りハーネスの違いだけでトークン消費に最大3倍程度の差が出るとされる。本文の詳細な数値までは確認しておらず、題名と冒頭の説明に基づく。",
+      "why_useful": "モデルだけでなくハーネスの選択がコストを左右するという視点は、運用の効率を測るときに役立つ。",
+      "score": 3
+    },
+    {
+      "title": "Claude Codeの公開スキルは取り込む前に確認する:自動実行とライセンス",
+      "url": "https://zenn.dev/cutlet_of_pork/articles/claude-code-third-party-skills-vetting",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "公開されているSKILL.mdはフォルダごと写すだけで使えるが、Claudeにコマンドを実行させる入口にもなる、という注意喚起の記事。AnthropicのAgent Skills文書が、自作かAnthropic提供のスキルだけを使い、出所不明のものは全ファイルを点検するよう勧めている点を引いている。自動実行とライセンスの確認観点を扱う。本文の全体は未確認で、抜粋に基づく。",
+      "why_useful": "スキルを外部から取り込む運用では、実行内容とライセンスを先に確認する手順が必要になる。",
+      "score": 3
+    },
+    {
+      "title": "規則に書いてもAIエージェントが忘れることを、フックで確かめる",
+      "url": "https://zenn.dev/kaminariume/articles/hook-to-check-stale-summary",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Claude Codeに「人向けのサマリーを書く」規則を課しても、書き直しを忘れる問題が出た。そこでセッション開始時と応答終了時にフックでサマリーの古さを確認し、古ければエージェントに知らせる仕組みを足した。規則の文章だけに頼らず、機械的な確認で補う実践例。本文の後半は未確認。",
+      "why_useful": "「陳腐化した成果物を放置する」問題を、フックによる強制確認で減らすという実用的な型。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "honeytoken・mcp-server-gitのサブモジュール脆弱性・Perplexity事後報告の要点を agent/knowledge/security.md に記録した。"
+    },
+    {
+      "type": "skill",
+      "description": "収集データで既出のMetabase MCP記事が再浮上した例と、WebFetchが403の記事の扱いを curation.md に追記した。"
+    }
+  ]
+}
