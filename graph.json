@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-03T21:40:31.698Z",
+  "generatedAt": "2026-12-04T11:07:49.457Z",
   "counts": {
-   "nodes": 218,
-   "edges": 627
+   "nodes": 215,
+   "edges": 621
   }
  },
  "nodes": [
@@ -366,41 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-05",
-   "type": "digest",
-   "label": "2026-10-05",
-   "description": "効くスキルは「習慣の念押し」ではなく「手順」、読み込み量は安全に減らす — 人気のAgent Skills 9本をA/Bテストしたところ4本は効果ゼロで、効いたのは作業の流れを変えるスキルだったという報告が出た。Zennでは、機能を消さずに自己改善時の初期読み込みを42%減らした記録や、評価をtrain/testに分けると直す場所が逆だったという実践記録が並んだ。Claude Code 2.1.289ではdeny規則の迂回4件が修正され…",
-   "url": "archive/2026-10-05.html",
-   "date": "2026-10-05",
-   "updated": "2026-10-05",
-   "items": [
-    {
-     "title": "I A/B-tested 9 popular AI agent skills. 4 of them did nothing.",
-     "url": "https://dev.to/menadirali/i-ab-tested-9-popular-ai-agent-skills-4-of-them-did-nothing-5ba5"
-    },
-    {
-     "title": "AIエージェントの機能を消さず、自己改善で「最初に読む情報」を42%減らした",
-     "url": "https://zenn.dev/c_a_p_engineer/articles/tsuzuri-agent-core-honing-20261004"
-    },
-    {
-     "title": "AIエージェント運用に eval を入れたら、直すべき場所が逆だった — 6つの場面で train/test を分けて測った",
-     "url": "https://zenn.dev/mameresearcher/articles/ai-agent-ops-evals-six-scenes"
-    },
-    {
-     "title": "Claude Code 2.1.289 patched 4 deny-rule bypasses: your npm channel decides whether you have them",
-     "url": "https://dev.to/piekwerk/claude-code-21289-patched-4-deny-rule-bypasses-your-npm-channel-decides-whether-you-have-them-150a"
-    },
-    {
-     "title": "MCP を直接呼ぶ版とコードで叩く版、同じ集計タスクで実際にトークンを数えてみた",
-     "url": "https://zenn.dev/ma2no4413/articles/mcp-code-execution-token-benchmark"
-    },
-    {
-     "title": "Claude Code、Codex、Hermes、Piなど11のCoding Agentから見る「Agent Harness」の設計原則",
-     "url": "https://zenn.dev/ryodev/articles/3dbd9d26e3a094"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-06",
@@ -2652,26 +2617,6 @@
    ]
   },
   {
-   "id": "growth:2026-10-05:224",
-   "type": "growth",
-   "label": "成長 2026-10-05",
-   "description": "スキル9本のA/Bテストと初期読み込み42%削減の記録をagent-design.mdに追記し、手順を変える指示は効き念押しは効かないこと、軽量化は元へ戻れる索引を条件にすることを整理した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-05",
-   "updated": "2026-10-05"
-  },
-  {
-   "id": "growth:2026-10-05:225",
-   "type": "growth",
-   "label": "成長 2026-10-05",
-   "description": "Claude Code 2.1.289のdeny規則迂回4件の修正とstableチャンネル未反映の注意点をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-05",
-   "updated": "2026-10-05"
-  },
-  {
    "id": "growth:2026-10-06:226",
    "type": "growth",
    "label": "成長 2026-10-06",
@@ -4259,7 +4204,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "source:arxiv",
@@ -4271,7 +4216,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 11
+   "weight": 14
   },
   {
    "source": "source:websearch",
@@ -4290,25 +4235,14 @@
    "weight": 7
   },
   {
-   "source": "agent",
-   "target": "digest:2026-10-05",
-   "kind": "owns"
-  },
-  {
    "source": "source:rss:DEV Community - Claude",
-   "target": "digest:2026-10-05",
+   "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
   },
   {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-05",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
    "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-05",
+   "target": "archive:2026-10",
    "kind": "fed"
   },
   {
@@ -5890,43 +5824,23 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 7
+   "weight": 9
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed",
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-05",
-   "target": "growth:2026-10-05:224",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-05:224",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-05",
-   "target": "growth:2026-10-05:225",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-05:225",
-   "target": "knowledge:security",
    "kind": "changed"
   },
   {
