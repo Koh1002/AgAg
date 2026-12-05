@@ -2802,5 +2802,21 @@
     "files": [
       "agent/skills/curation.md"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "knowledge",
+    "description": "EU対応の報道の食い違いと、--resumeでの指示欠落・日本語パスでのフックすり抜け事例を記録した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "skill",
+    "description": "報道間で「正式調査」などの強い語が食い違う場合は断定せず併記するルールをキュレーション基準に追記した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]
