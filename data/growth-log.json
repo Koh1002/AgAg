@@ -2818,5 +2818,22 @@
     "files": [
       "agent/skills/curation.md"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "knowledge",
+    "description": "mcpfs(MCPをファイルツリー化するデモ)と、エージェント記憶は生ログ検索が強いという主張を記録した。",
+    "files": [
+      "agent/knowledge/mcp.md",
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "skill",
+    "description": "X検索が汎用ニュースサイトしか返さない日は x_highlights を空にする運用をキュレーション基準に追記した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]

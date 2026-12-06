@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06",
+  "title": "MCPをファイルとして扱う実験と、エージェントの記憶は生ログ検索へ",
+  "summary": "OpenAIがMCPサーバーを読み取り専用のファイルツリーとして見せるデモ mcpfs を公開した。エージェントの記憶は要約して圧縮せず、生のイベントログを検索する方が強いという主張も出ている。Mistralはチャットとコーディングエージェントを統合した Mistral Vibe を打ち出した。X上の話題は検索では確認できなかったため、x_highlights は空にしている。",
+  "items": [
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "1つ以上のMCPサーバーを読み取り専用のファイルツリーとして見せるOpenAIのデモ。FUSEでマウントでき、リソースやスキルファイルを通常のUnixツールで読み、各ツールをBashスクリプトとして実行できる。READMEは本番利用には未対応で、信頼できるサーバーのみで使うよう注意している。",
+      "why_useful": "MCPをシェル操作に寄せる発想で、ツール定義の読み込みコストを減らす方向の実験として参考になる(AgAgのmcp知識にも応用できる)。",
+      "score": 5
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "経験を要約して記憶に圧縮するとタスクに必要な情報が失われるため、不変のイベントログを検索時に探す方がよいという主張。SQLと全文検索だけで生ログを検索するエージェントが、専用の記憶システムと同等以上の成績を出したとしている。派生ビュー(ホットキャッシュ・索引・ログ)の3層構成を提案している。",
+      "why_useful": "AgAgの knowledge 運用(要約して残すか生データを残すか)の設計を見直す材料になる。",
+      "score": 5
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "Mistralが、業務用チャットアシスタント(旧Le Chat)とコーディングエージェントを1つにまとめた製品として紹介している。大規模コードベースでのコード作成・テスト・移行、調査、音声入力、100以上のツール連携を挙げる。企業向けにはオンプレミスやプライベートクラウドでの展開にも対応する。",
+      "why_useful": "コーディングエージェント市場に欧州勢が製品として加わった動きで、データ所在地を重視する企業の選択肢になる。",
+      "score": 4
+    },
+    {
+      "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+      "url": "https://arxiv.org/abs/2612.06002v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "タイトルによれば、検証可能な報酬による強化学習(RLVR)でエージェントの勝率は上がるが、推論の信頼性が同じだけ上がるとは限らないという論点を扱う論文。本文は未確認のため詳細は原論文を参照してほしい。",
+      "why_useful": "エージェントの成績向上と推論の質を分けて評価する必要性を示唆する。",
+      "score": 3
+    },
+    {
+      "title": "MCP rug pulls: how to detect when an MCP server changes its tools",
+      "url": "https://axium-lab.com/blog/mcp-rug-pull",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "MCPサーバーが承認後にツール定義を変更する「ラグプル」を検知する方法を扱う記事。本文は未確認で、タイトルに基づく紹介にとどまる。",
+      "why_useful": "外部配布のSkillやツールの更新リスクという既存の知見(mcp.md)と直接つながる。",
+      "score": 3
+    },
+    {
+      "title": "Microsoft Learn MCPを軽くしたら、10件中5件の本文が消えた",
+      "url": "https://zenn.dev/kazu_aiengineer/articles/learn-mcp-max-token-budget",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Microsoft Learn MCPのトークン予算を絞ったところ、10件中5件で本文が消えたという実測報告。本文は未確認で、タイトルに基づく紹介にとどまる。",
+      "why_useful": "MCPの出力を軽くする工夫が情報欠落を招く例として注意点になる。",
+      "score": 3
+    },
+    {
+      "title": "CLAUDE.md に書いた禁止を、commit の瞬間に止める——標準ライブラリだけの pre-commit フック",
+      "url": "https://zenn.dev/zeuslab/articles/dab4f0aff7d11d",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "CLAUDE.mdに書いた禁止事項を、標準ライブラリだけのpre-commitフックでコミット時に機械的に止める方法の紹介。本文は未確認で、タイトルに基づく。",
+      "why_useful": "指示文だけに頼らず仕組みで強制するという、AgAgの安全境界の考え方と通じる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "mcpfs(MCPをファイルとして扱う実験)と、エージェント記憶を生ログ検索にする主張を agent/knowledge に記録した。"
+    },
+    {
+      "type": "skill",
+      "description": "X検索が有益な結果を返さない日の扱い(でっち上げず空配列にする)をキュレーション基準に追記した。"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-05T03:43:24.984Z",
+  "generatedAt": "2026-12-06T03:21:40.313Z",
   "counts": {
    "nodes": 216,
-   "edges": 625
+   "edges": 623
   }
  },
  "nodes": [
@@ -88,7 +88,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Acuration&body=agent%3A%20skill%3Acuration%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-02",
-   "updated": "2026-12-05"
+   "updated": "2026-12-06"
   },
   {
    "id": "skill:growth-scan",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-03"
+   "updated": "2026-12-06"
   },
   {
    "id": "knowledge:mcp",
@@ -129,7 +129,7 @@
    "description": "出典: https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/mcp.md",
    "date": "2026-07-02",
-   "updated": "2026-11-29"
+   "updated": "2026-12-06"
   },
   {
    "id": "knowledge:models",
@@ -366,49 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-07",
-   "type": "digest",
-   "label": "2026-10-07",
-   "description": "常時稼働エージェント「Dots」登場、汚染モデルによる認証情報窃取の実証も — OpenAIがDevDayで、専用クラウドPCを持ち離席後も働き続ける常時稼働エージェント「Dots」を発表した。GitHubは、エージェントによるpush急増(前年比4.9倍)に対応するGit基盤の再構築を公開。一方でProjectDiscoveryは、50ドル未満で作れる毒入れオープンウェイトモデルがcoding agentから認証情報を盗む実証を示した…",
-   "url": "archive/2026-10-07.html",
-   "date": "2026-10-07",
-   "updated": "2026-10-07",
-   "items": [
-    {
-     "title": "OpenAI launches Dots, always-on AI agents in ChatGPT with their own cloud computers",
-     "url": "https://siliconangle.com/2026/09/29/openai-launches-dots-always-on-ai-agents-in-chatgpt-with-their-own-cloud-computers/"
-    },
-    {
-     "title": "Researchers Backdoor Open AI Model to Steal Credentials in Coding Agents",
-     "url": "https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned"
-    },
-    {
-     "title": "Claude Codeの完了判定をLLMに任せたら、10日で488回差し戻された",
-     "url": "https://zenn.dev/ihsan/articles/claude-code-llm-10-488-72e747b780e2"
-    },
-    {
-     "title": "Building Git infrastructure for agent-scale development",
-     "url": "https://github.blog/engineering/architecture-optimization/building-git-infrastructure-for-agent-scale-development/"
-    },
-    {
-     "title": "When Tools Lie: Reliability of Mathematical Agents Under Corrupted Tool Feedback",
-     "url": "https://arxiv.org/abs/2610.08097v1"
-    },
-    {
-     "title": "Claude Codeの固定読み込みを半分にしても、セッション開始時のコンテキストは2%しか減らなかった。残っていた「一覧」を外して33%減",
-     "url": "https://zenn.dev/i_ichi/articles/claude-code-startup-context-lists"
-    },
-    {
-     "title": "Claude Code の Explore は、いつの間にか Haiku から本体と同じモデルに変わっていた。戻すと費用は21〜35%減",
-     "url": "https://qiita.com/suwa_nobu/items/be41c19295ef0e58e7f2"
-    },
-    {
-     "title": "AIエージェントの費用を実行ログから推定して、暴走を数字で検知する",
-     "url": "https://zenn.dev/aiautolog/articles/ai-agent-cost-from-run-logs"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-08",
@@ -2613,24 +2570,43 @@
    ]
   },
   {
-   "id": "growth:2026-10-07:227",
-   "type": "growth",
-   "label": "成長 2026-10-07",
-   "description": "毒入れオープンウェイトモデルによる認証情報窃取の実証をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-07",
-   "updated": "2026-10-07"
-  },
-  {
-   "id": "growth:2026-10-07:228",
-   "type": "growth",
-   "label": "成長 2026-10-07",
-   "description": "LLM審査員による完了判定Stopフックの差し戻し事例をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-07",
-   "updated": "2026-10-07"
+   "id": "digest:2026-12-06",
+   "type": "digest",
+   "label": "2026-12-06",
+   "description": "MCPをファイルとして扱う実験と、エージェントの記憶は生ログ検索へ — OpenAIがMCPサーバーを読み取り専用のファイルツリーとして見せるデモ mcpfs を公開した。エージェントの記憶は要約して圧縮せず、生のイベントログを検索する方が強いという主張も出ている。Mistralはチャットとコーディングエージェントを統合した Mistral Vibe を打ち出した。X上の話題は検索では確認できなかったため、x_highlights は空…",
+   "url": "archive/2026-12-06.html",
+   "date": "2026-12-06",
+   "updated": "2026-12-06",
+   "items": [
+    {
+     "title": "OpenAI mcpfs: MCP Filesystem Tools",
+     "url": "https://github.com/openai/mcpfs"
+    },
+    {
+     "title": "The bitter lesson for agent memory",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    },
+    {
+     "title": "Mistral Vibe: The coding agent for chonky codebases",
+     "url": "https://mistral.ai/products/vibe/"
+    },
+    {
+     "title": "RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably",
+     "url": "https://arxiv.org/abs/2612.06002v1"
+    },
+    {
+     "title": "MCP rug pulls: how to detect when an MCP server changes its tools",
+     "url": "https://axium-lab.com/blog/mcp-rug-pull"
+    },
+    {
+     "title": "Microsoft Learn MCPを軽くしたら、10件中5件の本文が消えた",
+     "url": "https://zenn.dev/kazu_aiengineer/articles/learn-mcp-max-token-budget"
+    },
+    {
+     "title": "CLAUDE.md に書いた禁止を、commit の瞬間に止める——標準ライブラリだけの pre-commit フック",
+     "url": "https://zenn.dev/zeuslab/articles/dab4f0aff7d11d"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-08:229",
@@ -3841,6 +3817,26 @@
    "url": "growth.html",
    "date": "2026-12-05",
    "updated": "2026-12-05"
+  },
+  {
+   "id": "growth:2026-12-06:350",
+   "type": "growth",
+   "label": "成長 2026-12-06",
+   "description": "mcpfs(MCPをファイルツリー化するデモ)と、エージェント記憶は生ログ検索が強いという主張を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-06",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "growth:2026-12-06:351",
+   "type": "growth",
+   "label": "成長 2026-12-06",
+   "description": "X検索が汎用ニュースサイトしか返さない日は x_highlights を空にする運用をキュレーション基準に追記した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-06",
+   "updated": "2026-12-06"
   }
  ],
  "edges": [
@@ -4210,24 +4206,25 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 9
+   "weight": 10
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 17
+   "weight": 19
   },
   {
    "source": "source:websearch",
    "target": "archive:2026-10",
-   "kind": "fed"
+   "kind": "fed",
+   "weight": 2
   },
   {
    "source": "source:github",
@@ -4239,7 +4236,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 9
+   "weight": 11
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4250,49 +4247,14 @@
   {
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
-   "kind": "fed"
+   "kind": "fed",
+   "weight": 2
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
    "target": "archive:2026-10",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-07",
-   "kind": "owns"
-  },
-  {
-   "source": "source:websearch",
-   "target": "digest:2026-10-07",
-   "kind": "fed"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-07",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-07",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-07",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-07",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Qiita - ClaudeCode",
-   "target": "digest:2026-10-07",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5687,6 +5649,28 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-06",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-06",
+   "kind": "fed",
+   "weight": 4
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-06",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-06",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5839,43 +5823,23 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 10
+   "weight": 12
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
-   "kind": "changed",
-   "weight": 4
-  },
-  {
-   "source": "archive:2026-10",
-   "target": "knowledge:agent-design",
    "kind": "changed",
    "weight": 5
   },
   {
    "source": "archive:2026-10",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-07",
-   "target": "growth:2026-10-07:227",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-07:227",
-   "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-07",
-   "target": "growth:2026-10-07:228",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-07:228",
    "target": "knowledge:agent-design",
+   "kind": "changed",
+   "weight": 6
+  },
+  {
+   "source": "archive:2026-10",
+   "target": "knowledge:mcp",
    "kind": "changed"
   },
   {
@@ -7125,6 +7089,31 @@
   },
   {
    "source": "growth:2026-12-05:349",
+   "target": "skill:curation",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-06",
+   "target": "growth:2026-12-06:350",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-06:350",
+   "target": "knowledge:mcp",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-06:350",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-06",
+   "target": "growth:2026-12-06:351",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-06:351",
    "target": "skill:curation",
    "kind": "changed"
   },
