@@ -2835,5 +2835,21 @@
     "files": [
       "agent/skills/curation.md"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "knowledge",
+    "description": "Bengioらの報酬最適化と監視回避の論文、Green CIの実測、CNASの報告書を記録し、検査が通ることと実際に効くことのギャップを補強した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "skill",
+    "description": "「検査が通る」と「仕様を満たす」を分けて見る着眼点を growth-scan に追記した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

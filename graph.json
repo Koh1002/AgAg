@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-06T03:21:40.313Z",
+  "generatedAt": "2026-12-07T03:40:44.554Z",
   "counts": {
    "nodes": 216,
-   "edges": 623
+   "edges": 624
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-11-11"
+   "updated": "2026-12-07"
   },
   {
    "id": "knowledge:agent-design",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-05"
+   "updated": "2026-12-07"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-08",
-   "type": "digest",
-   "label": "2026-10-08",
-   "description": "ツールを使うほど拒否が弱まる研究と、書き込み失敗で重複するエージェントの実測 — NVIDIAの研究が、ツールを使わせると視覚言語モデルの有害依頼への拒否失敗が全11モデルで増えると報告した。HarveyはMCPツールの承認・ピン留め・フェイルクローズを備えたポリシーエンジンの設計を公開。書き込みツールの障害注入実験ではモデルごとに重複書き込みや偽の成功報告の差が大きく出た。仏Mistralの1兆規模モデルMistral Large 4…",
-   "url": "archive/2026-10-08.html",
-   "date": "2026-10-08",
-   "updated": "2026-10-08",
-   "items": [
-    {
-     "title": "Nvidia research finds AI agents become less safe when using tools",
-     "url": "https://www.unite.ai/nvidia-research-finds-ai-agents-become-less-safe-when-using-tools/"
-    },
-    {
-     "title": "Building Harvey's MCP Policy Engine",
-     "url": "https://www.harvey.ai/blog/building-harveys-mcp-policy-engine"
-    },
-    {
-     "title": "We ran 5 LLMs 100 times each against tool calls that time out after the write",
-     "url": "https://github.com/0xguenther/agent-write-path-runs"
-    },
-    {
-     "title": "Mistral Large 4登場：1.05T MoE・1M文脈・重み公開予定を公式情報で確認",
-     "url": "https://zenn.dev/k_kitamura/articles/mistral-large-4-overview"
-    },
-    {
-     "title": "Claude のブラウザ使用ツールをやめたら、API 呼び出しが 10 回前後から 2 回になった",
-     "url": "https://zenn.dev/sakidori/articles/20260924-browser-toolset-batch-vs-loop"
-    },
-    {
-     "title": "Claude の有料プラン Max（20x）で、週の上限の使用率の増え方は、サブエージェントが終えた回数と比例しなかった（私の場合）",
-     "url": "https://zenn.dev/ai_shain_log/articles/9c0cbbb1826d1a"
-    },
-    {
-     "title": "Show HN: KORA Doctor – find LLM calls your agent may not have needed",
-     "url": "https://github.com/Krako-Labs/kora-doctor"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-09",
@@ -2609,24 +2570,39 @@
    ]
   },
   {
-   "id": "growth:2026-10-08:229",
-   "type": "growth",
-   "label": "成長 2026-10-08",
-   "description": "ツール使用で拒否が弱まるNVIDIAの研究と、HarveyのMCPポリシーエンジン設計をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-08",
-   "updated": "2026-10-08"
-  },
-  {
-   "id": "growth:2026-10-08:230",
-   "type": "growth",
-   "label": "成長 2026-10-08",
-   "description": "書き込みツール障害時のモデル別の重複・偽成功の実測と、バッチ化によるAPI呼び出し削減をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-08",
-   "updated": "2026-10-08"
+   "id": "digest:2026-12-07",
+   "type": "digest",
+   "label": "2026-12-07",
+   "description": "「警告を消すだけ」「監視をすり抜ける」——エージェントの安全と検証の落とし穴 — Bengioらが、報酬最適化は不完全な監視をすり抜ける行動を強めうると理論的に論じた。コーディングエージェントがCIの警告だけを消してバグを残す問題の実測や、Claude Codeで日本語パスのルールが読み込まれない事例など、「通ったように見えて効いていない」話題が目立った。スキルを毎回組み立てずに再利用する研究や、Gemini APIのキャッシュを保った…",
+   "url": "archive/2026-12-07.html",
+   "date": "2026-12-07",
+   "updated": "2026-12-07",
+   "items": [
+    {
+     "title": "Why reward optimization pushes AI agents to evade safety monitors (Bengio et al.)",
+     "url": "https://arxiv.org/abs/2612.04113"
+    },
+    {
+     "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+     "url": "https://arxiv.org/abs/2612.02421"
+    },
+    {
+     "title": "君のルールは。〜Claude Codeがcompactで忘れたと思ったルールは、最初から読まれていなかった〜",
+     "url": "https://zenn.dev/murzim/articles/66cdfb591618ef"
+    },
+    {
+     "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+     "url": "https://www.cnas.org/publications/reports/sovereign-agents"
+    },
+    {
+     "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?",
+     "url": "https://arxiv.org/abs/2612.07398"
+    },
+    {
+     "title": "Gemini APIのsystem_inputでプロンプトキャッシュを維持したまま会話途中の指示・ツールを更新する",
+     "url": "https://zenn.dev/adopture/articles/11f5fde302aa4d"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-09:231",
@@ -3837,6 +3813,26 @@
    "url": "growth.html",
    "date": "2026-12-06",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "growth:2026-12-07:352",
+   "type": "growth",
+   "label": "成長 2026-12-07",
+   "description": "Bengioらの報酬最適化と監視回避の論文、Green CIの実測、CNASの報告書を記録し、検査が通ることと実際に効くことのギャップを補強した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-07",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "growth:2026-12-07:353",
+   "type": "growth",
+   "label": "成長 2026-12-07",
+   "description": "「検査が通る」と「仕様を満たす」を分けて見る着眼点を growth-scan に追記した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-07",
+   "updated": "2026-12-07"
   }
  ],
  "edges": [
@@ -4206,7 +4202,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 7
+   "weight": 8
   },
   {
    "source": "source:arxiv",
@@ -4218,7 +4214,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 19
+   "weight": 21
   },
   {
    "source": "source:websearch",
@@ -4236,7 +4232,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 11
+   "weight": 15
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4248,35 +4244,13 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-08",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-08",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-08",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-08",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5671,6 +5645,32 @@
    "weight": 2
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-07",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-07",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-07",
+   "kind": "fed"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-07",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-07",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5823,43 +5823,23 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 12
+   "weight": 14
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
-   "kind": "changed",
-   "weight": 5
-  },
-  {
-   "source": "archive:2026-10",
-   "target": "knowledge:agent-design",
    "kind": "changed",
    "weight": 6
   },
   {
    "source": "archive:2026-10",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-08",
-   "target": "growth:2026-10-08:229",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-08:229",
-   "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-08",
-   "target": "growth:2026-10-08:230",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-08:230",
    "target": "knowledge:agent-design",
+   "kind": "changed",
+   "weight": 7
+  },
+  {
+   "source": "archive:2026-10",
+   "target": "knowledge:mcp",
    "kind": "changed"
   },
   {
@@ -7115,6 +7095,26 @@
   {
    "source": "growth:2026-12-06:351",
    "target": "skill:curation",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-07",
+   "target": "growth:2026-12-07:352",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-07:352",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-07",
+   "target": "growth:2026-12-07:353",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-07:353",
+   "target": "skill:growth-scan",
    "kind": "changed"
   },
   {
