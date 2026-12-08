@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "title": "「ハーネスは決めすぎない」論と、LLM審査員の多数決への疑問",
+  "summary": "今日は評価とハーネス設計に関する論文が目立った。Freehand はシェル・メモリ・使用量メーターだけを渡す最小ハーネスで公式ハーネスを上回ったと報告し、別の論文は複数LLM審査員の多数決が単独審査員に劣ることを示した。また SWE-Fuzz は既存のコーディングエージェントだけで大規模ファジングを行い、多数の未知バグを見つけたという。日本語圏ではClaude Codeのdenyルールの限界など、指示とルールの分離に関する実践記事が出ている。X側の話題は信頼できる一次情報を確認できなかったため掲載していない。",
+  "items": [
+    {
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "シェル・自前メモリ・使用量メーターだけをモデルに渡し、残りの判断を任せる汎用ハーネス Freehand の提案。3つのモデル系列・5領域の11設定すべてで、Codex・Claude Code・Gemini CLI の公式ハーネスを平均5.1pt上回り、コストは49%減と報告されている。一方、下位モデルでは公式ハーネスの方が良かった。",
+      "why_useful": "ハーネスに手順や制約を詰め込むほど良いとは限らない、という設計判断の材料になる。",
+      "score": 5
+    },
+    {
+      "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation",
+      "url": "https://arxiv.org/abs/2612.11523",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "AgentDojo のエージェントのトレースで、5ベンダーの審査員による多数決が、事前に固定した単一審査員より最大0.110(balanced accuracy)低かったという検証。ラベルなしの投票だけでは多数決か単独かを選べないことも理論的に示し、小さなラベル付き監査セットが必要と結論づけている。",
+      "why_useful": "エージェント評価で「複数LLMに投票させれば安心」という前提を疑う根拠になる。",
+      "score": 4
+    },
+    {
+      "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+      "url": "https://arxiv.org/abs/2612.11350",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "Codex CLI や Claude Code などの既存コーディングエージェントを、カバレッジ計測の結果を渡しながら繰り返し回すだけのファジング手法。LLVM・GCC・SQLite・OpenSSL など12システムで既存手法を上回り、339件の未知のバグを発見(うち96件が修正済み)と報告されている。",
+      "why_useful": "専用ツールを作らなくても、既存エージェントとフィードバックループだけでセキュリティ作業に使える例。",
+      "score": 4
+    },
+    {
+      "title": "Claude Code安全設定の再設計：denyルール実践と公式の型",
+      "url": "https://zenn.dev/miyan/articles/claude-code-hardening-deny-rules",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "モデルが判断する「指示」と、プログラムが強制する「ルール」を分けて設計する考え方を整理した記事。denyルールはRead/Editなど対象ツールの経路しか止めず、Bash経由の cat は防げないため、サンドボックスなどとの併用が必要だと指摘している。",
+      "why_useful": "denyルールを入れただけで安全と思い込む落とし穴を具体的に示している。",
+      "score": 3
+    },
+    {
+      "title": "CLAUDE.md と AGENTS.md の最新の書き方 ── 論文7本と Anthropic・OpenAI の公式文書から読む",
+      "url": "https://zenn.dev/singularity/articles/claude-md-agents-md-research",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "CLAUDE.md や AGENTS.md の書き方を、論文7本と両社の公式文書から整理したとする記事。本文は今回詳しく確認しておらず、タイトルと概要の範囲での紹介にとどまる。",
+      "why_useful": "指示ファイルの書き方は多くのエージェント運用に共通するため、読む価値がある。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Freehand とLLM審査員多数決の論文の要点を agent/knowledge/agent-design.md に追記した。ハーネス設計と自動評価の判断材料にするため。"
+    },
+    {
+      "type": "knowledge",
+      "description": "denyルールの限界と「指示とルールの分離」を agent/knowledge/security.md に追記した。"
+    }
+  ]
+}

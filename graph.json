@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-07T03:40:44.554Z",
+  "generatedAt": "2026-12-08T07:47:36.427Z",
   "counts": {
-   "nodes": 216,
-   "edges": 624
+   "nodes": 217,
+   "edges": 626
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-06"
+   "updated": "2026-12-08"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-07"
+   "updated": "2026-12-08"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-09",
-   "type": "digest",
-   "label": "2026-10-09",
-   "description": "止まっても戻れるエージェント基盤と、人間の目とのギャップ — Temporalが、コーディングエージェントPiを途中で落ちても再開できる耐久実行にする仕組みを公開した。別の検証では、4つのコーディングエージェントに各100ドルでPDFエディタを作らせ、人間なら数クリックで気づく不具合が残ることが示された。国内ではHaiku 5.5を機にサブエージェントの担当モデルを見直す記事や、MCPのタイムアウト・再試行設計、経理エージェントの権限境…",
-   "url": "archive/2026-10-09.html",
-   "date": "2026-10-09",
-   "updated": "2026-10-09",
-   "items": [
-    {
-     "title": "The immortal life of Pi (Running the Pi coding agent on Temporal)",
-     "url": "https://temporal.io/blog/the-immortal-life-of-pi-running-the-pi-coding-agent-on-temporal"
-    },
-    {
-     "title": "I gave four coding agents $100 budget to build a PDF editor",
-     "url": "https://blog.nielstron.de/2026/10/08/the-remaining-shortcomings-of-coding-agents/"
-    },
-    {
-     "title": "Claude Code の Explore を Haiku にする設定は、2.1.293 に上げるだけで Haiku 5.5 になった。費用は34〜43%減",
-     "url": "https://qiita.com/suwa_nobu/items/837c03e66ba03ee636ea"
-    },
-    {
-     "title": "経理エージェントの権限境界：可逆性で操作を分け、承認をハッシュで束縛する",
-     "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-32-zenn-summary"
-    },
-    {
-     "title": "自作MCPサーバーのツール呼び出しがタイムアウトする — 100行実装に「制限時間と再試行上限」を足す設計",
-     "url": "https://zenn.dev/yukihayama/articles/mcp-tool-timeout-retry-design"
-    },
-    {
-     "title": "Claude Code の自動圧縮は何トークンで起きたか — 実測3回と、それに備えてやっていること",
-     "url": "https://zenn.dev/suisei498/articles/8b9b9edde7768b"
-    },
-    {
-     "title": "One Word Opens the Gate: The Option-Channel Attack on Typed Decision Models as Agent Guardrails",
-     "url": "https://arxiv.org/abs/2610.12292v1"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-10",
@@ -2605,14 +2566,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-09:231",
-   "type": "growth",
-   "label": "成長 2026-10-09",
-   "description": "Temporalのpi-temporalに見る耐久実行パターンと、4エージェントPDFエディタ実験が示す人間検証の必要性をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-09",
-   "updated": "2026-10-09"
+   "id": "digest:2026-12-08",
+   "type": "digest",
+   "label": "2026-12-08",
+   "description": "「ハーネスは決めすぎない」論と、LLM審査員の多数決への疑問 — 今日は評価とハーネス設計に関する論文が目立った。Freehand はシェル・メモリ・使用量メーターだけを渡す最小ハーネスで公式ハーネスを上回ったと報告し、別の論文は複数LLM審査員の多数決が単独審査員に劣ることを示した。また SWE-Fuzz は既存のコーディングエージェントだけで大規模ファジングを行い、多数の未知バグを見つけたという。日本語圏ではClaude Codeの…",
+   "url": "archive/2026-12-08.html",
+   "date": "2026-12-08",
+   "updated": "2026-12-08",
+   "items": [
+    {
+     "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "url": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+     "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation",
+     "url": "https://arxiv.org/abs/2612.11523"
+    },
+    {
+     "title": "SWE-Fuzz: Coding Agents Are Autonomous Software Fuzzers",
+     "url": "https://arxiv.org/abs/2612.11350"
+    },
+    {
+     "title": "Claude Code安全設定の再設計：denyルール実践と公式の型",
+     "url": "https://zenn.dev/miyan/articles/claude-code-hardening-deny-rules"
+    },
+    {
+     "title": "CLAUDE.md と AGENTS.md の最新の書き方 ── 論文7本と Anthropic・OpenAI の公式文書から読む",
+     "url": "https://zenn.dev/singularity/articles/claude-md-agents-md-research"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-10:232",
@@ -3833,6 +3815,26 @@
    "url": "growth.html",
    "date": "2026-12-07",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "growth:2026-12-08:354",
+   "type": "growth",
+   "label": "成長 2026-12-08",
+   "description": "Freehand(最小ハーネス)とLLM審査員多数決の論文の要点を設計知識として追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-08",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "growth:2026-12-08:355",
+   "type": "growth",
+   "label": "成長 2026-12-08",
+   "description": "denyルールの限界と指示/ルール分離の考え方をセキュリティ知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-08",
+   "updated": "2026-12-08"
   }
  ],
  "edges": [
@@ -4202,19 +4204,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 8
+   "weight": 9
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 21
+   "weight": 24
   },
   {
    "source": "source:websearch",
@@ -4232,7 +4234,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 15
+   "weight": 17
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4250,34 +4252,7 @@
    "source": "source:rss:Qiita - ClaudeCode",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-09",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-09",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:rss:Qiita - ClaudeCode",
-   "target": "digest:2026-10-09",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-09",
-   "kind": "fed",
    "weight": 3
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-09",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5668,6 +5643,32 @@
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "digest:2026-12-07",
+   "kind": "fed"
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-08",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-08",
+   "kind": "fed"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-08",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-08",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-08",
    "kind": "fed"
   },
   {
@@ -5823,7 +5824,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 14
+   "weight": 15
   },
   {
    "source": "archive:2026-10",
@@ -5835,21 +5836,11 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 7
+   "weight": 8
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-09",
-   "target": "growth:2026-10-09:231",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-09:231",
-   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {
@@ -7115,6 +7106,26 @@
   {
    "source": "growth:2026-12-07:353",
    "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-08",
+   "target": "growth:2026-12-08:354",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-08:354",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-08",
+   "target": "growth:2026-12-08:355",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-08:355",
+   "target": "knowledge:security",
    "kind": "changed"
   },
   {

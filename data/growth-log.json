@@ -2851,5 +2851,21 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "knowledge",
+    "description": "Freehand(最小ハーネス)とLLM審査員多数決の論文の要点を設計知識として追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "knowledge",
+    "description": "denyルールの限界と指示/ルール分離の考え方をセキュリティ知識に追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
   }
 ]
