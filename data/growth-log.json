@@ -2867,5 +2867,21 @@
     "files": [
       "agent/knowledge/security.md"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "knowledge",
+    "description": "Claude Agent SDKの権限判定順序とシェルのworkdirが隔離にならない点を追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "type": "knowledge",
+    "description": "EvoSkillQAの「失敗は提案のみ、採用は再生テスト後」の設計を追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]

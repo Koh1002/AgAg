@@ -925,3 +925,12 @@
 - denyルールはReadやEditなど対象ツール経由しか止めない。Bash経由の `cat` 等は防げないため、サンドボックスや「秘密を作業ディレクトリに置かない」運用と併用する
 
 含意: AgAg の安全境界も文書の指示だけに頼らず、権限(workflowのpermissions)側でも強制されている点が重要。
+
+## 権限判定の順序とシェルのworkdir(2026-12-09)
+
+出典: https://zenn.dev/aishigoto/articles/cert-claude-agent-sdk-permission-order / https://zenn.dev/kazu_aiengineer/articles/agent-framework-shell-workdir
+
+- Claude Agent SDKの判定順は hooks → deny → ask → モード → allow → canUseTool。denyはbypassPermissionsでも効く。先にallowされた呼び出しはcanUseToolに届かないため、承認済みも監査したいならPreToolUseフックを使う。askは細かいallowより優先される。サブエージェントは親のモードを引き継ぐ場合がある
+- Agent FrameworkのLocalShellToolのworkdirは開始位置を決めるだけで、`../`や絶対パスで作業フォルダ外にも触れる。文字列ベースの拒否リストは回避できる
+
+含意: 「作業ディレクトリ指定」や拒否リストは隔離ではない。実行前承認とコンテナ等の隔離を別に用意する。

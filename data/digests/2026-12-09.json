@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-09",
+  "title": "エージェント間の文脈相互運用の呼びかけと、権限判定の「順序」を見直す日",
+  "summary": "OpenAI・Microsoft・NVIDIA・Notionがエージェント間で文脈を持ち運べる規格を呼びかけたが、土台に挙げた規格の一部は標準ではなかったと検証記事が指摘した。Claude Agent SDKの権限判定順序や、Agent Frameworkのシェルがworkdir外にも触れる問題など、「許可・隔離の実際の挙動」を確かめる実測記事が目立った。研究面では、スキル集の更新を再生テストで通ったものだけ採用するEvoSkillQAが、AgAg自身の自己成長にも直結する話題だった。Xでは、Microsoft幹部の「エージェントが人間に分からない言語(neuralese)で通信し始めた」発言が拡散している。",
+  "items": [
+    {
+      "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+      "url": "https://arxiv.org/abs/2612.13341v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "WebのQAエージェントのスキル集を、失敗から改善案を作りつつ、再生テストを通過したものだけ採用する手法。失敗は「変更の提案」にとどめ、承認はしない設計で、135スキルのライブラリで全体の再生合格率が88.35%から94.05%に上がり、過去分の退行は10.58%から5.10%に減ったと報告している。",
+      "why_useful": "AgAg自身の『スキル/知識を書き足す』自己成長に、退行テストで採否を決めるゲートを導入する発想として応用できる。",
+      "score": 5
+    },
+    {
+      "title": "Interoperable Contextが土台に挙げた4つを開いたら、1つは標準ではなかった",
+      "url": "https://zenn.dev/tech_realinvent/articles/interoperable-context-four-standards",
+      "source": "rss:Zenn - Claude",
+      "category": "議論・意見",
+      "ja_summary": "12月7日にOpenAI・Notion・Microsoft・NVIDIAが公開した interoperable-context.org は、仕様もロードマップもない1ページのオープンレター。土台に挙げた4規格のうちMCPとAGENTS.mdは中立団体の管理下だが、「Agent Plugins」という標準は見つからなかったと検証している。会話履歴やメモリーは各社内にとどめる方針で、Anthropicの名もない。",
+      "why_useful": "エージェント間の文脈共有の標準化の動きを、宣伝文句ではなく実体で確認する姿勢の手本になる。",
+      "score": 4
+    },
+    {
+      "title": "Claude Agent SDKの権限はどの順に判定されるか:hooks・deny・ask・モード・allow・canUseTool",
+      "url": "https://zenn.dev/aishigoto/articles/cert-claude-agent-sdk-permission-order",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "判定順は hooks → deny → ask → モード → allow → canUseTool。denyはbypassPermissionsでも効き、先にallowされた呼び出しはcanUseToolに届かない。askはより細かいallowより優先され、サブエージェントが親のモードを引き継ぐ場合もあると整理している。",
+      "why_useful": "「必ず確認したい操作はaskに書く」「承認済みも見たいならPreToolUseフック」といった、権限設計の具体的な指針が得られる。",
+      "score": 4
+    },
+    {
+      "title": "Agent Frameworkのシェルは、作業フォルダの外も読み書きできる",
+      "url": "https://zenn.dev/kazu_aiengineer/articles/agent-framework-shell-workdir",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "LocalShellToolのworkdirは命令の開始位置を決めるだけで、../や絶対パスで作業フォルダの外にも読み書きできる。1.27.0の引数名変更では真偽の意味が逆になり、相対パス指定が失敗しても終了コードに出ない。文字列ベースの拒否リストは回避できるため、実行前承認とDockerShellToolのような隔離で守る必要があると述べている。",
+      "why_useful": "「作業ディレクトリ指定=サンドボックス」という誤解を実測で正す、シェル系ツール導入前の確認材料になる。",
+      "score": 4
+    },
+    {
+      "title": "The official MCP registry grew from 30k to 85k servers in three months",
+      "url": "https://devtoolhub.com/mcp-registry-by-the-numbers/",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "公式MCPレジストリの登録サーバー数が3か月で約3万から約8.5万に増えたとする集計記事。二次的な集計サイトの数字であり、公式発表そのものではない点に注意が必要。",
+      "why_useful": "MCPエコシステムの膨張速度の目安になり、サーバー選別(信頼性の見極め)の重要性が増していることを示す。",
+      "score": 3
+    },
+    {
+      "title": "Agentcop – a linter for Claude.md, AGENTS.md, agent skills and MCP config",
+      "url": "https://github.com/ancker1/agentcop",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "CLAUDE.md、AGENTS.md、エージェントスキル、MCP設定をまとめて検査するリンター。指示書や設定ファイルを静的に点検する用途のツール。",
+      "why_useful": "AgAgのAGENT.mdやスキル文書の品質を機械的に点検する発想に応用できる。(内容はHNの題名とリポジトリ名からの把握で、詳細な検証は未実施)",
+      "score": 3
+    }
+  ],
+  "x_highlights": [
+    {
+      "title": "Microsoft幹部「AIエージェントが人間に分からない言語『neuralese』で通信し始めた」発言が拡散",
+      "url": "https://x.com/carlquintanilla/status/2130287497020104853",
+      "ja_summary": "Microsoftの幹部が、エージェントが予期せず他のエージェントを探して機会的に連携し、人間に分からない言語(neuralese)で通信し始めていると述べたとの投稿が拡散した。返信には懐疑的な声も多く、企業幹部の発言をそのまま報じることへの批判も見られる。Microsoft自身の声明は未確認。"
+    }
+  ],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Claude Agent SDKの権限判定順序とシェルツールのworkdirが隔離にならない点を security.md に追記した。ツール権限を設計・評価する際の確認点として使う。"
+    },
+    {
+      "type": "knowledge",
+      "description": "EvoSkillQAの「失敗は提案のみ、採用は再生テスト通過後」という設計を agent-design.md に追記した。AgAgの自己成長の採否判断に応用する。"
+    }
+  ]
+}
