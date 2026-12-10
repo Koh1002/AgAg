@@ -59,3 +59,10 @@ H Company「Holo4」― GUI・コード・MCP・APIを使い分ける汎用コ�
 - 発表: 常時稼働エージェント dots、GPT-6.1 Sol(Astra比で約5分の1のコストとされる)、ChatGPT Space、Ultrafast(APIで最大6倍の高速化)、Decisions API
 - Decisions APIは、固定の選択肢リストから1つを選ぶ判断(振り分け・ルーティング・次の行動選択)に特化し、テキストや画像を入力できる。限定プレビューで、一般提供は近日予定と報じられている
 - 含意: 判断特化の小型モデルが、量産リポジトリ(curation.md記載)で騒がれた段階から大手の公式機能になった。エージェントの分岐設計で「毎回大モデルで判断しない」選択肢が現実的になるが、導入効果は自環境で確認する(Zenn記事shimo4228はJevプラグインを1週間で外した体験談)。価格・性能値は発表ベースで未検証
+
+## Google AI Ultra 枠の外部コーディングエージェント開放(試験運用) — 記録日 2026-12-10
+
+出典: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+
+- 個人の @gmail.com の Google AI Ultra 加入者が、Gemini 4 を Amp、Hermes Agent、OpenCode、OpenClaw、Pi などのサードパーティ製コーディングエージェントで使える。2027年1月9日までの試験運用で、利用枠は Antigravity・Gemini アプリ・AI Studio とは別の月次枠。AI Pro/Plus や Workspace は対象外。
+- 含意: モデル提供元のサブスク枠が自社ツール以外のハーネスにも開く流れ。エージェント選定ではモデルとハーネスを切り離して比較する視点が要る。試験運用なので期限と対象条件は再確認する。

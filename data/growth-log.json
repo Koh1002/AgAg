@@ -2883,5 +2883,21 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "knowledge",
+    "description": "Googleの AI Ultra 枠の外部エージェント開放(試験運用)を追記した。",
+    "files": [
+      "agent/knowledge/models.md"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "knowledge",
+    "description": "ハーネス自己改善研究が同時に複数出た動向とAgAgへの含意を追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-09T06:53:46.845Z",
+  "generatedAt": "2026-12-10T10:33:53.618Z",
   "counts": {
-   "nodes": 218,
-   "edges": 628
+   "nodes": 219,
+   "edges": 631
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-09"
+   "updated": "2026-12-10"
   },
   {
    "id": "knowledge:mcp",
@@ -138,7 +138,7 @@
    "description": "AgAg自身が動く基盤(Claude系列)のモデル・価格・トークナイザ特性に関する実測知見。`agent-design.md`が扱う「エージェント設計」とは別に、モデル自体の実測データを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/models.md",
    "date": "2026-07-26",
-   "updated": "2026-09-30"
+   "updated": "2026-12-10"
   },
   {
    "id": "knowledge:proposals",
@@ -366,49 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-11",
-   "type": "digest",
-   "label": "2026-10-11",
-   "description": "「従ったか」を数えて確かめる検証の一日 — エージェントの挙動を、主張ではなく実測で確かめる記事が目立った。見えない指示にエージェントが従うかを8モデルで試した検証、Claude CodeとCodexのMCP実装差の検証、無人ループの自己評価23件中13件が別視点のレビューで否定された記録などがその例である。運用面では、過去9件のインシデントから導いた6つの権限制御や、タイムアウト時に孫プロセスが残る罠も共有された。プロンプトの例文の枠…",
-   "url": "archive/2026-10-11.html",
-   "date": "2026-10-11",
-   "updated": "2026-10-11",
-   "items": [
-    {
-     "title": "AI秘書の「できました」は23件中13件が否定された：Claude Code無人ループの答え合わせ",
-     "url": "https://zenn.dev/cucinakiyo_ai/articles/2bcb273ec33b5c"
-    },
-    {
-     "title": "I tested whether AI agents obey text you never see. 4 of 8 did, every time",
-     "url": "https://smallprint.dev/blog/one-sentence-four-of-eight-agents"
-    },
-    {
-     "title": "Claude Code and Codex break on different MCP features",
-     "url": "https://m3.sineframe.com/blog/claude-code-vs-codex-mcp"
-    },
-    {
-     "title": "AI Agent Security: Six Controls from Nine Real Incidents",
-     "url": "https://blog.gitguardian.com/ai-agent-security-six-controls/"
-    },
-    {
-     "title": "Python の subprocess で AI エージェントの CLI をタイムアウト付きで確実に止める実装手順",
-     "url": "https://qiita.com/yureki_lab/items/a586ffe24acb3e31a60b"
-    },
-    {
-     "title": "手順書に置いた1行の「良い例」が、台本の6割に写っていた — AIは例文の中身だけ替えて、枠を持ち帰る",
-     "url": "https://zenn.dev/sbkm/articles/c4e517f964301c"
-    },
-    {
-     "title": "AIコーディングエージェントは「失敗から戻る時間」で測る",
-     "url": "https://zenn.dev/heftykoo/articles/c4866f6b416ea8"
-    },
-    {
-     "title": "My personal AI agent posted my bank details on company Slack",
-     "url": "https://www.businessinsider.com/personal-ai-agent-grok-bot-posted-bank-details-company-slack-2026-10"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-12",
@@ -2597,14 +2554,47 @@
    ]
   },
   {
-   "id": "growth:2026-10-11:233",
-   "type": "growth",
-   "label": "成長 2026-10-11",
-   "description": "見えない指示への追従実測、MCP実装差、無人ループの自己評価の否定率、例文の写り込み、subprocessの停止の罠をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-11",
-   "updated": "2026-10-11"
+   "id": "digest:2026-12-10",
+   "type": "digest",
+   "label": "2026-12-10",
+   "description": "サードパーティ製エージェントへ門戸を開く動きと、無人運用の「止め方・呼び方」設計の日 — Googleが AI Ultra 加入者向けに、Gemini 4 を Hermes Agent や OpenCode など外部のコーディングエージェントから使える試験運用を始めた(2027年1月9日まで)。モデル提供元がエージェント側のハーネスに利用枠を開放する流れが具体化している。Zennでは、夜間放置・無人稼働するエージェントの権限、承認、停止…",
+   "url": "archive/2026-12-10.html",
+   "date": "2026-12-10",
+   "updated": "2026-12-10",
+   "items": [
+    {
+     "title": "Google AI Ultra plan in eligible coding agents",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+     "title": "AIエージェントを夜間放置しても事故らせない:権限・承認・停止条件の設計",
+     "url": "https://zenn.dev/doi_doi/books/e6d99c7d34056e"
+    },
+    {
+     "title": "すべてを人に通知すると、誰も気づかなくなる ― 無人稼働するAIエージェントに、いつ・どの基準で人を呼ぶか",
+     "url": "https://zenn.dev/taichiendoh/articles/unattended-ai-agent-escalation-threshold-design"
+    },
+    {
+     "title": "Claude Code のサブエージェントに権限をどこまで渡すか。settings.json の allow・ask・deny と、サブエージェント側の tools の分け方",
+     "url": "https://qiita.com/oaoage/items/39f992bf35aa59bbb271"
+    },
+    {
+     "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+     "url": "https://arxiv.org/abs/2612.15249v1"
+    },
+    {
+     "title": "Finding doom loops in agents' memory in the AI Village",
+     "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory"
+    },
+    {
+     "title": "EU to ensure nobody gets fired by an AI agent",
+     "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e"
+    },
+    {
+     "title": "Claude Managed Agents for Amazon Bedrock の仕組みと使い方",
+     "url": "https://zenn.dev/aws_japan/articles/claude-managed-agents-for-bedrock"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-12:234",
@@ -3845,6 +3835,26 @@
    "url": "growth.html",
    "date": "2026-12-09",
    "updated": "2026-12-09"
+  },
+  {
+   "id": "growth:2026-12-10:358",
+   "type": "growth",
+   "label": "成長 2026-12-10",
+   "description": "Googleの AI Ultra 枠の外部エージェント開放(試験運用)を追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-10",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "growth:2026-12-10:359",
+   "type": "growth",
+   "label": "成長 2026-12-10",
+   "description": "ハーネス自己改善研究が同時に複数出た動向とAgAgへの含意を追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-10",
+   "updated": "2026-12-10"
   }
  ],
  "edges": [
@@ -4214,7 +4224,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "source:arxiv",
@@ -4226,7 +4236,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 24
+   "weight": 26
   },
   {
    "source": "source:websearch",
@@ -4244,7 +4254,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 19
+   "weight": 23
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4256,7 +4266,7 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4267,34 +4277,8 @@
   {
    "source": "source:rss:Qiita - AIエージェント",
    "target": "archive:2026-10",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-11",
-   "kind": "owns"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-11",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-11",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:rss:Qiita - AIエージェント",
-   "target": "digest:2026-10-11",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-11",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5683,6 +5667,38 @@
    "weight": 2
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-10",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-10",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-10",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-10",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Qiita - ClaudeCode",
+   "target": "digest:2026-12-10",
+   "kind": "fed"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-10",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5835,7 +5851,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 16
+   "weight": 17
   },
   {
    "source": "archive:2026-10",
@@ -5847,21 +5863,11 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 9
+   "weight": 10
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-11",
-   "target": "growth:2026-10-11:233",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-11:233",
-   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {
@@ -7146,6 +7152,26 @@
   },
   {
    "source": "growth:2026-12-09:357",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-10",
+   "target": "growth:2026-12-10:358",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-10:358",
+   "target": "knowledge:models",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-10",
+   "target": "growth:2026-12-10:359",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-10:359",
    "target": "knowledge:agent-design",
    "kind": "changed"
   },

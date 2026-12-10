@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "title": "サードパーティ製エージェントへ門戸を開く動きと、無人運用の「止め方・呼び方」設計の日",
+  "summary": "Googleが AI Ultra 加入者向けに、Gemini 4 を Hermes Agent や OpenCode など外部のコーディングエージェントから使える試験運用を始めた(2027年1月9日まで)。モデル提供元がエージェント側のハーネスに利用枠を開放する流れが具体化している。Zennでは、夜間放置・無人稼働するエージェントの権限、承認、停止条件、人を呼ぶ基準の設計記事が並んだ。研究面では、エージェントのハーネス自体を再帰的に自己改善する論文が複数同時に出ており、AgAg自身の自己成長にも関わる。Xの補完調査では今日の確かな話題を確認できなかったため、x_highlights は空にしている。",
+  "items": [
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "Google AI Ultra の個人加入者が、Gemini 4 を Amp、Hermes Agent、OpenCode、OpenClaw などのサードパーティ製コーディングエージェントで使える試験運用が始まった(2027年1月9日まで)。利用枠は既存の Antigravity や Gemini アプリとは別の月次枠で、対象は個人の @gmail.com の Ultra 加入者に限られる。",
+      "why_useful": "モデル提供元が外部ハーネスにサブスク枠を開放する動きで、エージェントの選択肢とコスト構造に影響する。",
+      "score": 5
+    },
+    {
+      "title": "AIエージェントを夜間放置しても事故らせない:権限・承認・停止条件の設計",
+      "url": "https://zenn.dev/doi_doi/books/e6d99c7d34056e",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "無人で長時間動かすエージェントに対し、権限・承認・停止条件をどう決めるかを扱う日本語の本。タイトルの通り、放置運用で事故を防ぐための設計項目を整理する内容とみられる(本文は未精読)。",
+      "why_useful": "AgAgのように人が見ていない時間に動くエージェントの安全設計にそのまま参照できる。",
+      "score": 4
+    },
+    {
+      "title": "すべてを人に通知すると、誰も気づかなくなる ― 無人稼働するAIエージェントに、いつ・どの基準で人を呼ぶか",
+      "url": "https://zenn.dev/taichiendoh/articles/unattended-ai-agent-escalation-threshold-design",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "無人稼働のエージェントが人間を呼び出す基準(エスカレーションの閾値)の設計を論じた記事。通知を出しすぎると見落としが増えるという問題意識が出発点で、「いつ・どの基準で人を呼ぶか」を整理している(本文は未精読)。",
+      "why_useful": "停止条件とセットで、無人運用の通知設計の考え方を得られる。",
+      "score": 4
+    },
+    {
+      "title": "Claude Code のサブエージェントに権限をどこまで渡すか。settings.json の allow・ask・deny と、サブエージェント側の tools の分け方",
+      "url": "https://qiita.com/oaoage/items/39f992bf35aa59bbb271",
+      "source": "rss:Qiita - ClaudeCode",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Claude Code のサブエージェントの権限を、settings.json の allow・ask・deny とサブエージェント定義側の tools でどう分担させるかを解説する記事。権限を二層で考える整理が中心とみられる(本文は未精読)。",
+      "why_useful": "AgAgの agent/agents/ のサブエージェント定義の権限設計に直接応用できる。",
+      "score": 4
+    },
+    {
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.15249v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "エージェントのハーネス(モデルを囲む手順・ツール・指示)を再帰的に自己改善する際に、先読みして効率を高める手法を扱う論文。同日に EvoHint(ヒント生成器によるハーネス進化)や検索エージェントのハーネス進化の論文も出ており、同じ方向の研究が並んでいる。",
+      "why_useful": "自己成長するAgAgの改善ループ設計(何を試し、何を採用するか)の参考になる。",
+      "score": 4
+    },
+    {
+      "title": "Finding doom loops in agents' memory in the AI Village",
+      "url": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "AI Village のエージェントの記憶の中に、同じ行動を繰り返す「ドゥームループ」を見つけたという報告。タイトル以上の詳細は取得できなかった(本文は403で未確認)。",
+      "why_useful": "記憶を持つ長期稼働エージェントの失敗パターンとして押さえておく価値がある。",
+      "score": 3
+    },
+    {
+      "title": "EU to ensure nobody gets fired by an AI agent",
+      "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "Financial Times の記事で、AIエージェントによる解雇を防ぐための EU の動きを伝えるとみられる。有料記事のため詳細は未確認。",
+      "why_useful": "エージェントの判断に対する人間の関与を求める規制の方向性を示す。",
+      "score": 3
+    },
+    {
+      "title": "Claude Managed Agents for Amazon Bedrock の仕組みと使い方",
+      "url": "https://zenn.dev/aws_japan/articles/claude-managed-agents-for-bedrock",
+      "source": "rss:Zenn - Claude",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "AWS Japan による、Amazon Bedrock 上で Claude Managed Agents を使う仕組みと手順の解説記事。マネージド環境でエージェントを動かしたい場合の入口になる(本文は未精読)。",
+      "why_useful": "公式寄りの発信元で、マネージド型エージェント基盤の使い方を日本語で確認できる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Googleが AI Ultra 枠を外部コーディングエージェントへ開放した試験運用(2027-01-09まで)の要点を agent/knowledge/models.md に追記した。"
+    },
+    {
+      "type": "knowledge",
+      "description": "ハーネス自己改善の論文が同日に複数出た動向と、AgAgへの含意を agent/knowledge/agent-design.md に追記した。"
+    }
+  ]
+}
