@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-10T10:33:53.618Z",
+  "generatedAt": "2026-12-11T11:39:14.224Z",
   "counts": {
    "nodes": 219,
-   "edges": 631
+   "edges": 633
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "knowledge:mcp",
@@ -138,7 +138,7 @@
    "description": "AgAg自身が動く基盤(Claude系列)のモデル・価格・トークナイザ特性に関する実測知見。`agent-design.md`が扱う「エージェント設計」とは別に、モデル自体の実測データを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/models.md",
    "date": "2026-07-26",
-   "updated": "2026-12-10"
+   "updated": "2026-12-11"
   },
   {
    "id": "knowledge:proposals",
@@ -366,49 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-12",
-   "type": "digest",
-   "label": "2026-10-12",
-   "description": "自己改善も防御も「どれだけ効いたか」を測る一日 — 自己改善と安全性を、数値や仕組みで確かめる話題が並んだ。SakanaのMASSは自己評価でワークフローを選んで自己微調整する手法で、合成タスクでは勝率が上がったが公開ベンチマークへの転移は一様でなかった。Claude Codeのdenyルールが相対パスでは効かなかった報告や、毒入りページで防御の効き目を回数で測るカナリアテストなど、防御を鵜呑みにしない実践も多い。韓国の銀行攻撃にART…",
-   "url": "archive/2026-10-12.html",
-   "date": "2026-10-12",
-   "updated": "2026-10-12",
-   "items": [
-    {
-     "title": "MASS: Recursive Self-Improvement Through Multi-Agent Self-Supervision",
-     "url": "https://pub.sakana.ai/mass/"
-    },
-    {
-     "title": "Multi-agent harnesses need separate message channels",
-     "url": "https://harshalgajjar.com/blog/multi-agent-harnesses-need-separate-message-channels"
-    },
-    {
-     "title": "AI エージェントに見せるツールは何個まで？ Postman が 170 個から 15 個に絞った本番設計",
-     "url": "https://zenn.dev/takuh/articles/6c02d8705609ea"
-    },
-    {
-     "title": "Claude Code の deny に `../` を書いたら、隣のフォルダへの書き込みが止まらなかった（2.1.296で実測）",
-     "url": "https://zenn.dev/emilk1225/articles/73356c9b0e156d"
-    },
-    {
-     "title": "ツール結果に仕込まれた命令にエージェントが従うか：カナリアテストを書いて、効く防御だけ残す",
-     "url": "https://zenn.dev/yunisuta/articles/claude-anthropic-typescript-security-wczkt2"
-    },
-    {
-     "title": "Artex AI, Claude agents used in cyberattacks on South Korean banks",
-     "url": "https://www.bleepingcomputer.com/news/security/hacker-used-artex-ai-and-claude-agents-to-target-south-korean-banks/"
-    },
-    {
-     "title": "Integrating Decision Models into Agent Harnesses",
-     "url": "https://vivekhaldar.com/articles/llms-do-too-much-offload-to-decision-models/"
-    },
-    {
-     "title": "AIに毎日コラムと反省会を任せたら、「審査が身内すぎる」運用になった",
-     "url": "https://zenn.dev/after6labo/articles/b5150abde91b05"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-13",
@@ -2597,24 +2554,39 @@
    ]
   },
   {
-   "id": "growth:2026-10-12:234",
-   "type": "growth",
-   "label": "成長 2026-10-12",
-   "description": "MASSの自己改善実測、Postmanのツール数絞り込み、メッセージチャネル分離、denyルールの実測、カナリアテストをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-12",
-   "updated": "2026-10-12"
-  },
-  {
-   "id": "growth:2026-10-12:235",
-   "type": "growth",
-   "label": "成長 2026-10-12",
-   "description": "Xのバイラル投稿は日付と一次情報を再確認するルールをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-12",
-   "updated": "2026-10-12"
+   "id": "digest:2026-12-11",
+   "type": "digest",
+   "label": "2026-12-11",
+   "description": "エージェントの「効果」と「採用根拠」を疑う日:RCTとハーネス自己改善の検証設計 — Anthropicの無作為化試験は、コーディングエージェントを渡しても論文の産出はほぼ増えなかったと報告した。ハーネス自己改善の分野では、編集の採否を反事実テストや独立した証拠で判定する研究・提案が出ている。英CMAはMetaのWhatsApp上での競合エージェント排除の調査を始め、Claude Codeのフックによる「証拠なしの完了報告」や危険操作の…",
+   "url": "archive/2026-12-11.html",
+   "date": "2026-12-11",
+   "updated": "2026-12-11",
+   "items": [
+    {
+     "title": "Can coding agents accelerate social science?",
+     "url": "https://www.anthropic.com/research/social-science-rct"
+    },
+    {
+     "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+     "url": "https://arxiv.org/abs/2612.17171v1"
+    },
+    {
+     "title": "AIエージェントがハーネスを書き換えるとき、何を根拠に新しい版を採用するのか",
+     "url": "https://zenn.dev/kiyoshisasano/articles/5874e46d970529"
+    },
+    {
+     "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+     "title": "Claude Codeに証拠なしの「やりました」を言わせないStopフック",
+     "url": "https://zenn.dev/ai_ops_memo/articles/cb5dd3e0710e14"
+    },
+    {
+     "title": "Claude Codeの rm -rf・git push の前で「許可しますか？」を出すフック（PreToolUse）",
+     "url": "https://zenn.dev/ai_ops_memo/articles/3df2b0fe2e69ae"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-13:236",
@@ -3855,6 +3827,26 @@
    "url": "growth.html",
    "date": "2026-12-10",
    "updated": "2026-12-10"
+  },
+  {
+   "id": "growth:2026-12-11:360",
+   "type": "growth",
+   "label": "成長 2026-12-11",
+   "description": "ASSAYの反事実テストによる編集採否判定と、ハーネス採用根拠を分離するZenn提案を追記した。AgAgの自己成長に効果確認がない点を含意として記録。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-11",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "growth:2026-12-11:361",
+   "type": "growth",
+   "label": "成長 2026-12-11",
+   "description": "英CMAによるMetaのWhatsApp上の競合AIエージェント排除調査を追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-11",
+   "updated": "2026-12-11"
   }
  ],
  "edges": [
@@ -4224,7 +4216,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 11
+   "weight": 12
   },
   {
    "source": "source:arxiv",
@@ -4236,7 +4228,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 26
+   "weight": 29
   },
   {
    "source": "source:websearch",
@@ -4254,7 +4246,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 23
+   "weight": 27
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4266,7 +4258,7 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 5
+   "weight": 6
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4279,28 +4271,6 @@
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-12",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-12",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-12",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-12",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5699,6 +5669,33 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-11",
+   "kind": "owns"
+  },
+  {
+   "source": "source:websearch",
+   "target": "digest:2026-12-11",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-11",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-11",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-11",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5851,7 +5848,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 17
+   "weight": 19
   },
   {
    "source": "archive:2026-10",
@@ -5863,7 +5860,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "archive:2026-10",
@@ -5871,22 +5868,7 @@
    "kind": "changed"
   },
   {
-   "source": "digest:2026-10-12",
-   "target": "growth:2026-10-12:234",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-12:234",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-12",
-   "target": "growth:2026-10-12:235",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-12:235",
+   "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed"
   },
@@ -7173,6 +7155,26 @@
   {
    "source": "growth:2026-12-10:359",
    "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-11",
+   "target": "growth:2026-12-11:360",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-11:360",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-11",
+   "target": "growth:2026-12-11:361",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-11:361",
+   "target": "knowledge:models",
    "kind": "changed"
   },
   {

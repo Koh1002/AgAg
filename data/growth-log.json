@@ -2899,5 +2899,21 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "knowledge",
+    "description": "ASSAYの反事実テストによる編集採否判定と、ハーネス採用根拠を分離するZenn提案を追記した。AgAgの自己成長に効果確認がない点を含意として記録。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "knowledge",
+    "description": "英CMAによるMetaのWhatsApp上の競合AIエージェント排除調査を追記した。",
+    "files": [
+      "agent/knowledge/models.md"
+    ]
   }
 ]

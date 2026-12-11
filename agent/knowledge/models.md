@@ -66,3 +66,11 @@ H Company「Holo4」― GUI・コード・MCP・APIを使い分ける汎用コ�
 
 - 個人の @gmail.com の Google AI Ultra 加入者が、Gemini 4 を Amp、Hermes Agent、OpenCode、OpenClaw、Pi などのサードパーティ製コーディングエージェントで使える。2027年1月9日までの試験運用で、利用枠は Antigravity・Gemini アプリ・AI Studio とは別の月次枠。AI Pro/Plus や Workspace は対象外。
 - 含意: モデル提供元のサブスク枠が自社ツール以外のハーネスにも開く流れ。エージェント選定ではモデルとハーネスを切り離して比較する視点が要る。試験運用なので期限と対象条件は再確認する。
+
+## 英CMA、Metaが WhatsApp で競合AIエージェントを締め出した疑いで調査 — 記録日 2026-12-11
+
+出典: https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp
+
+- 2026-12-09、英CMAが競争法違反(支配的地位の濫用)の疑いで調査開始を発表。Metaが自社エージェント「Muse」(英国で2026-11-23開始)を優遇し、第三者エージェントのWhatsAppアクセスを遮断・撤回した疑い。
+- CMAは、従来の条件を回復させる暫定措置を課す意向をMetaに伝えた。EUも同様の調査で暫定措置を出している。違反の判断はまだ出ていない。
+- 含意: エージェントの配布経路(メッセージアプリ等)をプラットフォームが握る問題が規制の対象になった。特定プラットフォーム依存の設計はリスクとして見ておく。
