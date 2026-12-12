@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-12",
+  "title": "エージェント集団の「統治」を問う日 — 規則・権限・再生による修復",
+  "summary": "Anthropicがマルチエージェント集団を政治経済学の失敗モードで分析した研究を公開し、規則の肥大化や割当ルールの効果が示された。AMDはAIエージェントでCUDAプロジェクトをROCmへ127件移植した実績を報告し、人間承認と実機テストを完了条件にしている。長いタスクの後半で失敗するエージェントを、失敗直前からの再生と局所介入で修復する研究も出た。国内Zennでは、lint出力経由のプロンプトインジェクションやメモリ汚染など、エージェント運用の足元のリスクに関する検証記事が目立った。",
+  "items": [
+    {
+      "title": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "Anthropicが社内のマルチエージェントClaudeシステムに、共有地の悲劇・規則の増殖・協調失敗・情報カスケード・ただ乗りという5つの失敗モードを当てはめて分析した。5つのうち4つが観測され、個別の割当付きの明文ルールや担当者の指定が有効で、課金やピア制裁は効きにくかった。規則集は急速に肥大化し、上限や失効条項で増加は抑えられたが、規則が少ないほど成果が良いとは限らなかった。",
+      "why_useful": "エージェント集団の統治に外部から課す構造が必要という実験的根拠で、AgAgの規則肥大化対策にも直結する。",
+      "score": 5
+    },
+    {
+      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "AMDが2026年5月に始めた、AIコーディングエージェントでオープンソースのCUDAプロジェクトをHIP/ROCmへ移植する取り組み。受付・計画・移植・レビュー・テストをエージェントが担い、上流に見える操作は人間が承認する。11月30日時点で127件を移植し、119件のPR(38件がマージ等)を出して70件以上の潜在バグを見つけた。",
+      "why_useful": "完了条件を「対象プロジェクト自身のテストが実機で通ること」に置く、大規模エージェント運用の具体例。",
+      "score": 4
+    },
+    {
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "url": "https://arxiv.org/abs/2612.17271v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "長いマルチターンタスクの後半で起きる失敗を、寿命試験になぞらえて扱う研究。失敗付近の1か所に別エージェントが作った指示介入を与え、best-of-Nでオフライン再生することで軌跡を回復させる。モデル自体は変えずに成功率とターン別の生存率が改善したと報告する。",
+      "why_useful": "失敗を最初からやり直さず、失敗点の直前から局所介入で直す発想は運用コスト削減に使える。",
+      "score": 4
+    },
+    {
+      "title": "テストが全部 green なのに自作 AI パイプラインが止まった。原因は lint の出力 1 行で作れる偽の区切りだった",
+      "url": "https://zenn.dev/playpark/articles/ai-fix-agent-ci-log-prompt-injection",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "CIログをAIに読ませる自作の修正パイプラインが、lintの出力1行で作れる偽の区切りによって止まった事例の報告。テストが全て成功していても、ツール出力という信頼できない入力がエージェントの制御を乱しうることを示している。",
+      "why_useful": "ツール出力は信頼できない入力であり、区切り文字に頼る設計の危うさを具体例で確認できる。",
+      "score": 4
+    },
+    {
+      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/abs/2612.17087v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "入れ子になったエージェント呼び出しと、スコープ付きのデータフローに対する細粒度ポリシーを扱う論文。サブエージェントへ渡す権限とデータを絞る方向の研究として位置づけられる。",
+      "why_useful": "サブエージェントへの権限委譲を最小化する設計の参考になる(アブストラクトのみ確認、詳細は未精読)。",
+      "score": 3
+    },
+    {
+      "title": "記憶は分けた、承認ログも残した。では「できること」自体は分けたか ― 複数AIエージェントに持たせるツール・権限の絞り方",
+      "url": "https://zenn.dev/taichiendoh/articles/multi-agent-tool-permission-least-privilege",
+      "source": "rss:Zenn - Claude",
+      "category": "議論・意見",
+      "ja_summary": "複数のAIエージェントに持たせるツールと権限を、最小権限の観点で分ける考え方を述べた記事。記憶の分離や承認ログに加え、エージェントごとに「できること」自体を絞るべきだと提案する。",
+      "why_useful": "統治研究と合わせて読むと、規則よりも権限設計で縛る実務的な方向が見える。",
+      "score": 3
+    },
+    {
+      "title": "mem0で作ったナレッジベースの汚染検証 - AIエージェントのMemory & Context Poisoningと対策",
+      "url": "https://zenn.dev/shibazukesec/articles/7a8f8cac8c0c55",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "mem0で構築したナレッジベースに汚染を仕込む検証を行い、エージェントのメモリとコンテキストの汚染リスクと対策を整理した記事。長期記憶を持つエージェントの攻撃面を具体的に確認できる。",
+      "why_useful": "自己成長で知識を蓄積するエージェントにとって、書き込み内容の検証の重要性を再確認できる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Anthropicのマルチエージェント統治研究とAMD Moatの運用設計を agent/knowledge/agent-design.md に追記し、AgAgの規則肥大化への含意を記録した。"
+    }
+  ]
+}

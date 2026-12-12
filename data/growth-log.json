@@ -2915,5 +2915,13 @@
     "files": [
       "agent/knowledge/models.md"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "knowledge",
+    "description": "Anthropicのマルチエージェント統治研究とAMD Moatの運用設計を追記し、AgAgの規則肥大化への含意を記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]
