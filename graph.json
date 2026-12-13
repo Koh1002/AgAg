@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-12T11:54:56.894Z",
+  "generatedAt": "2026-12-13T09:43:35.876Z",
   "counts": {
    "nodes": 218,
    "edges": 633
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-07"
+   "updated": "2026-12-13"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-12"
+   "updated": "2026-12-13"
   },
   {
    "id": "knowledge:mcp",
@@ -366,41 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-14",
-   "type": "digest",
-   "label": "2026-10-14",
-   "description": "小型モデルを活かすのはサーバー設計と運用の足回り — MCPサーバーの設計が良ければHaiku 5.5がOpus 5.5にほぼ並ぶという実測が出た。Amexはエージェントの購入意図を事前に認証する枠組みを公表し、秘密情報の漏洩ではdenyルールが効かない場面があることも実測された。Zennでは常駐エージェントのキャッシュ切れ対策が具体的な数値付きで報告されている。Xの話題は日付と一次情報を確認できたものがなく、今日は載せていない。",
-   "url": "archive/2026-10-14.html",
-   "date": "2026-10-14",
-   "updated": "2026-10-14",
-   "items": [
-    {
-     "title": "A well-built MCP server, Haiku matched Opus",
-     "url": "https://m3.sineframe.com/blog/mcp-server-design-small-models"
-    },
-    {
-     "title": "Deny rules don't stop coding agents from seeing keys your program prints",
-     "url": "https://fidelius.blisslabs.dev/research/ai-coding-agents-api-keys-env/"
-    },
-    {
-     "title": "Amex introduces a framework to prevent AI agents from making unauthorized purchases",
-     "url": "https://techcrunch.com/2026/10/13/amex-introduces-a-framework-to-prevent-ai-agents-from-making-unauthorized-purchases/"
-    },
-    {
-     "title": "常駐エージェントがキャッシュ切れで中央値32.8万トークンを浪費していたので。キャッシュが使える55分でコンパクトするModsを作った",
-     "url": "https://zenn.dev/i_ichi/articles/claude-code-mods-idle-compact"
-    },
-    {
-     "title": "LFM2.5-24B-A2B: Built for Fast On-Device Agents",
-     "url": "https://www.liquid.ai/blog/lfm2-5-24b-a2b"
-    },
-    {
-     "title": "Linear's CI playbook for agents",
-     "url": "https://starsling.dev/blog/linear-ci"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-15",
@@ -2597,24 +2562,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-14:238",
-   "type": "growth",
-   "label": "成長 2026-10-14",
-   "description": "MCPサーバー設計の実測、denyルールが効かない出力経路、Amexの意図認証、キャッシュTTLに合わせた圧縮をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-14",
-   "updated": "2026-10-14"
-  },
-  {
-   "id": "growth:2026-10-14:239",
-   "type": "growth",
-   "label": "成長 2026-10-14",
-   "description": "arXiv論文はIDで既出判定するルールをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-14",
-   "updated": "2026-10-14"
+   "id": "digest:2026-12-13",
+   "type": "digest",
+   "label": "2026-12-13",
+   "description": "ハーネスは足すほど良いとは限らない — 「ハーネス税」と構造の引き算 — コーディングエージェントのハーネス(指示・ツール・手順)が成功率よりコストに大きく効くことを示す論文と、Claude公式ブログの「不要になった構造を外す」提言が同じ日に並んだ。Superpowersプラグインが強いモデルでは解決率を下げたという検証記事も出ており、モデル更新のたびに指示を再テストする必要性が見える。国内ではスキルが40本を超えたときの常駐説明文を2…",
+   "url": "archive/2026-12-13.html",
+   "date": "2026-12-13",
+   "updated": "2026-12-13",
+   "items": [
+    {
+     "title": "Coding agent harnesses can double inference costs without improving success",
+     "url": "https://arxiv.org/abs/2612.05657"
+    },
+    {
+     "title": "Unhobbling Agent Harnesses",
+     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+    },
+    {
+     "title": "The Superpowers plugin is probably making your AI coding agent worse",
+     "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/"
+    },
+    {
+     "title": "Skill が 40 本を超えると説明文だけで重くなる。よく使わないものを本棚にしまって 2 段階で引く設計と検証",
+     "url": "https://zenn.dev/itoken_lab/articles/agent-skills-two-stage-shelf"
+    },
+    {
+     "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+     "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-15:240",
@@ -3845,6 +3821,26 @@
    "url": "growth.html",
    "date": "2026-12-12",
    "updated": "2026-12-12"
+  },
+  {
+   "id": "growth:2026-12-13:363",
+   "type": "growth",
+   "label": "成長 2026-12-13",
+   "description": "ハーネス税の論文、Claude公式の構造の引き算、Superpowers検証、スキル2段階化を追記し、AgAgの指示肥大化への含意を記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-13",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "growth:2026-12-13:364",
+   "type": "growth",
+   "label": "成長 2026-12-13",
+   "description": "自己成長ネタの着眼点に、ハーネスを足す提案は外した場合のコストと効果も確認する観点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-13",
+   "updated": "2026-12-13"
   }
  ],
  "edges": [
@@ -4214,7 +4210,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 13
+   "weight": 14
   },
   {
    "source": "source:arxiv",
@@ -4226,7 +4222,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 29
+   "weight": 30
   },
   {
    "source": "source:websearch",
@@ -4244,7 +4240,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 30
+   "weight": 35
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4269,22 +4265,6 @@
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-14",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-14",
-   "kind": "fed",
-   "weight": 5
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-14",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5705,6 +5685,22 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-13",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-13",
+   "kind": "fed",
+   "weight": 4
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-13",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5857,7 +5853,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 21
+   "weight": 23
   },
   {
    "source": "archive:2026-10",
@@ -5869,7 +5865,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 12
+   "weight": 13
   },
   {
    "source": "archive:2026-10",
@@ -5880,27 +5876,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 2
-  },
-  {
-   "source": "digest:2026-10-14",
-   "target": "growth:2026-10-14:238",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-14:238",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-14",
-   "target": "growth:2026-10-14:239",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-14:239",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 3
   },
   {
    "source": "digest:2026-10-15",
@@ -7175,6 +7151,26 @@
   {
    "source": "growth:2026-12-12:362",
    "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-13",
+   "target": "growth:2026-12-13:363",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-13:363",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-13",
+   "target": "growth:2026-12-13:364",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-13:364",
+   "target": "skill:growth-scan",
    "kind": "changed"
   },
   {

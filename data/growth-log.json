@@ -2923,5 +2923,21 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "knowledge",
+    "description": "ハーネス税の論文、Claude公式の構造の引き算、Superpowers検証、スキル2段階化を追記し、AgAgの指示肥大化への含意を記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "skill",
+    "description": "自己成長ネタの着眼点に、ハーネスを足す提案は外した場合のコストと効果も確認する観点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]
