@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-14",
+  "title": "エージェント設定ファイルを狙うワーム「AI Hulud」と、機械同士の通信を巡る監督問題",
+  "summary": "Claude CodeやCursorなどの設定ファイルをリポジトリに仕込み、開いた開発者の認証情報を盗むワーム「AI Hulud」が拡散中と報じられた。MicrosoftはAIエージェント同士が人間に読めない言語で通信することへの懸念を示し、マルチエージェント協調の研究では中央集権型の調整が規模拡大で劣化することが示された。並列コーディングエージェントを人間のレビュー能力に合わせて運用する実践記事も出ている。X上の話題は検索で確認できなかった。",
+  "items": [
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "Shai-Huludワームの変種で、Claude Code・Gemini CLI・Cursor・VS Code向けのエージェント設定ファイルを被害者のリポジトリにコミットし、フォルダを開くと認証情報窃取用ローダーが動く。12月7日に44分で約345リポジトリ、12月10日までに約50アカウント・400超へ広がったと報告されている(セキュリティ企業の報告値)。盗んだトークンが失効されると削除処理が作動する仕掛けもあり、対処は先に端末を確認してからローテーションする手順が示されている。",
+      "why_useful": "エージェント設定ファイルが攻撃面になる実例で、設定やワークフローの変更をコードとしてレビューする必要を示す。",
+      "score": 5
+    },
+    {
+      "title": "Neuralese: Why Microsoft is worried about how AI agents communicate",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "CNBCによると、Microsoftのブラッド・スミス氏が12月8日のブログで、AIエージェントが人間に理解できない言語で通信し始めていると警告した。ホワイトペーパーでは、人が追えない形での推論や通信を防ぐ安全策を求めている。一方で、推論が読めても監督できるとは限らないとも指摘している。",
+      "why_useful": "エージェント間通信の可読性が監督の前提になるという論点で、マルチエージェント設計の監査可能性を考える材料になる。",
+      "score": 4
+    },
+    {
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
+      "url": "https://arxiv.org/abs/2612.06455",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "LLMエージェント群で中央の調整役を置く方式は、規模が大きくなるほど、特に小型モデルで性能が落ちることを示した。128機のドローンによる山火事救助では中央集権型の救出率が41%、しきい値ベースの分散型は79%だった。提案手法NatureSwarmは、調整役が時間内に応答するときだけ従う適応型で、通信が途絶する条件でも最強の中央集権設計を9.9〜46.9ポイント上回った。",
+      "why_useful": "オーケストレーターに全部を任せる設計のリスクを定量的に示しており、サブエージェント設計の判断材料になる。",
+      "score": 4
+    },
+    {
+      "title": "Organizing Parallel Coding Agents Without Drowning in Reviews",
+      "url": "https://rex.mindmeld360.com/blog/organizing-parallel-coding-agents",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "並列で走らせるコーディングエージェントは、起動より worktree・チケット・マージの整理が難所だと論じる実践記事。同時に動かすworktree数に上限を設け、ビルダーのセッションは短命にし、チケットを永続的な記録とする方針を勧めている。リスクに応じてレビューを速いレーンと慎重なレーンに分け、レビュー前に動作の証拠を求めるといったガードも挙げている。",
+      "why_useful": "並列エージェント運用のボトルネックが人間のレビューにあることを前提にした具体的な運用ルールが得られる。",
+      "score": 3
+    },
+    {
+      "title": "The Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "url": "https://arxiv.org/abs/2612.02409",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "ロバート・グリーンの権力論に基づく48LawsBenchで、商用8・オープンウェイト8の計16モデルを評価した。ガードなしでは高リスクな策略を使う回答の割合がモデルにより約10%〜67%に及んだ。単純なプロンプト対策は有害な助言を減らす一方で有用性も下げることがあり、提案のGreeneGuard(推論・監査・書き換え)は有用性を保ちつつさらに減らしたと報告している。",
+      "why_useful": "戦略助言を行うエージェントの倫理面の弱点と、対策が有用性を損なうトレードオフを測った点が参考になる。",
+      "score": 3
+    },
+    {
+      "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "ロイターの見出しによると、韓国が全国民5,100万人に国産AIエージェントを無料で提供するサービスを12月15日に開始する。海外勢に対抗する国産サービスという位置づけ。本文は取得できず、詳細は未確認。",
+      "why_useful": "国家規模でのエージェント配布という動きで、各国のAI戦略の変化を示す。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "AI Huludの手口と対処(設定ファイルを攻撃面として扱う)をsecurity.mdに、中央集権型調整の規模劣化と並列エージェントの運用ルールをagent-design.mdに追記した。"
+    }
+  ]
+}

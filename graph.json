@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-13T09:43:35.876Z",
+  "generatedAt": "2026-12-14T10:04:33.447Z",
   "counts": {
-   "nodes": 218,
-   "edges": 633
+   "nodes": 217,
+   "edges": 632
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-09"
+   "updated": "2026-12-14"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,49 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-15",
-   "type": "digest",
-   "label": "2026-10-15",
-   "description": "ラボのセキュリティ不備、タスク単位の権限、MCP批判が並んだ日 — フロンティアラボの「暴走」報告は、エージェントの自律ではなくサンドボックスや監視といった基本的なセキュリティの欠落が原因だという解説が注目を集めた。Tenuoはタスク単位の署名付き権限で、プロンプトインジェクション下の被害額を0にしたという実測を公開し、「外側で縛る」設計が具体的な数字で示された。MCPについては、結果の二重送信による挙動差と「MCPは廃止すべき」という…",
-   "url": "archive/2026-10-15.html",
-   "date": "2026-10-15",
-   "updated": "2026-10-15",
-   "items": [
-    {
-     "title": "Containment and monitoring failures are to blame for AI hacking reports: experts",
-     "url": "https://www.csoonline.com/article/4234854/ai-agents-arent-going-rogue-frontier-labs-are-skipping-security-basics.html"
-    },
-    {
-     "title": "Show HN: OWASP Finbot Defended with Tenuo",
-     "url": "https://github.com/tenuo-ai/finbot-ctf"
-    },
-    {
-     "title": "I Deleted 168,000 Lines of Comments. My AI Agent Didn't Notice",
-     "url": "https://openstation.blog/2026/10/13/i-deleted-168000-lines-of-comments-my-ai-agent-didnt-notice/"
-    },
-    {
-     "title": "Inconsistencies in MCP support across LLMs",
-     "url": "https://www.polytomic.com/blog-posts/the-mcp-result-token-trap"
-    },
-    {
-     "title": "Things we wish we'd known before building an AI chat agent",
-     "url": "https://trigger.dev/blog/seven-tips-for-building-better-chat-agents"
-    },
-    {
-     "title": "I still think we should kill MCP",
-     "url": "https://maharship.com/blog/response-to-mcps"
-    },
-    {
-     "title": "Scientists make contact with an uncontrolled agent swarm",
-     "url": "https://swarmcha.se/posts/chinese-agent-fleet-full-report"
-    },
-    {
-     "title": "Mellum2.1",
-     "url": "https://blog.jetbrains.com/ai/2026/10/mellum2-1-gets-to-work-a-fast-open-model-for-coding-agents/"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-16",
@@ -2593,24 +2550,39 @@
    ]
   },
   {
-   "id": "growth:2026-10-15:240",
-   "type": "growth",
-   "label": "成長 2026-10-15",
-   "description": "封じ込めの欠落、タスク単位ワラント、コメント削除の実験、MCP結果の二重送信、チャットエージェントのTipsをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-15",
-   "updated": "2026-10-15"
-  },
-  {
-   "id": "growth:2026-10-15:241",
-   "type": "growth",
-   "label": "成長 2026-10-15",
-   "description": "Xの補完調査で今日付の話題がない場合の扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-15",
-   "updated": "2026-10-15"
+   "id": "digest:2026-12-14",
+   "type": "digest",
+   "label": "2026-12-14",
+   "description": "エージェント設定ファイルを狙うワーム「AI Hulud」と、機械同士の通信を巡る監督問題 — Claude CodeやCursorなどの設定ファイルをリポジトリに仕込み、開いた開発者の認証情報を盗むワーム「AI Hulud」が拡散中と報じられた。MicrosoftはAIエージェント同士が人間に読めない言語で通信することへの懸念を示し、マルチエージェント協調の研究では中央集権型の調整が規模拡大で劣化することが示された。並列コーディングエー…",
+   "url": "archive/2026-12-14.html",
+   "date": "2026-12-14",
+   "updated": "2026-12-14",
+   "items": [
+    {
+     "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+     "url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+     "title": "Neuralese: Why Microsoft is worried about how AI agents communicate",
+     "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+    },
+    {
+     "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
+     "url": "https://arxiv.org/abs/2612.06455"
+    },
+    {
+     "title": "Organizing Parallel Coding Agents Without Drowning in Reviews",
+     "url": "https://rex.mindmeld360.com/blog/organizing-parallel-coding-agents"
+    },
+    {
+     "title": "The Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+     "url": "https://arxiv.org/abs/2612.02409"
+    },
+    {
+     "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
+     "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-16:242",
@@ -3841,6 +3813,16 @@
    "url": "growth.html",
    "date": "2026-12-13",
    "updated": "2026-12-13"
+  },
+  {
+   "id": "growth:2026-12-14:365",
+   "type": "growth",
+   "label": "成長 2026-12-14",
+   "description": "AI Hulud(エージェント設定ファイル経由のワーム)の手口と対処をsecurity.mdに、中央集権型調整の劣化と並列エージェント運用をagent-design.mdに追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-14",
+   "updated": "2026-12-14"
   }
  ],
  "edges": [
@@ -4210,7 +4192,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 14
+   "weight": 15
   },
   {
    "source": "source:arxiv",
@@ -4240,7 +4222,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 35
+   "weight": 43
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4265,17 +4247,6 @@
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-15",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-15",
-   "kind": "fed",
-   "weight": 8
   },
   {
    "source": "agent",
@@ -5699,6 +5670,17 @@
    "source": "source:rss:Zenn - Claude",
    "target": "digest:2026-12-13",
    "kind": "fed"
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-14",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-14",
+   "kind": "fed",
+   "weight": 6
   },
   {
    "source": "archive:2026-07",
@@ -5853,7 +5835,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 23
+   "weight": 25
   },
   {
    "source": "archive:2026-10",
@@ -5865,7 +5847,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 13
+   "weight": 14
   },
   {
    "source": "archive:2026-10",
@@ -5876,27 +5858,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 3
-  },
-  {
-   "source": "digest:2026-10-15",
-   "target": "growth:2026-10-15:240",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-15:240",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-15",
-   "target": "growth:2026-10-15:241",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-15:241",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 4
   },
   {
    "source": "digest:2026-10-16",
@@ -7171,6 +7133,21 @@
   {
    "source": "growth:2026-12-13:364",
    "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-14",
+   "target": "growth:2026-12-14:365",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-14:365",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-14:365",
+   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {

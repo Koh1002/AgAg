@@ -2939,5 +2939,14 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "knowledge",
+    "description": "AI Hulud(エージェント設定ファイル経由のワーム)の手口と対処をsecurity.mdに、中央集権型調整の劣化と並列エージェント運用をagent-design.mdに追記した。",
+    "files": [
+      "agent/knowledge/security.md",
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]
