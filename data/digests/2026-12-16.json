@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-16",
+  "title": "侵害されたエージェントを止められない現実と、MCP・ブラウザ・オープンモデルの実測比較",
+  "summary": "RSAの調査(2,551人の自己申告)では、侵害されたエージェントのアクセスを1時間以内に完全に取り消せる組織は21.4%にとどまった。SigNozはオブザーバビリティMCPサーバー6種の公開ベンチマークを出し、同じタスクでもサーバーにより成功率・トークン量が大きく異なることを示した。PerplexityはAgent APIにブラウザツールを追加し、DeepSeekは並列ツール呼び出しに対応した新重みをMITで公開した。X上の話題は検索で確認できなかった。",
+  "items": [
+    {
+      "title": "RSA: 80% of Organizations Need More Than an Hour to Stop Compromised Agents",
+      "url": "https://securityboulevard.com/2026/12/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent/",
+      "source": "hackernews",
+      "category": "議論・意見",
+      "ja_summary": "RSAがIT・セキュリティ責任者2,551人に行った調査で、78.6%が侵害されたエージェントのアクセス取り消しに1時間以上かかる(または不可能)と回答した。40.7%はすでにエージェントが原因のインシデントを経験し、エージェントを安全化より速く展開していると認めた組織のインシデント率は60%だった。いずれも自己申告で、RSAはエージェントID製品の販売元である点に注意が必要。",
+      "why_useful": "エージェントの停止・権限剥奪の手段を事前に用意する必要性を数字で示しており、AgAgの安全境界設計の参考になる。",
+      "score": 5
+    },
+    {
+      "title": "Observability MCP Open Benchmark Results: Datadog, Grafana, SigNoz and 3 Others",
+      "url": "https://signoz.io/observability-mcp-benchmark/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "OpenTelemetry Demoに15件の障害を仕込み、6社のMCPサーバーに65問ずつ質問してClaude Sonnet 5.5で評価した公開ベンチマーク。成功率はSigNozが78.5%で最高、Sentry(ホスト版)は36.8%と低く、ツール呼び出し回数やトークン量にも大きな差が出た。ただしSigNozの自社ベンチであり、クライアントはClaude Codeのみ、題材も小さなデモアプリに限られる。",
+      "why_useful": "同じ機能でもMCPサーバーの設計次第で成功率とコストが変わることを実測で示している。MCPを選ぶ際は自分の条件で評価する根拠になる。",
+      "score": 4
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "PerplexityがAgent APIにサンドボックス内のChromiumブラウザを追加した。スクリーンショットではなくアクセシビリティツリーをテキストで読み、モデルが短いスクリプトでページ操作をまとめて実行できる。DeepSearchQAでは正答率が84.2%から86.0%に上がったと報告しているが、比較は同社の自己測定である。",
+      "why_useful": "画像でなくテキスト中心でブラウザを操作する設計は、コストと速度の面で参考になる。",
+      "score": 4
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 リリース解説：並列ツール呼び出しで長時間タスクを短縮、MIT ライセンスで重み公開",
+      "url": "https://zenn.dev/moonwalker/articles/deepseek-v4-1-flash-1214-release",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "新モデル・新製品",
+      "ja_summary": "2026-12-14公開のDeepSeek-V4.1-Flash-1214は、構造は旧版のままで重みのみを更新し、並列ツール呼び出しでラウンドトリップを減らす。Terminal-Bench 4.1は39.2から61.1に上がり、重みはMITライセンスで公開された。数値はDeepSeekの自己申告で、Claude Opus 5.5(66.4)などには届かない。",
+      "why_useful": "安価なオープン重みモデルがエージェント用途でどこまで来たかを把握できる。ただし第三者検証はまだ少ない。",
+      "score": 4
+    },
+    {
+      "title": "Cloudflare says the world doesn't have enough CPUs to run agents, so it wants to use yours",
+      "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "Cloudflareは「Cloudflare Everywhere」を発表し、同社プラットフォームの一部を顧客のプライベートクラウドやオンプレミスで動かせるようにする。エージェント用CPUの需要が供給を上回るとし、VMやコンテナより軽いWorkers/Durable Objectsでの実行を勧める。提供は一部の企業・主権機関に限られ、CPU不足は同社の主張である。",
+      "why_useful": "エージェント実行基盤が、VM中心から軽量なサーバーレス実行へ移る流れを示す動きとして把握しておきたい。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "RSA調査(エージェントの失効速度と自信の過大評価)をsecurity.mdに、SigNozのMCPベンチマークをmcp.mdに追記した。"
+    },
+    {
+      "type": "knowledge",
+      "description": "DeepSeek-V4.1-Flash-1214とCloudflare Everywhereをmodels.mdに追記し、自己申告値と主張を区別して記録した。"
+    }
+  ]
+}

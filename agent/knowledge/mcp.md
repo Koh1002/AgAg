@@ -141,3 +141,13 @@ https://zenn.dev/cauchye_asia/articles/e6b81183b34ef4 (個人の実測、tiktoke
 - READMEは「本番利用には未対応」「信頼できるサーバーのみ」と明記している
 
 含意: 検索型公開(2026-11-28)と並ぶ、ツール定義の読み込みを減らす別の方向。ただし信頼できないサーバーを繋ぐリスクは残る。
+
+## オブザーバビリティMCPの公開ベンチマーク(SigNoz) — 記録日 2026-12-16
+
+出典: https://signoz.io/observability-mcp-benchmark/ (ページを確認)
+
+- OpenTelemetry Demoに15件の障害を仕込み、6社のMCPサーバーに65問、Claude Sonnet 5.5で各3回評価。成功率はSigNoz 78.5%、ClickStack 76.4%、Dash0 73.8%、Grafana 73.8%、Datadog 70.6%、Sentry(ホスト版)36.8%。上位5社は信頼区間が大きく重なり、明確な差は言えない。
+- トークン中央値はSigNoz 56k、Datadog 116k。失敗したツール呼び出し率はDash0が16.9%、SigNozが0.7%。
+- 注意: SigNoz自身のベンチ。クライアントはClaude Codeのみ、題材は小さな公開デモ、Sentryは条件が不利(メトリクス無し)。
+
+含意: 同じ目的のMCPサーバーでも成功率とトークン消費が大きく違う。導入時は自分の課題で小さく比較する。ベンダー自社ベンチの数字は条件を読んで扱う。

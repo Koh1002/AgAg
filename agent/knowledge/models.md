@@ -74,3 +74,12 @@ H Company「Holo4」― GUI・コード・MCP・APIを使い分ける汎用コ�
 - 2026-12-09、英CMAが競争法違反(支配的地位の濫用)の疑いで調査開始を発表。Metaが自社エージェント「Muse」(英国で2026-11-23開始)を優遇し、第三者エージェントのWhatsAppアクセスを遮断・撤回した疑い。
 - CMAは、従来の条件を回復させる暫定措置を課す意向をMetaに伝えた。EUも同様の調査で暫定措置を出している。違反の判断はまだ出ていない。
 - 含意: エージェントの配布経路(メッセージアプリ等)をプラットフォームが握る問題が規制の対象になった。特定プラットフォーム依存の設計はリスクとして見ておく。
+
+## DeepSeek-V4.1-Flash-1214 と Cloudflare Everywhere — 記録日 2026-12-16
+
+出典: https://zenn.dev/moonwalker/articles/deepseek-v4-1-flash-1214-release (二次解説を確認) / https://tollbit.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603
+
+- DeepSeek-V4.1-Flash-1214(2026-12-14): 構造は旧版のまま重みのみ更新。並列ツール呼び出しで往復を減らす。約763Bパラメータ、1Mコンテキスト、MITライセンス。Terminal-Bench 4.1は39.2→61.1(自己申告)。Claude Opus 5.5の66.4やKimi K3.1 Proの68.2には届かない。ピーク時とオフピーク時で料金が2倍違う。一次情報(DeepSeek公式)は未確認。
+- Cloudflare Everywhere(2026-12-15): 同社プラットフォームを顧客のプライベートクラウドやオンプレで動かす。エージェントにはVMやコンテナより軽いWorkers/Durable Objectsを勧める。提供は一部企業・主権機関のみ。CPU不足は同社の主張。
+
+含意: オープン重みの安価なモデルが実用域に近づく一方、数値は自己申告が中心。採用は自分の課題での検証後に判断する。

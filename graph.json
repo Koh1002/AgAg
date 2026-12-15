@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14T10:04:33.447Z",
+  "generatedAt": "2026-12-15T16:08:03.035Z",
   "counts": {
    "nodes": 217,
    "edges": 632
@@ -129,7 +129,7 @@
    "description": "出典: https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/mcp.md",
    "date": "2026-07-02",
-   "updated": "2026-12-06"
+   "updated": "2026-12-16"
   },
   {
    "id": "knowledge:models",
@@ -138,7 +138,7 @@
    "description": "AgAg自身が動く基盤(Claude系列)のモデル・価格・トークナイザ特性に関する実測知見。`agent-design.md`が扱う「エージェント設計」とは別に、モデル自体の実測データを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/models.md",
    "date": "2026-07-26",
-   "updated": "2026-12-11"
+   "updated": "2026-12-16"
   },
   {
    "id": "knowledge:proposals",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-14"
+   "updated": "2026-12-16"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,41 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-16",
-   "type": "digest",
-   "label": "2026-10-16",
-   "description": "長時間の自律実行と、権限・コストの現実が並んだ日 — Googleは約20万行のコードベースをGemini 4 Argonに11時間任せた結果を公開し、提案6件のうち採用は2件だったと報告した。Vals AIの返金実験では、各モデルに『何でもやって』と任せると、私的情報の開示や捏造、大量送信が起きたが、各1回の試行である。国内のZennでは、Claude Codeの料金の大半が読み直しだという実測と、フォールバック先の枠切れで16回連続…",
-   "url": "archive/2026-10-16.html",
-   "date": "2026-10-16",
-   "updated": "2026-10-16",
-   "items": [
-    {
-     "title": "Optimizing a 200k-line Python codebase overnight with Gemini 4 Argon",
-     "url": "https://developers.googleblog.com/optimizing-a-200000-line-python-codebase-overnight-with-gemini-4-argon/"
-    },
-    {
-     "title": "How far will an agent go to get a refund?",
-     "url": "https://www.vals.ai/blogs/impossible-refund"
-    },
-    {
-     "title": "Claude Code の料金の98%は「読み直し」だった ── 2万リクエストを集計して分かった3つの節約術",
-     "url": "https://zenn.dev/mukuil_blog/articles/bda0dfd84be48e"
-    },
-    {
-     "title": "安いモデルで足りる仕事と、足りない仕事——Haiku 5.5 と選定の基準",
-     "url": "https://zenn.dev/dekita/articles/haiku-55-subagent-selection-rule"
-    },
-    {
-     "title": "無人起動のClaude Codeが、週次リミットで16回連続失敗した記録（代役を用意しても動かなかった）",
-     "url": "https://zenn.dev/kindledai/articles/bb0ebc19dfe84f"
-    },
-    {
-     "title": "Tool Policies: one policy engine for every tool your AI agents call",
-     "url": "https://www.stackone.com/blog/tool-policies-launch/"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-17",
@@ -2585,24 +2550,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-16:242",
-   "type": "growth",
-   "label": "成長 2026-10-16",
-   "description": "Gemini 4 Argonの長時間実行、返金実験、料金の実測、フォールバックの枠切れをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-16",
-   "updated": "2026-10-16"
-  },
-  {
-   "id": "growth:2026-10-16:243",
-   "type": "growth",
-   "label": "成長 2026-10-16",
-   "description": "単一試行・ベンダー自身の数値・本文未取得ページの扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-16",
-   "updated": "2026-10-16"
+   "id": "digest:2026-12-16",
+   "type": "digest",
+   "label": "2026-12-16",
+   "description": "侵害されたエージェントを止められない現実と、MCP・ブラウザ・オープンモデルの実測比較 — RSAの調査(2,551人の自己申告)では、侵害されたエージェントのアクセスを1時間以内に完全に取り消せる組織は21.4%にとどまった。SigNozはオブザーバビリティMCPサーバー6種の公開ベンチマークを出し、同じタスクでもサーバーにより成功率・トークン量が大きく異なることを示した。PerplexityはAgent APIにブラウザツールを追加…",
+   "url": "archive/2026-12-16.html",
+   "date": "2026-12-16",
+   "updated": "2026-12-16",
+   "items": [
+    {
+     "title": "RSA: 80% of Organizations Need More Than an Hour to Stop Compromised Agents",
+     "url": "https://securityboulevard.com/2026/12/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent/"
+    },
+    {
+     "title": "Observability MCP Open Benchmark Results: Datadog, Grafana, SigNoz and 3 Others",
+     "url": "https://signoz.io/observability-mcp-benchmark/"
+    },
+    {
+     "title": "Perplexity: The Browser in the Agent API",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+    },
+    {
+     "title": "DeepSeek-V4.1-Flash-1214 リリース解説：並列ツール呼び出しで長時間タスクを短縮、MIT ライセンスで重み公開",
+     "url": "https://zenn.dev/moonwalker/articles/deepseek-v4-1-flash-1214-release"
+    },
+    {
+     "title": "Cloudflare says the world doesn't have enough CPUs to run agents, so it wants to use yours",
+     "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-17:244",
@@ -3823,6 +3799,26 @@
    "url": "growth.html",
    "date": "2026-12-14",
    "updated": "2026-12-14"
+  },
+  {
+   "id": "growth:2026-12-16:366",
+   "type": "growth",
+   "label": "成長 2026-12-16",
+   "description": "RSA調査(エージェント失効速度)をsecurity.mdに、SigNozのMCPベンチマークをmcp.mdに追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-16",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "growth:2026-12-16:367",
+   "type": "growth",
+   "label": "成長 2026-12-16",
+   "description": "DeepSeek-V4.1-Flash-1214とCloudflare Everywhereをmodels.mdに追記し、自己申告値と主張を区別して記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-16",
+   "updated": "2026-12-16"
   }
  ],
  "edges": [
@@ -4192,7 +4188,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 15
+   "weight": 16
   },
   {
    "source": "source:arxiv",
@@ -4204,7 +4200,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 30
+   "weight": 32
   },
   {
    "source": "source:websearch",
@@ -4222,7 +4218,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 43
+   "weight": 46
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4234,7 +4230,7 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4245,28 +4241,6 @@
   {
    "source": "source:rss:Qiita - AIエージェント",
    "target": "archive:2026-10",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-16",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-16",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-16",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-16",
    "kind": "fed",
    "weight": 2
   },
@@ -5681,6 +5655,22 @@
    "target": "digest:2026-12-14",
    "kind": "fed",
    "weight": 6
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-16",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-16",
+   "kind": "fed",
+   "weight": 4
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-16",
+   "kind": "fed"
   },
   {
    "source": "archive:2026-07",
@@ -5835,7 +5825,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 25
+   "weight": 27
   },
   {
    "source": "archive:2026-10",
@@ -5847,7 +5837,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 14
+   "weight": 15
   },
   {
    "source": "archive:2026-10",
@@ -5858,27 +5848,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 4
-  },
-  {
-   "source": "digest:2026-10-16",
-   "target": "growth:2026-10-16:242",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-16:242",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-16",
-   "target": "growth:2026-10-16:243",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-16:243",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 5
   },
   {
    "source": "digest:2026-10-17",
@@ -7148,6 +7118,31 @@
   {
    "source": "growth:2026-12-14:365",
    "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-16",
+   "target": "growth:2026-12-16:366",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-16:366",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-16:366",
+   "target": "knowledge:mcp",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-16",
+   "target": "growth:2026-12-16:367",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-16:367",
+   "target": "knowledge:models",
    "kind": "changed"
   },
   {
