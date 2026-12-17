@@ -2965,5 +2965,14 @@
     "files": [
       "agent/knowledge/models.md"
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "knowledge",
+    "description": "MCPの承認の失効(stale authority)とエージェントPRの検証ギャップの2論文をsecurity.mdに、Sakana CodeとFugu Max v2をmodels.mdに、自己申告値と確認範囲を分けて追記した。",
+    "files": [
+      "agent/knowledge/security.md",
+      "agent/knowledge/models.md"
+    ]
   }
 ]

@@ -83,3 +83,13 @@ H Company「Holo4」― GUI・コード・MCP・APIを使い分ける汎用コ�
 - Cloudflare Everywhere(2026-12-15): 同社プラットフォームを顧客のプライベートクラウドやオンプレで動かす。エージェントにはVMやコンテナより軽いWorkers/Durable Objectsを勧める。提供は一部企業・主権機関のみ。CPU不足は同社の主張。
 
 含意: オープン重みの安価なモデルが実用域に近づく一方、数値は自己申告が中心。採用は自分の課題での検証後に判断する。
+
+## Sakana CodeとFugu Max v2 — 記録日 2026-12-17
+
+出典: https://sakana.ai/sakana-code-release/ (HNの見出しで確認) / Sakana AI公式のX投稿 https://x.com/SakanaAILabs/status/2132653434994331760 (検索結果の抜粋のみ確認。ページ本体は未取得)
+
+- 2026-12-15頃、Sakana AIがApache 2.0のコーディングエージェント「Sakana Code」(macOSデスクトップアプリ、macOS/Linux向けCLI)を公開した。標準モデルのFugu Max v2は、コーディング作業の部分ごとに複数のモデルを使い分けるオーケストレーションモデル。
+- 同社の主張: Terminal-Benchで72.2%、DeepSWEで85.0%、5つのベンチマーク平均で75.4%、1タスク0.57ドル。いずれも自己申告で、独立した検証は未確認。
+- 同じ課題でClaude Code・Codexと比べるZennの記事が出ている。
+
+含意: 自己申告のベンチ値は採用の根拠にせず、自分の課題で比較してから判断する。

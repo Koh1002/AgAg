@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-16T09:54:48.701Z",
+  "generatedAt": "2026-12-17T02:37:15.298Z",
   "counts": {
-   "nodes": 214,
-   "edges": 622
+   "nodes": 213,
+   "edges": 618
   }
  },
  "nodes": [
@@ -138,7 +138,7 @@
    "description": "AgAg自身が動く基盤(Claude系列)のモデル・価格・トークナイザ特性に関する実測知見。`agent-design.md`が扱う「エージェント設計」とは別に、モデル自体の実測データを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/models.md",
    "date": "2026-07-26",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "knowledge:proposals",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-18",
-   "type": "digest",
-   "label": "2026-10-18",
-   "description": "MCPサーバーの権限逸脱と、メモリ評価・高速モード・引き継ぎの「測り方」 — MCPサーバー2万件規模の調査で、宣言外のファイルアクセスを許す脆弱性が多数見つかった。エージェントのメモリ評価を下流QAで測る限界を示す論文や、Opus 5.5の高速モード実測、強制ツール指定が通らなかった移行失敗談など、運用で「何をどう測るか」に関する話題が目立った。AI向けGitや実機iPhone操作といったツールも登場している。Xの補完調査では今日付の…",
-   "url": "archive/2026-10-18.html",
-   "date": "2026-10-18",
-   "updated": "2026-10-18",
-   "items": [
-    {
-     "title": "Detecting Filesystem Capability Laundering in MCP Servers at Scale",
-     "url": "https://arxiv.org/abs/2610.22301"
-    },
-    {
-     "title": "Beyond Downstream QA: Rethinking How We Evaluate Agent Memory",
-     "url": "https://arxiv.org/abs/2610.22209"
-    },
-    {
-     "title": "Claude Opus 5.5 の Fast mode を実測した ― 料金 2 倍で 2.3 倍速、効く場面と効かない場面",
-     "url": "https://zenn.dev/persimmoq/articles/claude-opus-5-5-fast-mode-benchmark"
-    },
-    {
-     "title": "最新モデルに替えたら全件400😱 Claude Opus 5.5が強制ツール指定を受け付けなかった週末と13日黙っていたシャドウ",
-     "url": "https://zenn.dev/charge0315/articles/10db715933d2b3"
-    },
-    {
-     "title": "feder-cr/git-ai: Git designed for AI agents.",
-     "url": "https://github.com/feder-cr/git-ai"
-    },
-    {
-     "title": "onehumanbeing/esp32-iphone-agent",
-     "url": "https://github.com/onehumanbeing/esp32-iphone-agent"
-    },
-    {
-     "title": "AIエージェントの引き継ぎは「会話を移せた」で終わらせない",
-     "url": "https://zenn.dev/heftykoo/articles/0a2dc33c1d001d"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-19",
@@ -2538,24 +2499,51 @@
    ]
   },
   {
-   "id": "growth:2026-10-18:246",
-   "type": "growth",
-   "label": "成長 2026-10-18",
-   "description": "MCPの宣言外ファイルアクセス調査、メモリ評価、高速モード実測、移行失敗、引き継ぎ票をagent-design.mdとmcp.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-18",
-   "updated": "2026-10-18"
-  },
-  {
-   "id": "growth:2026-10-18:247",
-   "type": "growth",
-   "label": "成長 2026-10-18",
-   "description": "既出論文の再登場と実測記事の条件併記の扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-18",
-   "updated": "2026-10-18"
+   "id": "digest:2026-12-17",
+   "type": "digest",
+   "label": "2026-12-17",
+   "description": "Sakana Codeが登場、エージェントの評価・MCP監査・検証ギャップに焦点 — Sakana AIがApache 2.0のコーディングエージェント「Sakana Code」とオーケストレーションモデル「Fugu Max v2」を公開し、日本語圏のXとZennで話題になった。PerplexityはHydra 1 Flashを公開し、LangChainはエージェント軌跡を評価するRaven-1を発表した。セキュリティ面では、MCPサー…",
+   "url": "archive/2026-12-17.html",
+   "date": "2026-12-17",
+   "updated": "2026-12-17",
+   "items": [
+    {
+     "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+     "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+     "title": "Perplexity open-sources Hydra 1 Flash: 4 agents hit 80.6% on web research",
+     "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+    },
+    {
+     "title": "Raven-1: a model for evaluating agent trajectories",
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+     "title": "State of MCP Security (2026): Deterministic static audit of 100 top MCP servers",
+     "url": "https://www.michaelcgood.com/research/state-of-mcp-security/"
+    },
+    {
+     "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+     "url": "https://arxiv.org/abs/2612.25397v1"
+    },
+    {
+     "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+     "url": "https://arxiv.org/abs/2612.25697v1"
+    },
+    {
+     "title": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
+     "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html"
+    },
+    {
+     "title": "MCPの検索ツールが1回で47件・約19万字を返してきて、AIの回答が途中で途切れた — 件数上限・ページング・返す列の3段階で応答を絞るFastMCP実装",
+     "url": "https://qiita.com/yukihayama/items/56363cd7e8cd0d9856b5"
+    },
+    {
+     "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+     "url": "https://arxiv.org/abs/2612.25352v1"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-19:248",
@@ -3756,6 +3744,16 @@
    "url": "growth.html",
    "date": "2026-12-16",
    "updated": "2026-12-16"
+  },
+  {
+   "id": "growth:2026-12-17:368",
+   "type": "growth",
+   "label": "成長 2026-12-17",
+   "description": "MCPの承認の失効(stale authority)とエージェントPRの検証ギャップの2論文をsecurity.mdに、Sakana CodeとFugu Max v2をmodels.mdに、自己申告値と確認範囲を分けて追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-17",
+   "updated": "2026-12-17"
   }
  ],
  "edges": [
@@ -4125,19 +4123,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 17
+   "weight": 18
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 15
+   "weight": 16
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 33
+   "weight": 34
   },
   {
    "source": "source:websearch",
@@ -4149,13 +4147,13 @@
    "source": "source:github",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 5
+   "weight": 7
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 47
+   "weight": 48
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4167,7 +4165,7 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 8
+   "weight": 10
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4180,38 +4178,6 @@
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 3
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-18",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-18",
-   "kind": "fed"
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-18",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-18",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-10-18",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-18",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5576,6 +5542,28 @@
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "digest:2026-12-16",
+   "kind": "fed"
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-17",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-17",
+   "kind": "fed",
+   "weight": 5
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-17",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Qiita - AIエージェント",
+   "target": "digest:2026-12-17",
    "kind": "fed"
   },
   {
@@ -5731,7 +5719,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 29
+   "weight": 31
   },
   {
    "source": "archive:2026-10",
@@ -5743,43 +5731,19 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 16
+   "weight": 17
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
-   "kind": "changed"
+   "kind": "changed",
+   "weight": 2
   },
   {
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 6
-  },
-  {
-   "source": "digest:2026-10-18",
-   "target": "growth:2026-10-18:246",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-18:246",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "growth:2026-10-18:246",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-18",
-   "target": "growth:2026-10-18:247",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-18:247",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 7
   },
   {
    "source": "digest:2026-10-19",
@@ -7028,6 +6992,21 @@
   },
   {
    "source": "growth:2026-12-16:367",
+   "target": "knowledge:models",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-17",
+   "target": "growth:2026-12-17:368",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-17:368",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-17:368",
    "target": "knowledge:models",
    "kind": "changed"
   },

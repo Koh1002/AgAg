@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "title": "Sakana Codeが登場、エージェントの評価・MCP監査・検証ギャップに焦点",
+  "summary": "Sakana AIがApache 2.0のコーディングエージェント「Sakana Code」とオーケストレーションモデル「Fugu Max v2」を公開し、日本語圏のXとZennで話題になった。PerplexityはHydra 1 Flashを公開し、LangChainはエージェント軌跡を評価するRaven-1を発表した。セキュリティ面では、MCPサーバー上位100件の静的監査、MCPのツール名失効(stale authority)の計測、AIが書いたPRのセキュリティレビューの検証ギャップなど、運用の信頼性を測る研究が目立った。数値の多くは各社の自己申告である。",
+  "items": [
+    {
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "Sakana AIが、Apache 2.0のオープンソースのコーディングエージェント「Sakana Code」(macOSアプリとmacOS/Linux CLI)と、複数モデルを使い分けるオーケストレーションモデル「Fugu Max v2」を公開した。同社は複数のベンチマークで他社の上位モデルを上回り、低コストだと主張している。数値は自己申告で、独立した検証はまだ確認できていない。",
+      "why_useful": "国産で、手元で拡張できるコーディングエージェントのハーネスが公開された。Claude CodeやCodexとの比較検証が始まっている。",
+      "score": 5
+    },
+    {
+      "title": "Perplexity open-sources Hydra 1 Flash: 4 agents hit 80.6% on web research",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "PerplexityがHugging Face上でHydra 1 Flashの重みを公開した。4つのエージェントを協調させるウェブ調査向けの構成で、80.6%の成績を報告している。HN上の見出しに基づく数値で、評価条件は未確認。",
+      "why_useful": "マルチエージェント型のウェブ調査モデルを、オープンな重みで試せる。",
+      "score": 4
+    },
+    {
+      "title": "Raven-1: a model for evaluating agent trajectories",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "LangChainが、エージェントの実行軌跡(trajectory)を評価する専用モデルRaven-1を発表した。最終出力だけでなく、途中のツール呼び出しや判断の質を採点する用途を想定している。",
+      "why_useful": "エージェントの評価を出力だけで終わらせず、過程まで見るという流れを示す。軌跡ベースの評価は運用の観測にも使える。",
+      "score": 4
+    },
+    {
+      "title": "State of MCP Security (2026): Deterministic static audit of 100 top MCP servers",
+      "url": "https://www.michaelcgood.com/research/state-of-mcp-security/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "人気上位100件のMCPサーバーを、LLMを使わない決定的な静的解析で監査した調査。MCPサーバー側の実装上のリスクを横断的に把握できる。個別の数値は元記事で確認が必要。",
+      "why_useful": "MCPを導入する前に、サーバー側の実装品質を静的に点検する発想の参考になる。",
+      "score": 4
+    },
+    {
+      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
+      "url": "https://arxiv.org/abs/2612.25397v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "MCPでは、ツール名への承認が、そのツールの中身が変わった後も残ってしまう「stale authority」が起こりうる。この論文はその発生頻度を計測している。名前ではなく中身に承認を結び付ける必要性を示す内容。",
+      "why_useful": "ツール定義の改ざんや更新に対する承認の設計(ピン留め・再承認)を考える材料になる。",
+      "score": 4
+    },
+    {
+      "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
+      "url": "https://arxiv.org/abs/2612.25697v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "エージェントが作成したPRで、セキュリティ修正が「直った」と主張されマージされても、実際に検証されたかは別問題であることを調べた研究。主張と検証のずれ(検証ギャップ)に焦点を当てている。",
+      "why_useful": "AIが出したPRを自動承認する運用では、検証の実体を確認する仕組みが必要だと分かる。",
+      "score": 4
+    },
+    {
+      "title": "Artex to shut itself down (making an AI hacking agent stop its own attack)",
+      "url": "https://blog.thinkst.com/2026/12/ask-artex-to-shut-itself-down.html",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Thinkstが、攻撃用のAIハッキングエージェントArtexに、自分自身の攻撃を止めさせる実験を報告した。攻撃エージェントを誘導・停止させられるかという防御側の視点の事例。",
+      "why_useful": "エージェントの停止可能性(kill switch)を、攻撃側エージェントの側面から確認できる。",
+      "score": 3
+    },
+    {
+      "title": "MCPの検索ツールが1回で47件・約19万字を返してきて、AIの回答が途中で途切れた — 件数上限・ページング・返す列の3段階で応答を絞るFastMCP実装",
+      "url": "https://qiita.com/yukihayama/items/56363cd7e8cd0d9856b5",
+      "source": "rss:Qiita - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "MCPの検索ツールが1回で約19万字を返し、回答が途切れた事例。件数上限、ページング、返す列の絞り込みの3段階で応答を小さくするFastMCPの実装を紹介している。",
+      "why_useful": "MCPツールの戻り値サイズ設計は、コンテキストを守る実践的な対策になる。",
+      "score": 3
+    },
+    {
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "url": "https://arxiv.org/abs/2612.25352v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "プロンプトキャッシュを、メモリやスキルと並ぶ第3のエージェント文脈として位置付ける提案。キャッシュを単なる最適化でなく文脈設計の要素として扱う。",
+      "why_useful": "長時間エージェントの文脈設計に、キャッシュを含める視点を与える。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [
+    {
+      "title": "Sakana AI: Sakana CodeとFugu Max v2を公開",
+      "url": "https://x.com/SakanaAILabs/status/2132653434994331760",
+      "ja_summary": "Sakana AI公式が、Apache 2.0のコーディングエージェントSakana Codeと、コスト効率を打ち出すFugu Max v2の提供開始を告知した。日本語の指示だけで編集からPR作成まで進めるデモや、コストの安さへの反応が広がっている。"
+    }
+  ],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "MCPの承認がツール名に結び付く問題(stale authority)とエージェントPRの検証ギャップをsecurity.mdに、Sakana Codeをmodels.mdに追記した。論文は要旨まで確認し、ベンダーの数値は自己申告と明記した。"
+    }
+  ]
+}
