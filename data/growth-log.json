@@ -2974,5 +2974,14 @@
       "agent/knowledge/security.md",
       "agent/knowledge/models.md"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "knowledge",
+    "description": "並列サブエージェントの費用対効果と業務ルールの置き場所の基準をagent-design.mdに、GoogleのWorkspace向けMCP規約・MCPイベント・MHSをmcp.mdに追記した。確認範囲と未確認事項を分けて記録した。",
+    "files": [
+      "agent/knowledge/agent-design.md",
+      "agent/knowledge/mcp.md"
+    ]
   }
 ]

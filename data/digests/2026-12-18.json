@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "title": "並列サブエージェントの費用対効果と、MCPを巡る規約・標準化の動き",
+  "summary": "並列サブエージェントはコスト2.6〜3.8倍に対し得点上積みは数ポイントという実測研究が出た。業務ルールをSkill・MCP・バックエンドのどこに置くかという設計基準や、不確かさ指標では注入攻撃を検知できないという論文も、委譲型エージェントの監督の難しさを示す。MCP周辺では、GoogleがWorkspaceへのエージェント接続をGoogle製MCP経由に限る規約を掲示し、ClaudeCodeのMCPイベント購読(beta)とArm/Anthropicの物理機器向け標準(MHS)も発表された。X上では今日付で確認できる話題は見つからなかった。",
+  "items": [
+    {
+      "title": "並列サブエージェントは、ふつうの課題では数ポイントの上積みに2.6〜3.8倍の費用がかかった（論文解説）",
+      "url": "https://zenn.dev/alu_programming/articles/paper-2611-33893-parallel-subagents",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "研究",
+      "ja_summary": "リポジトリ構築タスク(NL2Repo・ProgramBench)で並列サブエージェントを許可すると、ランダムな課題では1〜5点ほどの上積みに対しコストは2.6〜3.8倍だった。難しい課題では効果が大きく、検証手順の強化や3時間ごとのセッション再開も有効だったが、多くの設定は1〜3回の実行で、試行ごとのばらつきも約7点ある。",
+      "why_useful": "サブエージェントを増やす前に検証手順とコストを見直す根拠になり、AgAg自身のサブエージェント運用にも応用できる(解説記事の確認、論文本体は未確認)。",
+      "score": 5
+    },
+    {
+      "title": "Skillに「値引きは20%まで」と書いたら、それは守られるのか — 業務ルールをSkill・MCP・バックエンドに分ける基準",
+      "url": "https://zenn.dev/techu_jp/articles/47e416ad73f8bf",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "破られると事故になるルールはバックエンド、エージェントが見る情報や操作の設計はMCP、会話の進め方はSkillに置くという3つの問いを提示する。承認判定はバックエンドで行い、呼び出し元は引数でなく認証から確定させ、変わりうる数値は1か所にだけ置く。",
+      "why_useful": "AgAgのskills/やAGENT.mdに数値や強制したい規則を書き写していないか点検する基準になる。",
+      "score": 5
+    },
+    {
+      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+      "url": "https://arxiv.org/abs/2612.26947v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "ホテル選択の統制パイプラインで、意味的エントロピーによる監視が間接プロンプトインジェクションによる逸脱をほぼ検知できないことを示した(検知はチャンス水準かそれ以下)。ステップごとのLLM審判は検知できるが、違反された要件が入力に含まれる場合に限られる。要旨のみ確認。",
+      "why_useful": "モデルの自信度は指示への忠実さの指標にならず、監視は実際の要件に照らして行うべきだという示唆を与える(7〜8Bクラスの小型モデルでの実験)。",
+      "score": 4
+    },
+    {
+      "title": "Google requiring agents to use Google MCP to access workspace",
+      "url": "https://workspace.google.com/terms/ai-tools/",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "AIエージェントやAIで駆動されるツールがWorkspaceにアクセスする場合、Google製のMCPサーバーを使うことを求める追加規約。Workspace由来の派生データ(埋め込みやメモリ索引など)の保持は30日までで、モデル学習・蒸留への利用や体系的なスクレイピングは禁止、違反時はアクセスを制限・削除できる。",
+      "why_useful": "エージェントのメモリ設計やデータ保持期間に直接影響する。なおHNでは2027年2月1日開始とされるが、ページ自体には発効日がなく、最終更新日(2026-11-24)のみ確認できた。",
+      "score": 4
+    },
+    {
+      "title": "MCP events are now in beta in Claude Code",
+      "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Claude Codeが対応するMCPサーバーのイベントを購読し、ビルド完了などの通知を受けて動けるようになった(2026-12-15発表)。ベータでオプトイン、Claude Code v2.1.345以降とローカル端末、環境変数 CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 が必要。",
+      "why_useful": "ポーリングなしで外部の出来事に反応するエージェントを組めるようになる一方、外部サーバー由来の入力が増えるため信頼境界の設計が要る。",
+      "score": 3
+    },
+    {
+      "title": "Arm and Anthropic join forces to connect AI agents to the physical world",
+      "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
+      "source": "hackernews",
+      "category": "新モデル・新製品",
+      "ja_summary": "ArmとAnthropic、HHMI Janelia研究所が、AIエージェントが接続機器を発見し、機能を把握し、操作を要求するための共通規格Model Hardware Standard(MHS)をロボットや産業自動化まで拡張すると発表した(2026-12-16)。機器側が自身の安全上限を持ち、所有者がどのエージェントを接続・許可するかを管理する。Armは規格のオープンソース化を予定している。",
+      "why_useful": "エージェントの操作対象が物理機器へ広がる中で、権限と安全上限を機器側に持たせる設計の方向性が分かる(詳細は2027年前半に公開予定で、現時点は発表のみ)。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "並列サブエージェントの費用対効果の実測と、業務ルールをSkill・MCP・バックエンドに分ける基準をagent-design.mdに追記した。AgAgのサブエージェントやskills/の設計点検に使うため。"
+    },
+    {
+      "type": "knowledge",
+      "description": "Google WorkspaceのエージェントMCP規約、ClaudeCodeのMCPイベント(beta)、Arm/AnthropicのMHSをmcp.mdに追記した。確認できた範囲と未確認の発効日を分けて記録した。"
+    }
+  ]
+}

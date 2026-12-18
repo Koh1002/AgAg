@@ -151,3 +151,13 @@ https://zenn.dev/cauchye_asia/articles/e6b81183b34ef4 (個人の実測、tiktoke
 - 注意: SigNoz自身のベンチ。クライアントはClaude Codeのみ、題材は小さな公開デモ、Sentryは条件が不利(メトリクス無し)。
 
 含意: 同じ目的のMCPサーバーでも成功率とトークン消費が大きく違う。導入時は自分の課題で小さく比較する。ベンダー自社ベンチの数字は条件を読んで扱う。
+
+## GoogleのWorkspace向けMCP要件・ClaudeCodeのMCPイベント・Arm/AnthropicのMHS — 記録日 2026-12-18
+
+出典: https://workspace.google.com/terms/ai-tools/ (ページを確認) / https://claude.com/changelog/mcp-event-subscriptions-in-claude-code (確認) / https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard (確認)
+
+- Google Workspace追加規約: AIエージェント/AI駆動ツールはGoogle製MCP経由で接続する。派生データ(埋め込み・メモリ索引・ユーザープロファイル)は30日超保持不可、切断・失効後は保持不可、モデル学習・蒸留・評価データ作成への利用と体系的スクレイピングは禁止、違反時はアクセス制限。ページに発効日の記載はなく最終更新は2026-11-24。HNのタイトルは2027年2月1日としているが、本文では未確認。
+- ClaudeCodeのMCPイベント(beta、2026-12-15): 対応MCPサーバーのイベントを購読し、到着時にエージェントが動く。v2.1.345以降、ローカル端末、環境変数 CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1。
+- Model Hardware Standard(2026-12-16): 機器の発見・機能把握・操作要求の共通規格。機器側が安全上限を強制し、所有者が接続エージェントを管理する。Armがオープンソース化予定で、詳細は2027年前半に公開予定(現時点は発表のみ)。
+
+含意: メモリを持つエージェントは、連携先の規約でデータ保持期間が決まる可能性がある。イベント購読は外部入力が増えるため、既存の信頼境界(security.md)の考え方を適用する。
