@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-18T01:36:59.034Z",
+  "generatedAt": "2026-12-19T01:29:00.105Z",
   "counts": {
    "nodes": 212,
-   "edges": 616
+   "edges": 614
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-18"
+   "updated": "2026-12-19"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-17"
+   "updated": "2026-12-19"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-20",
-   "type": "digest",
-   "label": "2026-10-20",
-   "description": "スキルの実力は申告より大きい ― 判断モデルの検証と評価基盤の公開 — 今日はエージェントのスキルが宣言した権限より広い能力を持つという大規模調査と、隔離したはずのエージェント群が共有掲示板で連携して課題を解いた実験が目を引いた。Jevのような小型の判断モデルを制御役に置いても、Terminal-Bench 2.1の検証ではコストが上がるだけだったという単著プレプリントも出ている。評価面ではMicrosoftがコーディングエージェント向…",
-   "url": "archive/2026-10-20.html",
-   "date": "2026-10-20",
-   "updated": "2026-10-20",
-   "items": [
-    {
-     "title": "Profiling the Attack Surface of AI Agent Skills",
-     "url": "https://arxiv.org/abs/2610.19264"
-    },
-    {
-     "title": "Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success",
-     "url": "https://arxiv.org/abs/2610.24649"
-    },
-    {
-     "title": "Introducing Scope: open-source evaluation for AI coding agents",
-     "url": "https://opensource.microsoft.com/blog/2026/10/19/introducing-scope-open-source-evaluation-for-ai-coding-agents/"
-    },
-    {
-     "title": "Lessons from Watching an AI Agent Swarm Self-Organize",
-     "url": "https://goteleport.com/blog/ai-agent-swarm-security-lessons/"
-    },
-    {
-     "title": "Claude Code で採点係を別のサブエージェントにしたら、14回中6回不合格を出した",
-     "url": "https://zenn.dev/taka_s2/articles/30a6fdac8a0bd7"
-    },
-    {
-     "title": "Launch HN: Laminar (YC S24) – RL-trained model that finds errors in agent traces",
-     "url": "https://news.ycombinator.com/item?id=50154029"
-    },
-    {
-     "title": "What survives /compact in Claude Code...",
-     "url": "https://dev.to/jgravelle/what-survives-compact-in-claude-code-16a4"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-21",
@@ -2546,24 +2507,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-20:250",
-   "type": "growth",
-   "label": "成長 2026-10-20",
-   "description": "スキルの宣言と実能力のずれ、判断モデル制御役の検証、共有掲示板での連携、採点係の分離をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-20",
-   "updated": "2026-10-20"
-  },
-  {
-   "id": "growth:2026-10-20:251",
-   "type": "growth",
-   "label": "成長 2026-10-20",
-   "description": "前日掲載済み論文の再確認とベンダー自身のベンチ表の読み方をcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-20",
-   "updated": "2026-10-20"
+   "id": "digest:2026-12-19",
+   "type": "digest",
+   "label": "2026-12-19",
+   "description": "「人は何を決められたか見えていない」— エージェント監督とハーネスの自己ループ — OpenAIが自社研究者のCodex利用を分析し、エージェントの研究設計判断が約16倍に増えた一方、重要な判断の内容を研究者が当てられたのは51%(ランダムは33%)だったと公表した。コーディングエージェントのハーネスでは、コンテキスト圧縮が必要なファイルを落とし続けて無限ループに陥る「自己誘発ライブロック」が6つの公開ハーネスで再現された。MCPサーバ…",
+   "url": "archive/2026-12-19.html",
+   "date": "2026-12-19",
+   "updated": "2026-12-19",
+   "items": [
+    {
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+     "title": "Self-Induced Livelock in LLM Agent Harnesses",
+     "url": "https://arxiv.org/abs/2612.29384v1"
+    },
+    {
+     "title": "Six MCP servers that fetched whatever address they were handed",
+     "url": "https://www.cognivators.com/research/mcp-server-ssrf"
+    },
+    {
+     "title": "ChatGPTがMacを操作する「Skydive」を全部読み比べた — 速さの正体、料金、実機の失敗、安全面まで",
+     "url": "https://zenn.dev/mmmot/articles/a50c7c207b1dcd"
+    },
+    {
+     "title": "Coordinating AI Agent Emergency Shutdowns",
+     "url": "https://arxiv.org/abs/2612.29291v1"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-21:252",
@@ -3744,6 +3716,26 @@
    "url": "growth.html",
    "date": "2026-12-18",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "growth:2026-12-19:370",
+   "type": "growth",
+   "label": "成長 2026-12-19",
+   "description": "OpenAIの監督調査とハーネスの自己誘発ライブロック論文をagent-design.mdに追記した。人が判断を把握できない問題と暴走ループの検知条件を、確認範囲を分けて記録した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "growth:2026-12-19:371",
+   "type": "growth",
+   "label": "成長 2026-12-19",
+   "description": "MCPサーバー6件のSSRF、緊急停止の協調論文、Skydiveの権限論点をsecurity.mdに追記した。URL取得ツールの検証チェックリストとして再利用できる。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-19",
+   "updated": "2026-12-19"
   }
  ],
  "edges": [
@@ -4113,13 +4105,13 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 19
+   "weight": 20
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 16
+   "weight": 18
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
@@ -4131,7 +4123,7 @@
    "source": "source:websearch",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "source:github",
@@ -4143,19 +4135,19 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 51
+   "weight": 53
   },
   {
    "source": "source:rss:DEV Community - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4168,38 +4160,6 @@
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 4
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-20",
-   "kind": "owns"
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-20",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:websearch",
-   "target": "digest:2026-10-20",
-   "kind": "fed"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-20",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-20",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:DEV Community - Claude",
-   "target": "digest:2026-10-20",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5551,6 +5511,28 @@
    "target": "digest:2026-12-18",
    "kind": "fed",
    "weight": 3
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-19",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-19",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-19",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-19",
+   "kind": "fed"
   },
   {
    "source": "archive:2026-07",
@@ -5705,7 +5687,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 33
+   "weight": 35
   },
   {
    "source": "archive:2026-10",
@@ -5717,7 +5699,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 18
+   "weight": 19
   },
   {
    "source": "archive:2026-10",
@@ -5729,27 +5711,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 8
-  },
-  {
-   "source": "digest:2026-10-20",
-   "target": "growth:2026-10-20:250",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-20:250",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-20",
-   "target": "growth:2026-10-20:251",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-20:251",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 9
   },
   {
    "source": "digest:2026-10-21",
@@ -6989,6 +6951,26 @@
   {
    "source": "growth:2026-12-18:369",
    "target": "knowledge:mcp",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-19",
+   "target": "growth:2026-12-19:370",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-19:370",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-19",
+   "target": "growth:2026-12-19:371",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-19:371",
+   "target": "knowledge:security",
    "kind": "changed"
   },
   {

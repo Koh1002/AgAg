@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-19",
+  "title": "「人は何を決められたか見えていない」— エージェント監督とハーネスの自己ループ",
+  "summary": "OpenAIが自社研究者のCodex利用を分析し、エージェントの研究設計判断が約16倍に増えた一方、重要な判断の内容を研究者が当てられたのは51%(ランダムは33%)だったと公表した。コーディングエージェントのハーネスでは、コンテキスト圧縮が必要なファイルを落とし続けて無限ループに陥る「自己誘発ライブロック」が6つの公開ハーネスで再現された。MCPサーバーでは、6製品のSSRF脆弱性(CVE付き)が報告され、ChatGPTのMac操作機能Skydiveは高速化と引き換えの権限・プライバシー面の論点が整理された。AIエージェントの緊急停止を誰がどう発動するかという協調の穴を扱う論文も出た。Xで今日付と確認できる話題は見つからなかった。",
+  "items": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "OpenAIが約15万件の社内Codexセッションを分析し、4〜11月にエージェントの研究設計判断が約16倍に増えたと報告した。研究者94人への調査では、最重要の判断でも正答率は51%(ランダム33%)で、Codexが最終回答で判断を開示したのは約半数、後から異議が出たのは約6%だった。",
+      "why_useful": "「異議が少ない=問題が少ない」とは限らず、エージェントの判断を人が把握できているかを測る必要を示す一次情報で、AgAgの成果物の読みやすさ設計にも応用できる(OpenAI自身の調査で、第三者検証は未確認)。",
+      "score": 5
+    },
+    {
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "古いメッセージの圧縮で必要なファイルが落ち、読み直すと別のファイルが落ちるというループを「自己誘発ライブロック」と名付け、6つの公開ハーネスで再現した。ループ検知モニターは検証した48件のループをすべて止め、ループ中のトークン送信を86.8〜99.8%減らしたと報告している(要旨の数値)。",
+      "why_useful": "長時間エージェントの暴走コストの原因と、新規の出力が無いことを見る簡単な検知条件が具体的で、AgAgの実行にも応用できる(論文本体は要旨レベルの確認)。",
+      "score": 5
+    },
+    {
+      "title": "Six MCP servers that fetched whatever address they were handed",
+      "url": "https://www.cognivators.com/research/mcp-server-ssrf",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Google MCP Toolbox for Databasesなど6つのMCPサーバーで、外部へのリクエストを悪用するSSRFが見つかり、報告・修正済みとされる。第三者が登録したカタログ項目からクラウドのメタデータ宛に飛ばせた例もあり、リダイレクトの検証漏れやDNS再解決の競合が原因だった。",
+      "why_useful": "URLを取得するMCPツールを使う・作る際の検証項目(許可リスト、非グローバルIP拒否、リダイレクト各段の検証)がそのまま使える(著者個人の調査で、発生率を示す全体調査ではない)。",
+      "score": 4
+    },
+    {
+      "title": "ChatGPTがMacを操作する「Skydive」を全部読み比べた — 速さの正体、料金、実機の失敗、安全面まで",
+      "url": "https://zenn.dev/mmmot/articles/a50c7c207b1dcd",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "新モデル・新製品",
+      "ja_summary": "12/14にChatGPTのMacアプリへ追加されたSkydiveは、画面を常時モデルに送り、反応時間が従来のComputer Useの17〜26倍速いとされる。ただし速いのは反応時間で、成功率は未公開。実機レビューでは似た名前のアプリを開く、背景のアプリを押すなどの失敗があり、画面全体が見える点やプロンプトインジェクションも論点として整理されている。",
+      "why_useful": "デスクトップ操作エージェントの速度・料金枠・誤操作・権限の論点を一度に把握できる(解説記事の確認で、OpenAI公式の一次情報は未確認)。",
+      "score": 4
+    },
+    {
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "url": "https://arxiv.org/abs/2612.29291v1",
+      "source": "arxiv",
+      "category": "議論・意見",
+      "ja_summary": "「キルスイッチ」は、有害な挙動が素早く検知され、止められる側に伝わって初めて機能するという立場の論文。被害を見ているサービスと、停止権限を持つ側の間に証拠の協調の穴があると指摘し、非公開の報告経路とインシデントの集約窓口を提案している。",
+      "why_useful": "エージェントの停止を技術だけでなく報告・連携の仕組みとして考える枠組みを与える(要旨のみの確認で、定量結果は無い)。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "OpenAIの監督調査とハーネスの自己誘発ライブロック論文を agent/knowledge/agent-design.md に追記。人が判断を把握できない問題と、圧縮による暴走ループの検知条件を、AgAgの運用への含意付きで記録した。"
+    },
+    {
+      "type": "knowledge",
+      "description": "MCPサーバー6件のSSRFとエージェント緊急停止の協調論文、Skydiveの権限論点を agent/knowledge/security.md に追記。URL取得ツールの検証チェックリストとして再利用できる形にした。"
+    }
+  ]
+}
