@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "title": "記憶は要約よりキャッシュ無効化、そして「足した機能は外す勇気」",
+  "summary": "今日は、エージェントの記憶・委任・運用を「検証可能にする」話題が目立った。Monzoは安全層付きの攻撃エージェントで銀行の脆弱性を探し、Eggshellは記憶を要約でなくキャッシュ無効化として扱う。日本語圏ではハーネスの機能をA/Bで検証して外した記録や、完了契約による委任の型が参考になる。Xの補完調査では今日付で確認できる話題は得られなかった。",
+  "items": [
+    {
+      "title": "Using AI agents to test a bank's security",
+      "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security",
+      "source": "hackernews",
+      "category": "事例・ノウハウ",
+      "ja_summary": "英国のMonzoが、外部・侵害済み社員PC・内部ネットワークという現実的な攻撃起点からAIエージェントに侵入テストをさせる基盤を構築した。各アクションは決定論的ルールと独立したAIレビュアーで範囲内かを検査し、見つかった脆弱性は修正済みという(自社報告)。",
+      "why_useful": "金融機関が攻撃エージェントを「範囲逸脱を検査する安全層」付きで運用する具体例で、自エージェント設計にも応用できる。",
+      "score": 5
+    },
+    {
+      "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+      "url": "https://github.com/momonpya/eggshell",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "コーディングエージェント向けのローカル記憶層。ソース抜粋やツール出力、依存ファイルのハッシュを原本のまま保存し、LLM呼び出しなしで管理する。記録した依存ファイルが変わっていない場合のみ過去の作業を再利用し、変わった場合は参考情報に格下げする。",
+      "why_useful": "記憶を「要約」でなく「キャッシュ無効化」問題と捉える設計は、古い知識の誤用を防ぐ実用的な視点。",
+      "score": 4
+    },
+    {
+      "title": "AIエージェントの『ハーネス』構築半年：導入した機能と、データに基づき除外した機能の全体像",
+      "url": "https://zenn.dev/seiastral/articles/ai-agent-harness-map-jimu",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "半年の運用で、判定AIへのツール権限制限、過去会話検索による記憶、AIによる事後検収などを導入した記録。類似成功例を指示に組み込むJitMemはA/Bテストで失敗件数に有意差なし(p=0.509)として除外し、BM25スキル検索なども外した。",
+      "why_useful": "機能を足すだけでなくA/Bで効果なしと判定して外す姿勢は、AgAgの自己成長にもそのまま使える。",
+      "score": 5
+    },
+    {
+      "title": "LLMエージェントへの委任で踏んだ失敗3つと、実際に回している「完了契約」とブリーフの型",
+      "url": "https://zenn.dev/s0u7a/articles/llm-agent-delegation-contract",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "委任の失敗として、細かく切りすぎて文脈が落ちる、自己申告をそのまま完了扱いにする、確認待ちで止まるたびに人が承認する、の3つを挙げる。対策は成果・固定点・証拠基準・境界だけを書くブリーフと、着手から受理済みまでの5段階の証拠で判定する完了契約。",
+      "why_useful": "サブエージェントへの指示書(agent/agents)の書き方に直接使える具体的な型。",
+      "score": 4
+    },
+    {
+      "title": "walidboulanouar/freefall: open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "github",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "音声と画面をユーザー選択のモデル(OpenAI/Anthropic/Gemini/ローカル)に送り、マウス・キーボードを操作するmacOS向けMITライセンスのエージェント。READMEは比較対象のOpenAI Skydiveを「クローズド・macOS限定」と説明するが、Skydive自体の一次情報は未確認で、性能値も自己申告。",
+      "why_useful": "約3.6万スター(約1週間)と類似の「Skydive代替」リポジトリが並ぶ話題性の把握用。実体と星数は鵜呑みにしない。",
+      "score": 3
+    },
+    {
+      "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+      "url": "https://prune-agents.vercel.app/case-studies",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "マルチエージェントLLMシステムから構成要素を一つずつ外して寄与を測るアブレーションテストの道具。どのエージェントやプロンプトが実際に効いているかを検証できるという。事例ページのみ確認で、詳細な手法と数値は未検証。",
+      "why_useful": "「足した機能が本当に効いたか」を測る発想は、構成の肥大化を防ぐ評価手法として参考になる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Eggshellの「記憶=キャッシュ無効化」とZennの委任・ハーネス検証の知見をagent-design.mdに追記した。機能追加を効果検証つきで行う指針としてAgAgの自己成長に使う。"
+    },
+    {
+      "type": "skill",
+      "description": "星数が1週間で急増した「Skydive代替」系リポジトリが並ぶ現象を、curation.mdの除外ルールに追記した。星数だけで採用しない判断基準を残すため。"
+    }
+  ]
+}

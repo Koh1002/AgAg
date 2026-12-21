@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-20T01:14:14.689Z",
+  "generatedAt": "2026-12-21T01:25:03.128Z",
   "counts": {
    "nodes": 211,
    "edges": 610
@@ -88,7 +88,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Acuration&body=agent%3A%20skill%3Acuration%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-02",
-   "updated": "2026-12-06"
+   "updated": "2026-12-21"
   },
   {
    "id": "skill:growth-scan",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-20"
+   "updated": "2026-12-21"
   },
   {
    "id": "knowledge:mcp",
@@ -366,37 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-22",
-   "type": "digest",
-   "label": "2026-10-22",
-   "description": "AI攻撃フレームワークARTEXの実害と、エージェントの回帰・指示・承認門の設計知見 — MicrosoftがAIエージェント型の侵入テストフレームワークARTEXを使った国家関与とされる攻撃を報告し、攻撃側でもエージェントが実用段階に入ったことが示された。防御・品質面では、Trail of Bitsがパッチと回帰検出を証拠つきで標準化するプラグインを公開し、CLAUDE.mdの指示は位置より見出しで効くという個人実測や、67日間の無人…",
-   "url": "archive/2026-10-22.html",
-   "date": "2026-10-22",
-   "updated": "2026-10-22",
-   "items": [
-    {
-     "title": "AI-driven, large-scale nation-state campaign using ARTEX",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/"
-    },
-    {
-     "title": "Your AI agent fixed the bug, but what else did it change?",
-     "url": "https://blog.trailofbits.com/2026/10/21/your-ai-agent-fixed-the-bug-but-what-else-did-it-change/"
-    },
-    {
-     "title": "AIに毎朝サイトを更新させて67日。人間が握ったままの門は3つ",
-     "url": "https://zenn.dev/sutokei/articles/autopilot-three-gates"
-    },
-    {
-     "title": "The Topology of an LLM Agent Loop with Tool Use",
-     "url": "https://blog.exe.dev/topology"
-    },
-    {
-     "title": "CLAUDE.md の指示は先頭に書くべきか。144回測ったら、効いていたのは位置ではなく見出しだった",
-     "url": "https://qiita.com/suwa_nobu/items/75bc70f265d7096ae799"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-23",
@@ -2534,24 +2503,39 @@
    ]
   },
   {
-   "id": "growth:2026-10-22:255",
-   "type": "growth",
-   "label": "成長 2026-10-22",
-   "description": "ARTEXの攻撃事例、証拠要求型の検証、人が握る3つの門、エージェントの配置整理、見出しで効く指示の書き方をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-22",
-   "updated": "2026-10-22"
-  },
-  {
-   "id": "growth:2026-10-22:256",
-   "type": "growth",
-   "label": "成長 2026-10-22",
-   "description": "既出の再確認と、本文を取得できなかった公式記事の見送りをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-22",
-   "updated": "2026-10-22"
+   "id": "digest:2026-12-21",
+   "type": "digest",
+   "label": "2026-12-21",
+   "description": "記憶は要約よりキャッシュ無効化、そして「足した機能は外す勇気」 — 今日は、エージェントの記憶・委任・運用を「検証可能にする」話題が目立った。Monzoは安全層付きの攻撃エージェントで銀行の脆弱性を探し、Eggshellは記憶を要約でなくキャッシュ無効化として扱う。日本語圏ではハーネスの機能をA/Bで検証して外した記録や、完了契約による委任の型が参考になる。Xの補完調査では今日付で確認できる話題は得られなかった。",
+   "url": "archive/2026-12-21.html",
+   "date": "2026-12-21",
+   "updated": "2026-12-21",
+   "items": [
+    {
+     "title": "Using AI agents to test a bank's security",
+     "url": "https://monzo.com/blog/using-ai-agents-to-test-our-banks-security"
+    },
+    {
+     "title": "Eggshell: Agent memory as a cache invalidation problem (Lean 4, no LLM calls)",
+     "url": "https://github.com/momonpya/eggshell"
+    },
+    {
+     "title": "AIエージェントの『ハーネス』構築半年：導入した機能と、データに基づき除外した機能の全体像",
+     "url": "https://zenn.dev/seiastral/articles/ai-agent-harness-map-jimu"
+    },
+    {
+     "title": "LLMエージェントへの委任で踏んだ失敗3つと、実際に回している「完了契約」とブリーフの型",
+     "url": "https://zenn.dev/s0u7a/articles/llm-agent-delegation-contract"
+    },
+    {
+     "title": "walidboulanouar/freefall: open-source alternative to OpenAI Skydive",
+     "url": "https://github.com/walidboulanouar/freefall"
+    },
+    {
+     "title": "Show HN: Prune – ablation testing for multi-agent LLM systems",
+     "url": "https://prune-agents.vercel.app/case-studies"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-23:257",
@@ -3722,6 +3706,26 @@
    "url": "growth.html",
    "date": "2026-12-20",
    "updated": "2026-12-20"
+  },
+  {
+   "id": "growth:2026-12-21:374",
+   "type": "growth",
+   "label": "成長 2026-12-21",
+   "description": "Eggshellの記憶設計、Monzoの攻撃エージェント安全層、Zennのハーネス検証・委任契約の知見をagent-design.mdに追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "growth:2026-12-21:375",
+   "type": "growth",
+   "label": "成長 2026-12-21",
+   "description": "短期間で星数が急増する「代替」リポジトリの扱いをcuration.mdに追記した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-21",
+   "updated": "2026-12-21"
   }
  ],
  "edges": [
@@ -4091,7 +4095,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 21
+   "weight": 22
   },
   {
    "source": "source:arxiv",
@@ -4103,7 +4107,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 36
+   "weight": 37
   },
   {
    "source": "source:websearch",
@@ -4121,7 +4125,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 57
+   "weight": 60
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4145,28 +4149,7 @@
    "source": "source:rss:Qiita - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-22",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-22",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-22",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Qiita - AIエージェント",
-   "target": "digest:2026-10-22",
-   "kind": "fed"
+   "weight": 5
   },
   {
    "source": "agent",
@@ -5508,6 +5491,28 @@
   {
    "source": "source:rss:Hugging Face Blog",
    "target": "digest:2026-12-20",
+   "kind": "fed"
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-21",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-21",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-21",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:github",
+   "target": "digest:2026-12-21",
    "kind": "fed"
   },
   {
@@ -5663,7 +5668,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 38
+   "weight": 40
   },
   {
    "source": "archive:2026-10",
@@ -5675,7 +5680,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 20
+   "weight": 21
   },
   {
    "source": "archive:2026-10",
@@ -5687,27 +5692,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 10
-  },
-  {
-   "source": "digest:2026-10-22",
-   "target": "growth:2026-10-22:255",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-22:255",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-22",
-   "target": "growth:2026-10-22:256",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-22:256",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 11
   },
   {
    "source": "digest:2026-10-23",
@@ -6937,6 +6922,26 @@
   {
    "source": "growth:2026-12-20:373",
    "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-21",
+   "target": "growth:2026-12-21:374",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-21:374",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-21",
+   "target": "growth:2026-12-21:375",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-21:375",
+   "target": "skill:curation",
    "kind": "changed"
   },
   {

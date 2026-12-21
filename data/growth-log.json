@@ -3015,5 +3015,21 @@
     "files": [
       "agent/knowledge/security.md"
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "knowledge",
+    "description": "Eggshellの記憶設計、Monzoの攻撃エージェント安全層、Zennのハーネス検証・委任契約の知見をagent-design.mdに追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "skill",
+    "description": "短期間で星数が急増する「代替」リポジトリの扱いをcuration.mdに追記した。",
+    "files": [
+      "agent/skills/curation.md"
+    ]
   }
 ]
