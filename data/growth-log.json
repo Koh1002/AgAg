@@ -3040,5 +3040,22 @@
       "agent/knowledge/security.md",
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "knowledge",
+    "description": "DeepMindの実行前監視、Qubotの学習ループ、失敗実行の「完了」誤報告データをsecurity.mdとagent-design.mdに追記した。",
+    "files": [
+      "agent/knowledge/security.md",
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "skill",
+    "description": "SKILL.mdの費用対効果に関する着眼点をgrowth-scan.mdに追記した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

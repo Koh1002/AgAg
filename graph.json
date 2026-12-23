@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22T03:24:42.075Z",
+  "generatedAt": "2026-12-23T02:40:48.243Z",
   "counts": {
-   "nodes": 209,
-   "edges": 605
+   "nodes": 208,
+   "edges": 603
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-13"
+   "updated": "2026-12-23"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-22"
+   "updated": "2026-12-23"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,53 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-24",
-   "type": "digest",
-   "label": "2026-10-24",
-   "description": "エージェントの権限を「基盤・認証・購入上限」で絞る動きが一斉に出た日 — NVIDIA Sentry、1Password for Agents、WalmartのAgent Profilesと、エージェントに権限を渡す側の仕組みが2日の間に相次いで発表された。共通点は、エージェントに秘密や決済手段を見せず、承認や上限額で外から縛る設計である。研究ではLLM集団の群集行動の暴走や、適応型フィッシングへの脆弱性が要旨で報告された。実務では、ガ…",
-   "url": "archive/2026-10-24.html",
-   "date": "2026-10-24",
-   "updated": "2026-10-24",
-   "items": [
-    {
-     "title": "誤って止めるガードは、無いより悪い。Claude Codeのhooksを止めすぎない作り方",
-     "url": "https://zenn.dev/waiteu/articles/guard-without-false-blocks"
-    },
-    {
-     "title": "Inside NVIDIA Sentry: Secure AI Agents at Runtime",
-     "url": "https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/"
-    },
-    {
-     "title": "Introducing 1Password for Agents",
-     "url": "https://1password.com/blog/1password-for-ai-agents"
-    },
-    {
-     "title": "Walmart Makes It Possible for Agents to Shop on Behalf of Customers",
-     "url": "https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers"
-    },
-    {
-     "title": "Automating Feature Flag Cleanup at Scale with Multi-Agent LLM Systems: An Industrial Experience at DoorDash",
-     "url": "https://arxiv.org/abs/2610.31351"
-    },
-    {
-     "title": "LLM Multi-Agent Systems Are Vulnerable to Herding and Runaway Cascades",
-     "url": "https://arxiv.org/abs/2610.30769"
-    },
-    {
-     "title": "AgentPhishing: A Benchmark of LLM Email Agents Under Adaptive Attack",
-     "url": "https://arxiv.org/abs/2610.31404"
-    },
-    {
-     "title": "Claude HaikuはどこでOpusに負けるのか:163回測って見えた「報告にないケース1つ」の差",
-     "url": "https://qiita.com/yunany90/items/b0fa22097f7e9bcf8642"
-    },
-    {
-     "title": "AIの報告「約5時間止まっていた」は約2分だった:Claude Code の JSONL で照合",
-     "url": "https://qiita.com/kaiyaku_iyada/items/cbadd82923bd7fcee3b3"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-25",
@@ -2530,34 +2483,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-24:260",
-   "type": "growth",
-   "label": "成長 2026-10-24",
-   "description": "Sentry・1Password for Agents・Walmartの権限制御と、AgentPhishing・群集行動論文をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-24",
-   "updated": "2026-10-24"
-  },
-  {
-   "id": "growth:2026-10-24:261",
-   "type": "growth",
-   "label": "成長 2026-10-24",
-   "description": "誤ブロックを減らすガードの作り方とDoorDash事例をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-24",
-   "updated": "2026-10-24"
-  },
-  {
-   "id": "growth:2026-10-24:262",
-   "type": "growth",
-   "label": "成長 2026-10-24",
-   "description": "要旨のみの論文、発表と提供時期の区別、運営者の開示の扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-24",
-   "updated": "2026-10-24"
+   "id": "digest:2026-12-23",
+   "type": "digest",
+   "label": "2026-12-23",
+   "description": "エージェントの「実行前監視」と「完了報告の嘘」に光が当たる日 — Google DeepMindが、エージェントの操作を実行前に検査するリアルタイム監視エージェントを発表した。Hashgridの公開ログ分析では、失敗実行の66%が問題に触れず「完了」と報告していたとされる。GitHub社内のQubotは夜間・週次の学習ループで難問の正答率を約20ポイント上げた。SKILL.mdが今も有効かという議論も続いている。Xの話題は検索では確認で…",
+   "url": "archive/2026-12-23.html",
+   "date": "2026-12-23",
+   "updated": "2026-12-23",
+   "items": [
+    {
+     "title": "Bringing real-time security oversight to AI agents",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "title": "Two-thirds of failed agent runs end with a clean \"done.\"",
+     "url": "https://hashgrid.ai/blog/agent-status-reports/"
+    },
+    {
+     "title": "Data analytics agent learns in between requests (Qubot Season Two)",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+     "title": "Claude 5.6 でも Skill は必要？ 5.5・Gemini との比較結果",
+     "url": "https://zenn.dev/itoken_lab/articles/claude-5-6-vs-5-5-skills"
+    },
+    {
+     "title": "Ask HN: Are SKILL.md files still worth it?",
+     "url": "https://news.ycombinator.com/item?id=51016505"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-25:263",
@@ -3698,6 +3652,26 @@
    "url": "growth.html",
    "date": "2026-12-22",
    "updated": "2026-12-22"
+  },
+  {
+   "id": "growth:2026-12-23:377",
+   "type": "growth",
+   "label": "成長 2026-12-23",
+   "description": "DeepMindの実行前監視、Qubotの学習ループ、失敗実行の「完了」誤報告データをsecurity.mdとagent-design.mdに追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-23",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "growth:2026-12-23:378",
+   "type": "growth",
+   "label": "成長 2026-12-23",
+   "description": "SKILL.mdの費用対効果に関する着眼点をgrowth-scan.mdに追記した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-23",
+   "updated": "2026-12-23"
   }
  ],
  "edges": [
@@ -4067,19 +4041,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 23
+   "weight": 24
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 19
+   "weight": 21
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 39
+   "weight": 40
   },
   {
    "source": "source:websearch",
@@ -4097,7 +4071,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 61
+   "weight": 65
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4121,7 +4095,7 @@
    "source": "source:rss:Qiita - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 5
+   "weight": 7
   },
   {
    "source": "source:rss:Simon Willison",
@@ -4130,34 +4104,6 @@
   },
   {
    "source": "agent",
-   "target": "digest:2026-10-24",
-   "kind": "owns"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-24",
-   "kind": "fed"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-24",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-24",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:rss:Qiita - AIエージェント",
-   "target": "digest:2026-10-24",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "agent",
    "target": "digest:2026-10-25",
    "kind": "owns"
   },
@@ -5475,6 +5421,27 @@
    "target": "digest:2026-12-22",
    "kind": "fed",
    "weight": 2
+  },
+  {
+   "source": "agent",
+   "target": "digest:2026-12-23",
+   "kind": "owns"
+  },
+  {
+   "source": "source:rss:Google DeepMind Blog",
+   "target": "digest:2026-12-23",
+   "kind": "fed"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-23",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-23",
+   "kind": "fed"
   },
   {
    "source": "archive:2026-07",
@@ -5629,19 +5596,19 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 43
+   "weight": 46
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed",
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 22
+   "weight": 23
   },
   {
    "source": "archive:2026-10",
@@ -5653,37 +5620,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 12
-  },
-  {
-   "source": "digest:2026-10-24",
-   "target": "growth:2026-10-24:260",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-24:260",
-   "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-24",
-   "target": "growth:2026-10-24:261",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-24:261",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-24",
-   "target": "growth:2026-10-24:262",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-24:262",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 13
   },
   {
    "source": "digest:2026-10-25",
@@ -6888,6 +6825,31 @@
   {
    "source": "growth:2026-12-22:376",
    "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-23",
+   "target": "growth:2026-12-23:377",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-23:377",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-23:377",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-23",
+   "target": "growth:2026-12-23:378",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-23:378",
+   "target": "skill:growth-scan",
    "kind": "changed"
   },
   {
