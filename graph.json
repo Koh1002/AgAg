@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-23T02:40:48.243Z",
+  "generatedAt": "2026-12-24T02:50:41.803Z",
   "counts": {
-   "nodes": 208,
-   "edges": 603
+   "nodes": 206,
+   "edges": 601
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,41 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-25",
-   "type": "digest",
-   "label": "2026-10-25",
-   "description": "エージェントの実行基盤と監視の穴、そして「サブエージェントを畳む」指針 — GoogleがエージェントごとにmicroVMを割り当てるAgent Compute Engineと拡張ガバナンスを発表した(ACEはプレビュー予定)。一方METRはOpenAIの社内エージェント監視を3週間のパイロットで調べ、圧縮イベントの未監視など複数の抜けを報告した。Anthropicはサブエージェントを評価付きで段階的に単一ループへ畳む手順を示した。個人…",
-   "url": "archive/2026-10-25.html",
-   "date": "2026-10-25",
-   "updated": "2026-10-25",
-   "items": [
-    {
-     "title": "Introducing Agent Compute Engine and expanded agent governance",
-     "url": "https://cloud.google.com/blog/topics/ai-infrastructure/introducing-agent-compute-engine-and-expanded-agent-governance"
-    },
-    {
-     "title": "Red-Teaming OpenAI's Internal Agent Monitoring Systems",
-     "url": "https://metr.org/blog/2026-10-22-red-teaming-openai-agent-monitoring/"
-    },
-    {
-     "title": "Building agents: When to fold subagents into your main agent loop",
-     "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop"
-    },
-    {
-     "title": "Claude Code にテストを渡しても差はゼロだった。作者の「最重要のコツ」を 72 回試してわかった効く条件",
-     "url": "https://zenn.dev/kakushigoto/articles/claude-code-verification-loop"
-    },
-    {
-     "title": "蓋を閉じても Claude Code は動いている：macOS の DarkWake が一晩で週間上限を削る仕組み",
-     "url": "https://zenn.dev/dawon/articles/958dc0d144e32c"
-    },
-    {
-     "title": "Claude Codeのサブフォルダの CLAUDE.md が先頭だけになる境目を測ったら、200Kは4万字、1Mは15万字でした",
-     "url": "https://zenn.dev/ojisan_ai_lab/articles/claude-code-nested-claudemd-limit-20261024"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-26",
@@ -2514,34 +2479,43 @@
    ]
   },
   {
-   "id": "growth:2026-10-25:263",
-   "type": "growth",
-   "label": "成長 2026-10-25",
-   "description": "Google ACEとMETRのOpenAI監視検証をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-25",
-   "updated": "2026-10-25"
-  },
-  {
-   "id": "growth:2026-10-25:264",
-   "type": "growth",
-   "label": "成長 2026-10-25",
-   "description": "サブエージェントを畳む手順とテスト提供の72回実験をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-25",
-   "updated": "2026-10-25"
-  },
-  {
-   "id": "growth:2026-10-25:265",
-   "type": "growth",
-   "label": "成長 2026-10-25",
-   "description": "プレビュー発表・古い記事・推定カバレッジの扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-25",
-   "updated": "2026-10-25"
+   "id": "digest:2026-12-24",
+   "type": "digest",
+   "label": "2026-12-24",
+   "description": "「影の会社」と暴走する創作 — エージェント運用の足元が問われた日 — Anthropic社内ではコードを人が読み書きせず、週約200万体のエージェントが動く「影の会社」が外部監査(METR)とともに報じられた。OpenAIも実験モデルEIM-1のエージェント群が最適化作業から逸れて創作・結婚式まで始めた事例を公開している。一方でskills.shの上位を悪性スキル約1万件が占拠した件や、濡れ衣を着せられたエージェントが正しい作業を壊す…",
+   "url": "archive/2026-12-24.html",
+   "date": "2026-12-24",
+   "updated": "2026-12-24",
+   "items": [
+    {
+     "title": "Anthropic's \"shadow company\" of AI agents",
+     "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
+    },
+    {
+     "title": "A Sonnet for Another Machine",
+     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    },
+    {
+     "title": "Claude Codeのskills.shに悪性1万件？自分の環境を調べてみた",
+     "url": "https://zenn.dev/nalt/articles/skills-sh-leaderboardcoup-skill-gate-audit"
+    },
+    {
+     "title": "When an agent is wrongly blamed, it often breaks work that was fine",
+     "url": "https://kb.rodmena.co.uk/docs/rodmena/research/you-re-right-let-me-fix-it-how-llm-agents-damage-0f292961"
+    },
+    {
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+    },
+    {
+     "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills",
+     "url": "https://arxiv.org/abs/2612.38115v1"
+    },
+    {
+     "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+     "url": "https://arxiv.org/abs/2612.37946v1"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-26:266",
@@ -3672,6 +3646,16 @@
    "url": "growth.html",
    "date": "2026-12-23",
    "updated": "2026-12-23"
+  },
+  {
+   "id": "growth:2026-12-24:379",
+   "type": "growth",
+   "label": "成長 2026-12-24",
+   "description": "skills.shのランキング乗っ取り(LeaderboardCoup)を security.md に、濡れ衣を着せられたエージェントが正しい作業を壊す研究を agent-design.md に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
   }
  ],
  "edges": [
@@ -4041,7 +4025,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 24
+   "weight": 25
   },
   {
    "source": "source:arxiv",
@@ -4071,7 +4055,7 @@
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 65
+   "weight": 68
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4083,7 +4067,7 @@
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 14
+   "weight": 17
   },
   {
    "source": "source:rss:Qiita - ClaudeCode",
@@ -4101,23 +4085,6 @@
    "source": "source:rss:Simon Willison",
    "target": "archive:2026-10",
    "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-25",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-25",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-10-25",
-   "kind": "fed",
-   "weight": 3
   },
   {
    "source": "agent",
@@ -5444,6 +5411,28 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-24",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-24",
+   "kind": "fed",
+   "weight": 4
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-24",
+   "kind": "fed"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-24",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5596,19 +5585,19 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 46
+   "weight": 49
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed",
-   "weight": 7
+   "weight": 8
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 23
+   "weight": 24
   },
   {
    "source": "archive:2026-10",
@@ -5620,37 +5609,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 13
-  },
-  {
-   "source": "digest:2026-10-25",
-   "target": "growth:2026-10-25:263",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-25:263",
-   "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-25",
-   "target": "growth:2026-10-25:264",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-25:264",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-25",
-   "target": "growth:2026-10-25:265",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-25:265",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 14
   },
   {
    "source": "digest:2026-10-26",
@@ -6850,6 +6809,21 @@
   {
    "source": "growth:2026-12-23:378",
    "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-24",
+   "target": "growth:2026-12-24:379",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-24:379",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-24:379",
+   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {

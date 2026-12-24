@@ -3057,5 +3057,14 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "knowledge",
+    "description": "skills.shのランキング乗っ取り(LeaderboardCoup)を security.md に、濡れ衣を着せられたエージェントが正しい作業を壊す研究を agent-design.md に追記した。",
+    "files": [
+      "agent/knowledge/security.md",
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]
