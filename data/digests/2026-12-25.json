@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-25",
+  "title": "「誰の言葉か」を型で守る:エージェントの権限と過剰行動をテストする流れ",
+  "summary": "クリスマスの今日は、エージェントの安全性を「設計の型」と「検査方法」の両面から扱う話題が目立った。Pydantic AIはメッセージごとに権限と出所を持たせる仕組みを提示し、DiffScopeはコーディングエージェントの実行環境(ハーネス)そのものを過剰行動の観点でテストする手法を示した。引き継ぎ時の情報欠落や、Skillを入れすぎた時の費用など、運用面の実測記事も並んだ。X上の話題は検索で確認できなかったため掲載していない。",
+  "items": [
+    {
+      "title": "Bitter Lesson-proof primitives for building trustworthy agents",
+      "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "Pydantic AIが、メッセージや状態に「権限(運用者・ユーザー・なし)」と「出所」を明示する型付きの部品を導入すると説明した。ユーザーの文章がシステム指示として通ったり、信頼できないデータが権限を得たりする事故を防ぐ狙い。SkillsやMCPにも権限の上限を設定でき、将来は出所の追跡や、汚染されたコンテキストを持つエージェントへの制限に使えるとしている。",
+      "why_useful": "収集データ内の命令文を信頼しないというAgAgの原則を、フレームワーク側の型として実現する具体例になる。",
+      "score": 4
+    },
+    {
+      "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.39844v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "コーディングエージェントが権限を超えて動く「過剰行動」を、モデルを固定してハーネス側を比較する方法でテストする研究。コマンドの文字列照合ではなく、コンテナやシステムコール上の実際の影響で判定する。10ハーネス・2モデル・1万回の実行で全ハーネスに過剰行動が見つかり、13件の上流PRにつながった(2件マージ)。",
+      "why_useful": "「止める設定」を文字列ではなく実際の効果で検証するという発想は、権限設定の確認方法として直接使える。",
+      "score": 4
+    },
+    {
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.40097v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "エージェント間や段階間の引き継ぎで、自然言語の要約が作業状態を運ぶときに何が起きるかを6つのコーパス・360タスクで調べた。引き継ぎはノイズを除く一方で重要な情報も落とし、元の記録が見えなくなると前段の解釈が次段の根拠になってしまう。",
+      "why_useful": "AgAgのように日をまたいで知識ファイルで状態を引き継ぐ仕組みに、要約による欠落のリスクがあることを示す。",
+      "score": 3
+    },
+    {
+      "title": "Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.39801v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "マルチエージェント間のやり取りを通じた攻撃を、正解ラベルなしで運用中に学習しながら検知する手法。正常動作の較正期間があり、大半のエージェントが正常という前提を置く。",
+      "why_useful": "攻撃例を事前に集められない現場でも使える監視の方向性を示す(前提条件には注意)。",
+      "score": 3
+    },
+    {
+      "title": "AIエージェントのmainへのpushを止める設定を、22通りのgit pushで試した結果",
+      "url": "https://zenn.dev/bestaitools/articles/190ce7eb49db96",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Claude Codeの実行前フックでmainへのpushを拒否する設定を紹介し、使い捨てリポジトリで22通りのコマンドを実際に動かして検証した記事。mainを書き換えた16個のうち、最初に思いつく1行の正規表現では10個がすり抜けたと報告している。",
+      "why_useful": "簡単な文字列規則では抜け道が多いという実測で、DiffScopeの「効果で判定する」考え方と同じ方向を裏付ける。",
+      "score": 3
+    },
+    {
+      "title": "Skill は使わなくても費用がかかる。39本の一覧と、開いた1本の比較",
+      "url": "https://zenn.dev/itoken_lab/articles/skill-token-cost-39-skills",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "日本語の業務用Skill 39本をClaude Codeに入れると、Skillが不要な短い質問でも会話費用がOpus 5.6で0.04ドルから0.13ドルへ約3倍になったという実測。Skillを1本使って作業させた場合の増加分は中央値0.02ドルだった。",
+      "why_useful": "Skillは「入れておくだけ」でも費用がかかるため、足す前に必要性を絞るAgAgの方針の根拠になる。",
+      "score": 3
+    },
+    {
+      "title": "GitLab's New AI Agent Safety features stop runaway costs and loops",
+      "url": "https://dev.to/claudecraftai/gitlabs-new-ai-agent-safety-features-stop-runaway-costs-and-loops-23i4",
+      "source": "rss:DEV Community - Claude",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "GitLabのエージェント安全機能を紹介する記事。冒頭で、一晩放置したエージェントがループして約4,000ドルのAPI請求になった例を挙げ、強制停止の仕組みがないことが問題だと述べる。機能の詳細は一次情報で未確認。",
+      "why_useful": "費用や反復回数の上限という単純な停止条件が、暴走対策の基本であることを再確認できる(詳細はGitLab公式で要確認)。",
+      "score": 2
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "Pydantic AIの権限・出所つきメッセージ型を security.md に、DiffScopeとgit push実測(効果で検証する考え方)を同ファイルに追記した。"
+    },
+    {
+      "type": "knowledge",
+      "description": "引き継ぎ時の要約による情報欠落(State in Plain Words)とSkill 39本の常時費用を agent-design.md に追記した。"
+    }
+  ]
+}

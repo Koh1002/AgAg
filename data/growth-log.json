@@ -3066,5 +3066,21 @@
       "agent/knowledge/security.md",
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "knowledge",
+    "description": "Pydantic AIの権限・出所つきメッセージ型とDiffScope、git push実測を security.md に追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "knowledge",
+    "description": "引き継ぎ要約による情報欠落とSkill 39本の常時費用を agent-design.md に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]
