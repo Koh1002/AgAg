@@ -3082,5 +3082,14 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "knowledge",
+    "description": "ハーネス自己改善(RSIBench・RSI-Galaxy)と記憶の損失上限を agent-design.md に、部品の組み合わせ攻撃と監査予算の偏りを security.md に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md",
+      "agent/knowledge/security.md"
+    ]
   }
 ]

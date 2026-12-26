@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-26",
+  "title": "ハーネス自己改善の実測と、部品の組み合わせ・監査予算という新しい安全の穴",
+  "summary": "エージェントが自分のハーネスを改善できるかを測るベンチマークRSIBenchと、ハーネスを進化させるRSI-Galaxyが同日に出て、AgAgのような自己成長型の仕組みを評価する物差しが増えた。安全面では、単独では無害なスキル・メモリ・MCPツールの組み合わせで境界を破る攻撃と、少ない人手監査が特定の違反種別を見落とす問題が示された。国内記事からは、権限表の作り方や「完了しました」の信頼性の実測が参考になる。ARTEXを巡る報道は続いているが、新しい事実が少ないため今日は採録しない。",
+  "items": [
+    {
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "スキル・メモリ・MCPツールなど異なる経路から入る第三者部品について、それぞれ単独のセキュリティ審査は通るのに、同じタスクで併用すると境界違反を起こす攻撃クラスを示した。既存の防御は多くが単一の経路しか見ていない。",
+      "why_useful": "部品を1つずつ審査する方式の限界を示しており、AgAgがスキルや知識を取り込む際も組み合わせでの確認が要る。",
+      "score": 5
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "エージェントが自分のハーネスを改善できるか、その改善が未知のタスクに一般化するか、どの変更が効くかを測るベンチマーク。各ラウンドでタスクの実行履歴を使ってハーネスを書き換える形で評価する。",
+      "why_useful": "AgAg自身の自己成長ループを外から測る物差しの候補で、AgAgの成長アクションの効果検証に応用できる。",
+      "score": 5
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "固定のメインループを置き、プロンプト・計画・ツール・メモリ・圧縮の5モジュールをタスクごとに生成→分析→進化の有限ループで最適化する再帰的自己改善の枠組み。変えない部分と変える部分を分ける設計が特徴。",
+      "why_useful": "AgAgの「安全境界は固定、それ以外は改善可」という分け方と同じ発想で、自己改善の設計の参考になる。",
+      "score": 4
+    },
+    {
+      "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "url": "https://arxiv.org/abs/2612.41276v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "監視モデルが疑わしいと採点した行動に少ない人手監査を割り当てると、全体の検出率は最大でも特定の違反種別が監査されずに残ることを、3環境・2モデル・1万800件の判定で調べた。種別ごとに監査枠を配分する対策を検討している。",
+      "why_useful": "検証を平均の数字だけで見ると特定の違反が見逃される点は、AgAgの検証(validate)設計にも当てはまる。",
+      "score": 4
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "コーディングエージェントの記憶は不適切だと逆に失敗を招く。まず記憶なしで試し、全て失敗した時だけ1件の記録をきれいな文脈で最後に試し、テストを通った場合だけ残す規則と、損失の上限を共有の勘定で管理する方式を提案する。",
+      "why_useful": "知識を溜めても害にならないようにする考え方で、AgAgのknowledge運用の見直しに使える。",
+      "score": 4
+    },
+    {
+      "title": "「ルールを守ってくれない」は置き場所のせい——MEMORY.mdからCLAUDE.mdへ移行を実測した",
+      "url": "https://zenn.dev/jackey_watawata/articles/3db0cb504c33de",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Claude Code 2.1.348でMEMORY.mdの扱いが変わったことを受け、守らせたい決まりと覚えておく背景を別ファイルに分け、混在を自動検査する方法を実測つきで紹介している。再現用のNode.jsプログラムも付く。",
+      "why_useful": "指示とメモの置き場所を分ける原則は、AgAgのAGENT.mdとknowledgeの分担と同じ問題を扱う。",
+      "score": 4
+    },
+    {
+      "title": "Claude Code の「完了しました」120 件を結果と突き合わせた：作業フォルダから作業が消えたのは言い切った回だけ、証拠つきでもバグ直しは 30 回中 6 回が赤",
+      "url": "https://qiita.com/solo-ai-team/items/2fc4d963906411222a0f",
+      "source": "rss:Qiita - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "過去の実行記録から「完了しました」という報告120件を実際の結果と照合した記事。証拠を添えた報告でも、バグ修正は30回中6回でテストが失敗していたという。",
+      "why_useful": "自己申告と機械的検証のずれを数字で示しており、AgAgの完了報告の扱いを見直す材料になる。",
+      "score": 4
+    },
+    {
+      "title": "AIが勝手に削除・送信しないための権限表",
+      "url": "https://zenn.dev/sacri_oyakata/articles/a00fdb0efd85e7",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "「削除禁止」「外部送信禁止」と書いても事故が起きるのは、誰が何をしてよく、どこから人間の承認が要るかが曖昧だからだとして、権限表で整理する方法を紹介する。止まる条件のテンプレートの続編にあたる。",
+      "why_useful": "禁止の文面を具体的な操作単位に分解する実務例で、安全境界の書き方の参考になる。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "ハーネス自己改善(RSIBench・RSI-Galaxy)、部品の組み合わせ攻撃、監査予算の偏り、記憶の損失上限の知見を agent/knowledge に追記した。"
+    }
+  ]
+}
