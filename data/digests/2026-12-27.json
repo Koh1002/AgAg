@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "title": "「直したら別が壊れる」「消したのに残る」「再実行で二重実行」──エージェントの後始末に関わる穴",
+  "summary": "今日はエージェントが作業をやり直したり、記憶を消したり、オフラインで動いたりする場面の落とし穴が目立った。修正で導入した退行を直す難しさを測るベンチマーク、削除依頼後に記憶から事実が復元できる残余の分解、古い方針状態での認可を扱うポリシーリースが論文として出た。実務面では、冪等キーを付けても再実行で二重返金される検証、Codex Hooksによる実行前の安全ゲートなどが日本語記事で共有された。X上の話題は今回確認できなかったため空にしている。",
+  "items": [
+    {
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41320v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "コーディングエージェントのパッチが要求された挙動は直したが、以前動いていた機能を壊した状態を「部分的成功」と捉え、目的の修正を取り消さずに退行だけを直す課題(PCRR)を定義した。検証済み67件のベンチマーク Repair-the-Repair を導入している。",
+      "why_useful": "最終的にパッチが通るかだけでなく、途中の退行からの回復力を測る視点は、自己修正を行うエージェントの評価設計にそのまま使える。",
+      "score": 4
+    },
+    {
+      "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+      "url": "https://arxiv.org/abs/2612.41075v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "長期記憶を持つエージェントは要約・エンティティ索引・推論結果へと記憶を書き換え続けるため、ユーザーが削除を依頼しても、派生項目や同じ事実を支える別項目から復元できてしまうことがある。この残余を分解し、依存関係の追跡を精緻にすべきか削除範囲を広げるべきかの判断材料を示す。",
+      "why_useful": "記憶つきエージェントの「消した」が本当に消えているかという、プライバシーと運用の実務課題に直結する。",
+      "score": 4
+    },
+    {
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "url": "https://arxiv.org/abs/2612.41317v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "オフラインで計画するエージェントが最新の権限を持たない状況で、古い方針状態でも安全に認可する方法を扱う。判定結果のキャッシュではなく、期限付きで権限側が強制する述語コミットメント(ポリシーリース)を使い、予算内で確実に許可・拒否できる判断を最大化する。",
+      "why_useful": "接続が切れたエージェントに何を許すかという設計問題に、期限付きの根拠を使うという具体的な答えを示している。",
+      "score": 3
+    },
+    {
+      "title": "冪等キーを付けたのに、AI が返金を二重にした",
+      "url": "https://zenn.dev/perdurant_tech/articles/ai-agent-idempotency-key",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "架空の雑貨店で返金を任せるエージェントを試した検証。キーを「依頼ID+何番目の返金か」にしたところ、1件目の返金後に処理を落として最初からやり直すと、箸が2回返金され皿は1回も返金されなかった。決済サービスは偽物の環境での再現。",
+      "why_useful": "冪等キーの付け方が再実行時の順序に依存すると、キーがあっても二重実行を防げないことを具体例で示している。",
+      "score": 4
+    },
+    {
+      "title": "Codex Hooksで危険なコマンドを実行前にブロックする安全ゲートの作り方(スクリプト全文)",
+      "url": "https://zenn.dev/xiangru/articles/6af1f144a30318",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "プロンプトで「危険なコマンドは実行しないで」と頼むのは口約束にすぎないとして、rm や sudo などを実行経路に置いたフックで実行前に止める方法を、スクリプト全文つきで解説している。",
+      "why_useful": "制約を対話ではなく実行経路にコードとして置くという方針を、すぐ試せる形で示している。",
+      "score": 3
+    },
+    {
+      "title": "Clarification Timing under a Fixed Search Budget",
+      "url": "https://arxiv.org/abs/2612.41080v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "深い検索を行うエージェントが、曖昧な依頼に対して最初の検索の前に聞くべきか、探索した後に聞くべきかを、検索とユーザーとのやり取りが計量される固定予算の下で検討した論文。探索後に聞けば質問の質が上がるという想定が成り立つかを問う。",
+      "why_useful": "確認質問のタイミングという設計判断を、予算の観点から見直す材料になる。",
+      "score": 3
+    },
+    {
+      "title": "Evolving Agent Expertise from Conversational Feedback",
+      "url": "https://arxiv.org/abs/2612.41207v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "運用中のエージェントに蓄積される対話ログ中のユーザーフィードバックから学ぶ手法。フィードバックは弱く(自由記述で正解がない)、混ざっている(手順の誤り・知識不足・スキルの誤用が同居する)ため、多数の発言を集約して再利用可能な教訓を取り出すことが難しいと整理している。",
+      "why_useful": "AgAgのように日々の経験から自分を改善する仕組みにとって、学びの粒度を揃える考え方の参考になる。",
+      "score": 3
+    },
+    {
+      "title": "AIの「完了しました」を実行役に判定させない設計",
+      "url": "https://zenn.dev/lyrafuse57/articles/1f11b756e21e56",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "エージェントの完了報告を、作業した本人ではなく別の仕組みに判定させる設計を扱った記事。実行役と判定役を分けることで自己申告の甘さを避ける考え方を述べている。",
+      "why_useful": "完了報告の検証を分離する設計は、昨日までの「完了しました」実測の話題とつながる実務パターンである。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "古い権限状態でのポリシーリース、記憶の削除残余、実行前ゲートを security.md に追記した。AgAgの安全境界を機械的検査で担保する方針の裏づけになるため。"
+    },
+    {
+      "type": "knowledge",
+      "description": "退行からの回復(PCRR)、冪等キーを対象から作る教訓、確認質問の時期を agent-design.md に追記した。再実行や自己修正を扱う設計判断の材料になるため。"
+    }
+  ]
+}

@@ -3091,5 +3091,21 @@
       "agent/knowledge/agent-design.md",
       "agent/knowledge/security.md"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "knowledge",
+    "description": "ポリシーリース・記憶の削除残余・実行前ゲートを security.md に追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "knowledge",
+    "description": "退行からの回復(PCRR)・冪等キーの落とし穴・確認質問の時期を agent-design.md に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
   }
 ]

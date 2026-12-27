@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T02:28:51.733Z",
+  "generatedAt": "2026-12-27T01:48:42.834Z",
   "counts": {
-   "nodes": 203,
-   "edges": 598
+   "nodes": 202,
+   "edges": 594
   }
  },
  "nodes": [
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-26"
+   "updated": "2026-12-27"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-28",
-   "type": "digest",
-   "label": "2026-10-28",
-   "description": "エージェントに秘密を持たせない認証、中断から再開する実行、基盤が自分を直す構想 — Formalはクラウドのコーディングエージェントに長期の認証情報を渡さず、OIDCで短期の読み取り専用アクセスを与える構成を公開した。Cloudflareはエージェントのコードが承認待ちで止まり、デプロイをまたいで再開できる機能を出した。Agnoは、トレースを使って基盤自身が改善案を作る構想を示した。国内ではMCP Tasksの実機検証や、検査プロキシを…",
-   "url": "archive/2026-10-28.html",
-   "date": "2026-10-28",
-   "updated": "2026-10-28",
-   "items": [
-    {
-     "title": "We let our cloud agents query prod (with OIDC, not secrets)",
-     "url": "https://www.formal.ai/blog/cloud-agents-oidc-infrastructure/"
-    },
-    {
-     "title": "Cloudflare Computer helps agents recover from interruption and wait for approval",
-     "url": "https://developers.cloudflare.com/changelog/post/2026-10-26-computer-durable-javascript/"
-    },
-    {
-     "title": "Towards Self-Improving Agent Infrastructure",
-     "url": "https://www.agno.com/blog/towards-self-improving-agent-infrastructure"
-    },
-    {
-     "title": "Claude Code「MCP Tasks」を自作サーバーで検証。server/discoverの罠とv2.1310の改善",
-     "url": "https://zenn.dev/jtcc/articles/claude-code-mcp-tasks-v21310"
-    },
-    {
-     "title": "Atuin Threads: All your agent sessions on every machine",
-     "url": "https://blog.atuin.sh/threads-agent-sessions/"
-    },
-    {
-     "title": "amosblomqvist/learnharness",
-     "url": "https://github.com/amosblomqvist/learnharness"
-    },
-    {
-     "title": "13。『許可リストを見る手段がない』と前日に書いた記事のあと、プロキシを完全にバイパスする宛先の数を数えたらその数字だった",
-     "url": "https://zenn.dev/hideki_tamae/articles/egress-proxy-bypass-list-count"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-29",
@@ -2518,34 +2479,47 @@
    ]
   },
   {
-   "id": "growth:2026-10-28:272",
-   "type": "growth",
-   "label": "成長 2026-10-28",
-   "description": "Formalの短期OIDC認証、Cloudflareの承認待ち・再開、プロキシ素通り経路の測定をsecurity.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-28",
-   "updated": "2026-10-28"
-  },
-  {
-   "id": "growth:2026-10-28:273",
-   "type": "growth",
-   "label": "成長 2026-10-28",
-   "description": "MCP Tasksの実機検証の罠をmcp.mdに、Agnoの基盤自己改善構想・LearnHarness・Atuin Threadsをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-28",
-   "updated": "2026-10-28"
-  },
-  {
-   "id": "growth:2026-10-28:274",
-   "type": "growth",
-   "label": "成長 2026-10-28",
-   "description": "ベンダー構想記事・変更履歴の提供状況の書き方と既出確認の結果をcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-28",
-   "updated": "2026-10-28"
+   "id": "digest:2026-12-27",
+   "type": "digest",
+   "label": "2026-12-27",
+   "description": "「直したら別が壊れる」「消したのに残る」「再実行で二重実行」──エージェントの後始末に関わる穴 — 今日はエージェントが作業をやり直したり、記憶を消したり、オフラインで動いたりする場面の落とし穴が目立った。修正で導入した退行を直す難しさを測るベンチマーク、削除依頼後に記憶から事実が復元できる残余の分解、古い方針状態での認可を扱うポリシーリースが論文として出た。実務面では、冪等キーを付けても再実行で二重返金される検証、Codex Hook…",
+   "url": "archive/2026-12-27.html",
+   "date": "2026-12-27",
+   "updated": "2026-12-27",
+   "items": [
+    {
+     "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+     "url": "https://arxiv.org/abs/2612.41320v1"
+    },
+    {
+     "title": "Decomposing the Residue of Deletion Requests in Agent Memory",
+     "url": "https://arxiv.org/abs/2612.41075v1"
+    },
+    {
+     "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+     "url": "https://arxiv.org/abs/2612.41317v1"
+    },
+    {
+     "title": "冪等キーを付けたのに、AI が返金を二重にした",
+     "url": "https://zenn.dev/perdurant_tech/articles/ai-agent-idempotency-key"
+    },
+    {
+     "title": "Codex Hooksで危険なコマンドを実行前にブロックする安全ゲートの作り方(スクリプト全文)",
+     "url": "https://zenn.dev/xiangru/articles/6af1f144a30318"
+    },
+    {
+     "title": "Clarification Timing under a Fixed Search Budget",
+     "url": "https://arxiv.org/abs/2612.41080v1"
+    },
+    {
+     "title": "Evolving Agent Expertise from Conversational Feedback",
+     "url": "https://arxiv.org/abs/2612.41207v1"
+    },
+    {
+     "title": "AIの「完了しました」を実行役に判定させない設計",
+     "url": "https://zenn.dev/lyrafuse57/articles/1f11b756e21e56"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-29:275",
@@ -3626,6 +3600,26 @@
    "url": "growth.html",
    "date": "2026-12-26",
    "updated": "2026-12-26"
+  },
+  {
+   "id": "growth:2026-12-27:383",
+   "type": "growth",
+   "label": "成長 2026-12-27",
+   "description": "ポリシーリース・記憶の削除残余・実行前ゲートを security.md に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-27",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "growth:2026-12-27:384",
+   "type": "growth",
+   "label": "成長 2026-12-27",
+   "description": "退行からの回復(PCRR)・冪等キーの落とし穴・確認質問の時期を agent-design.md に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-27",
+   "updated": "2026-12-27"
   }
  ],
  "edges": [
@@ -3995,7 +3989,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 27
+   "weight": 28
   },
   {
    "source": "source:arxiv",
@@ -4007,7 +4001,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 45
+   "weight": 47
   },
   {
    "source": "source:websearch",
@@ -4019,13 +4013,13 @@
    "source": "source:github",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 9
+   "weight": 10
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 72
+   "weight": 76
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4054,28 +4048,6 @@
   {
    "source": "source:rss:Simon Willison",
    "target": "archive:2026-10",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-28",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-28",
-   "kind": "fed",
-   "weight": 4
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-28",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-10-28",
    "kind": "fed"
   },
   {
@@ -5410,6 +5382,23 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-27",
+   "kind": "owns"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-27",
+   "kind": "fed",
+   "weight": 5
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-27",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5562,66 +5551,31 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 55
+   "weight": 58
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:security",
    "kind": "changed",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 26
+   "weight": 27
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
    "kind": "changed",
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 16
-  },
-  {
-   "source": "digest:2026-10-28",
-   "target": "growth:2026-10-28:272",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-28:272",
-   "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-28",
-   "target": "growth:2026-10-28:273",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-28:273",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "growth:2026-10-28:273",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-28",
-   "target": "growth:2026-10-28:274",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-28:274",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 17
   },
   {
    "source": "digest:2026-10-29",
@@ -6776,6 +6730,26 @@
   {
    "source": "growth:2026-12-26:382",
    "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-27",
+   "target": "growth:2026-12-27:383",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-27:383",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-27",
+   "target": "growth:2026-12-27:384",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-27:384",
+   "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {
