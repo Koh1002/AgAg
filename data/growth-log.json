@@ -3107,5 +3107,22 @@
     "files": [
       "agent/knowledge/agent-design.md"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "knowledge",
+    "description": "フック出力の不達(8,110回)、Bash許可リスト、同梱SKILL.mdの実態調査を security.md に、AI同士の会話の非適応を agent-design.md に追記した。",
+    "files": [
+      "agent/knowledge/security.md",
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "skill",
+    "description": "growth-scan.md に、仕組みを入れたことと実際に効いていることを到達ログで分けて確かめる着眼点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

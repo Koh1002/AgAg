@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-27T01:48:42.834Z",
+  "generatedAt": "2026-12-28T02:15:45.016Z",
   "counts": {
-   "nodes": 202,
-   "edges": 594
+   "nodes": 201,
+   "edges": 592
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-27"
+   "updated": "2026-12-28"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,45 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-29",
-   "type": "digest",
-   "label": "2026-10-29",
-   "description": "エージェントは暴走より『止まりすぎ』『繰り返しすぎ』——ハーネス側の欠陥に目が向く日 — Claude Codeのターン終了665回を分析した個人記録では、問題は暴走よりも確認の求めすぎによる停止で、文章ルールよりフックが効いたという。別の事例では、ツール契約の曖昧さと反復検知の欠如が原因で、同じSQLが254回実行された。MCPでは主要クライアントがツール定義を遅延読み込みするようになり、ゲートウェイの節約効果が縮んだと運営元自身が報…",
-   "url": "archive/2026-10-29.html",
-   "date": "2026-10-29",
-   "updated": "2026-10-29",
-   "items": [
-    {
-     "title": "AIエージェントは暴走より「止まりすぎ」だった——665回のターン終了を全数分析",
-     "url": "https://zenn.dev/zenn_content/articles/claude-code-agent-stops-too-early"
-    },
-    {
-     "title": "Our AI Agent Executed the Same Successful SQL Query 254 Times",
-     "url": "https://armincat.com/articles/ai-agent-executed-same-query-254-times"
-    },
-    {
-     "title": "MCP clients now lazy-load tools, and our gateway's token savings mostly vanished",
-     "url": "https://mcprating.io/blog/clients-load-tool-names-now"
-    },
-    {
-     "title": "Octoverse: Commits, pushes, reach new highs in 2026",
-     "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/"
-    },
-    {
-     "title": "Claude Code のサブエージェント二百体超を回して、事故を機械で拾った",
-     "url": "https://zenn.dev/hotto_ken/articles/subagent-fleet-verification-gates"
-    },
-    {
-     "title": "GEPA-Curator: Curated Learning for Self Improving Agents",
-     "url": "https://arxiv.org/abs/2610.37651v1"
-    },
-    {
-     "title": "Hermit: A uniform framework for harness and agent evolution",
-     "url": "https://github.com/Infini-AI-Lab/hermit"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-30",
@@ -2522,34 +2483,39 @@
    ]
   },
   {
-   "id": "growth:2026-10-29:275",
-   "type": "growth",
-   "label": "成長 2026-10-29",
-   "description": "止まりすぎ分析、Funnelの同一クエリ254回、出力ゲート、GEPA-Curator、Hermitをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-29",
-   "updated": "2026-10-29"
-  },
-  {
-   "id": "growth:2026-10-29:276",
-   "type": "growth",
-   "label": "成長 2026-10-29",
-   "description": "MCPクライアントのツール遅延読み込みと節約効果の訂正をmcp.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-29",
-   "updated": "2026-10-29"
-  },
-  {
-   "id": "growth:2026-10-29:277",
-   "type": "growth",
-   "label": "成長 2026-10-29",
-   "description": "自社内部事例・運営元の訂正・年次統計の読み方をcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-29",
-   "updated": "2026-10-29"
+   "id": "digest:2026-12-28",
+   "type": "digest",
+   "label": "2026-12-28",
+   "description": "「動いている」と「効いている」は別──フックの空振りと外部スキルの実態調査 — 今日は、仕組みを入れたのに実際にはモデルへ届いていなかったという実測(フック8,110回が空振り)や、許可リストによるBash権限制御など、エージェントの安全装置を『効いているか』で確かめる話が目立った。外部のSKILL.md/AGENTS.mdを同梱するパッケージの実態調査では約7%が同梱し、一部に過剰な権限指示があった。AI同士の会話は相手に適応しにくい…",
+   "url": "archive/2026-12-28.html",
+   "date": "2026-12-28",
+   "updated": "2026-12-28",
+   "items": [
+    {
+     "title": "Claude Codeのフックの催促が、8,110回、一度も届いていなかった",
+     "url": "https://zenn.dev/torifo/articles/claude-code-hook-stdout-never-arrived"
+    },
+    {
+     "title": "Packages shipping SKILL.md and AGENTS.md files across PyPI, NPM, Go, and Rust",
+     "url": "https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions/"
+    },
+    {
+     "title": "Claude Agent SDKのBash権限は「禁止リスト」で守れない。許可リストで絞る",
+     "url": "https://zenn.dev/asamado/articles/bdf8221a553b2b"
+    },
+    {
+     "title": "Endings and Beginnings",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    },
+    {
+     "title": "AI agents struggle to adapt in conversation",
+     "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation"
+    },
+    {
+     "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+     "url": "https://github.com/yannabadie/agentrules-mcp-guard"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-30:278",
@@ -3620,6 +3586,26 @@
    "url": "growth.html",
    "date": "2026-12-27",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "growth:2026-12-28:385",
+   "type": "growth",
+   "label": "成長 2026-12-28",
+   "description": "フック出力の不達(8,110回)、Bash許可リスト、同梱SKILL.mdの実態調査を security.md に、AI同士の会話の非適応を agent-design.md に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-28",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "growth:2026-12-28:386",
+   "type": "growth",
+   "label": "成長 2026-12-28",
+   "description": "growth-scan.md に、仕組みを入れたことと実際に効いていることを到達ログで分けて確かめる着眼点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-28",
+   "updated": "2026-12-28"
   }
  ],
  "edges": [
@@ -3989,19 +3975,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 28
+   "weight": 29
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 24
+   "weight": 25
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 47
+   "weight": 49
   },
   {
    "source": "source:websearch",
@@ -4013,13 +3999,13 @@
    "source": "source:github",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 76
+   "weight": 79
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4048,33 +4034,6 @@
   {
    "source": "source:rss:Simon Willison",
    "target": "archive:2026-10",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-29",
-   "kind": "owns"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-29",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-29",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-29",
-   "kind": "fed"
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-10-29",
    "kind": "fed"
   },
   {
@@ -5399,6 +5358,28 @@
    "weight": 3
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-28",
+   "kind": "owns"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-28",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-28",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Simon Willison",
+   "target": "digest:2026-12-28",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5551,7 +5532,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 58
+   "weight": 61
   },
   {
    "source": "archive:2026-10",
@@ -5563,49 +5544,19 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 27
+   "weight": 28
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
    "kind": "changed",
-   "weight": 5
+   "weight": 6
   },
   {
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 17
-  },
-  {
-   "source": "digest:2026-10-29",
-   "target": "growth:2026-10-29:275",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-29:275",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-29",
-   "target": "growth:2026-10-29:276",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-29:276",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-29",
-   "target": "growth:2026-10-29:277",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-29:277",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 18
   },
   {
    "source": "digest:2026-10-30",
@@ -6750,6 +6701,31 @@
   {
    "source": "growth:2026-12-27:384",
    "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-28",
+   "target": "growth:2026-12-28:385",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-28:385",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-28:385",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-28",
+   "target": "growth:2026-12-28:386",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-28:386",
+   "target": "skill:growth-scan",
    "kind": "changed"
   },
   {

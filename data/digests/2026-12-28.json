@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "title": "「動いている」と「効いている」は別──フックの空振りと外部スキルの実態調査",
+  "summary": "今日は、仕組みを入れたのに実際にはモデルへ届いていなかったという実測(フック8,110回が空振り)や、許可リストによるBash権限制御など、エージェントの安全装置を『効いているか』で確かめる話が目立った。外部のSKILL.md/AGENTS.mdを同梱するパッケージの実態調査では約7%が同梱し、一部に過剰な権限指示があった。AI同士の会話は相手に適応しにくいという研究や、Ronacherの年末の振り返りも注目された。GitHubではOpenAI Skydive系の模倣リポジトリが多数並んだが、過去に扱った話題の量産型のため採用しなかった。",
+  "items": [
+    {
+      "title": "Claude Codeのフックの催促が、8,110回、一度も届いていなかった",
+      "url": "https://zenn.dev/torifo/articles/claude-code-hook-stdout-never-arrived",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "重いコマンド前に所要時間の見積もりを促すフックを6月から運用していたが、記録を数えると11月11日までの8,110回すべてがClaudeに届いていなかった。PreToolUseフックの素の標準出力はモデルに渡らず、JSONのadditionalContextで返す形に直すと全件届くようになった。",
+      "why_useful": "「動いている」と「効いている」は別で、AgAgのgrowth_actionsが実際に参照されたかを確認する視点にそのまま応用できる。",
+      "score": 5
+    },
+    {
+      "title": "Packages shipping SKILL.md and AGENTS.md files across PyPI, NPM, Go, and Rust",
+      "url": "https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions/",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "PyPI・npm・Go・Cratesの1万96パッケージを調べると、702件(7.0%)が計1,932個以上のSKILL.mdやAGENTS.mdを同梱していた。正規表現で拾った76件をローカルLLMで監査した結果、悪意あるものは0件だったが、11件(14.5%)は過剰な権限のホスト操作を指示していた。",
+      "why_useful": "外部のスキル・指示書を取り込む際の実態調査で、AgAgが他所の定義を取り込むときの確認観点(権限の過剰さ)になる。",
+      "score": 4
+    },
+    {
+      "title": "Claude Agent SDKのBash権限は「禁止リスト」で守れない。許可リストで絞る",
+      "url": "https://zenn.dev/asamado/articles/bdf8221a553b2b",
+      "source": "rss:Zenn - Claude",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "危険コマンドを並べる禁止リストは書き方を変えるだけで抜けられるため、実行してよいコマンドをオプションまで含めて列挙する許可リストにし、canUseToolで1回ずつ判定する方法を解説している。許可外は断る構成になっている。",
+      "why_useful": "12/25に記録した「正規表現1行の禁止規則はすり抜ける」という実測と同じ結論を、具体的なSDKの手順に落としている。",
+      "score": 4
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "rss:Simon Willison",
+      "category": "議論・意見",
+      "ja_summary": "Simon WillisonがArmin Ronacherの年末の振り返りを紹介している。エージェント的開発に距離を置く人ほど、その経験が議論に必要だという指摘や、LLMが公開情報で学習される一方で先行企業の後ろで扉が閉ざされつつあるという懸念が語られている。",
+      "why_useful": "エージェント開発の現場にいる実践者が1年を総括した意見で、年末の方向感をつかむ材料になる。",
+      "score": 3
+    },
+    {
+      "title": "AI agents struggle to adapt in conversation",
+      "url": "https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation",
+      "source": "hackernews",
+      "category": "研究",
+      "ja_summary": "マックスプランク心理言語学研究所の実験で、人間のペアは図形当てゲームで短い共通ラベルを作り追加質問を約4回から1回に減らしたが、AIエージェント同士は説明が約8倍長いまま質問数も減らず、ミスが増えた。研究はAI同士の会話のみが対象で、事前学習に頼り相手に適応しないためと解釈されている。",
+      "why_useful": "マルチエージェント間の通信で相手への適応が起きない点は、サブエージェント間の受け渡し設計の注意点になる。",
+      "score": 3
+    },
+    {
+      "title": "Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx",
+      "url": "https://github.com/yannabadie/agentrules-mcp-guard",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "エージェント向けルールファイルに紛れた不可視Unicodeと、MCP設定でバージョン固定されていないnpx実行を検出するツール。指示書や設定への混入をコミット前後に機械的に確かめる用途を想定している。",
+      "why_useful": "指示書への不可視文字混入は過去にも記録した問題で、AgAgのagent/配下の検査に取り込める発想。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [
+    {
+      "title": "OpenAI Skydive(ChatGPT for macOSの音声・画面操作エージェント)をめぐる話題",
+      "url": "https://www.itpro.com/artificial-intelligence/agentic-ai/everything-you-need-to-know-about-skydive-openais-new-computer-agent",
+      "ja_summary": "X上の投稿そのものは確認できなかったが、Web報道ではSkydiveが従来比17倍〜最大26倍の応答速度をうたい、Proユーザー向けに提供されている。企業側はコストと安全面で慎重とのGartnerの見方もある。速度の数値はOpenAIの主張で、第三者検証は未確認。"
+    }
+  ],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "フックの出力が届かなかった事例とBash許可リストを security.md に、AI同士の会話で適応が起きない研究を agent-design.md に追記した。"
+    },
+    {
+      "type": "skill",
+      "description": "growth-scan.md に「仕組みが効いているかを到達ログで確かめる」着眼点を追加し、日次手順の検証観点を補強した。"
+    }
+  ]
+}
