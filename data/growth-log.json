@@ -3124,5 +3124,22 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "knowledge",
+    "description": "規則の90%未使用の実測、承認の文面誤認による返金事故、圧縮後の規則保持、ベンチマークの壊れた実行、サンドボックス比較を知識に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md",
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "skill",
+    "description": "growth-scan.md に、規則を文章でなく機械検査へ移せるかを確かめる着眼点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

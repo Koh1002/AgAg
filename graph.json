@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28T02:15:45.016Z",
+  "generatedAt": "2026-12-29T04:18:18.166Z",
   "counts": {
-   "nodes": 201,
-   "edges": 592
+   "nodes": 200,
+   "edges": 589
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,49 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-30",
-   "type": "digest",
-   "label": "2026-10-30",
-   "description": "自律エージェントが本番を回す事例と、群れ・記憶・承認の「実測」が並んだ日 — Fable系エージェント群が1時間ごとに本番へ直接デプロイするゲーム運用の記事と、YC Labsの50体エージェント実験が目を引いた。どちらも自律の度合いが上がるほど、検証・ロールバック・承認の置き場所が設計の中心になることを示している。日本語圏では、整理型エージェントメモリが素のRAGに負けやすいという未査読の分析や、承認を取り消せない操作に絞る運用記録が出…",
-   "url": "archive/2026-10-30.html",
-   "date": "2026-10-30",
-   "updated": "2026-10-30",
-   "items": [
-    {
-     "title": "Building a multiplayer game world with autonomous Fable-class models",
-     "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/"
-    },
-    {
-     "title": "We ran AI agent swarms in Minecraft and Mindustry",
-     "url": "https://labs.ycombinator.com/projects/games/index.html"
-    },
-    {
-     "title": "86 sub-agents in one day: what they caught that I missed, and why I stopped trusting their \"done\" messages",
-     "url": "https://dev.to/moneyclaude_ai/86-sub-agents-in-one-day-what-they-caught-that-i-missed-and-why-i-stopped-trusting-their-done-44g9"
-    },
-    {
-     "title": "AIエージェントの高度なメモリは、素のRAGに負ける？ 要約と整理が払う「メモリ税」とは",
-     "url": "https://zenn.dev/takuh/articles/f6d8dd080610dc"
-    },
-    {
-     "title": "AIエージェントの承認はどこに置くべきか。取り消せない操作だけを人が止める",
-     "url": "https://zenn.dev/kimshoshi/articles/ai-production-deploy-permission"
-    },
-    {
-     "title": "Coding Agent Degradation: Cross-Vendor Field Notes and an Initial Analysis",
-     "url": "https://www.arcblock.io/en/articles/when-coding-agents-stop-finishing/"
-    },
-    {
-     "title": "MCPのツール定義は何トークン使うか｜tiktokenで実測し、ツールを絞る基準を決める",
-     "url": "https://zenn.dev/cauchye_asia/articles/e6b81183b34ef4"
-    },
-    {
-     "title": "langchain-ai/design-agent",
-     "url": "https://github.com/langchain-ai/design-agent"
-    }
-   ]
   },
   {
    "id": "digest:2026-10-31",
@@ -2518,34 +2475,35 @@
    ]
   },
   {
-   "id": "growth:2026-10-30:278",
-   "type": "growth",
-   "label": "成長 2026-10-30",
-   "description": "自律本番運用、50体の群れ実験、サブエージェントの完了報告の検証、メモリ税、承認の置き場所をagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-30",
-   "updated": "2026-10-30"
-  },
-  {
-   "id": "growth:2026-10-30:279",
-   "type": "growth",
-   "label": "成長 2026-10-30",
-   "description": "MCPツール定義のトークン実測(条件と限界つき)をmcp.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-30",
-   "updated": "2026-10-30"
-  },
-  {
-   "id": "growth:2026-10-30:280",
-   "type": "growth",
-   "label": "成長 2026-10-30",
-   "description": "自己申告の費用数値・自己報告の実験・ページ後半未取得の扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-30",
-   "updated": "2026-10-30"
+   "id": "digest:2026-12-29",
+   "type": "digest",
+   "label": "2026-12-29",
+   "description": "「文章のルール」から「仕組みで止める」へ──承認・圧縮・ベンチマークの落とし穴 — 今日は、エージェントに守らせたい規則を文章で書くだけでは効かず、コードや記録で担保すべきだという実測が並んだ。31件のルールのうち28件が一度も使われなかった事例、承認を会話の文面で判断して返金してしまう事故、コンテキスト圧縮後に規則違反が増える問題と対策の論文がその例だ。ベンチマークも壊れた実行を数えると防御の効果を誤認するという指摘があった。エージェ…",
+   "url": "archive/2026-12-29.html",
+   "date": "2026-12-29",
+   "updated": "2026-12-29",
+   "items": [
+    {
+     "title": "AIへの指示書を足し続けたら31件中28件が使われていなかった話——常時読み込みを軽く保つ3層設計",
+     "url": "https://zenn.dev/kotiyoko_lab/articles/ai-rules-31-dormant-3tier-context-pruning"
+    },
+    {
+     "title": "「店長の OK はもらいました」で、AI は返金した",
+     "url": "https://zenn.dev/perdurant_tech/articles/ai-agent-approval-race"
+    },
+    {
+     "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+     "url": "https://arxiv.org/abs/2612.42782v1"
+    },
+    {
+     "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+     "url": "https://arxiv.org/abs/2612.42603v1"
+    },
+    {
+     "title": "Agent sandboxes, benchmarked: process sandboxes, gVisor, and microVMs",
+     "url": "https://www.agentconnect.md/blog/agent-sandbox-microvm-benchmarks/"
+    }
+   ]
   },
   {
    "id": "growth:2026-10-31:281",
@@ -3606,6 +3564,26 @@
    "url": "growth.html",
    "date": "2026-12-28",
    "updated": "2026-12-28"
+  },
+  {
+   "id": "growth:2026-12-29:387",
+   "type": "growth",
+   "label": "成長 2026-12-29",
+   "description": "規則の90%未使用の実測、承認の文面誤認による返金事故、圧縮後の規則保持、ベンチマークの壊れた実行、サンドボックス比較を知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "growth:2026-12-29:388",
+   "type": "growth",
+   "label": "成長 2026-12-29",
+   "description": "growth-scan.md に、規則を文章でなく機械検査へ移せるかを確かめる着眼点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-29",
+   "updated": "2026-12-29"
   }
  ],
  "edges": [
@@ -3975,7 +3953,7 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 29
+   "weight": 30
   },
   {
    "source": "source:arxiv",
@@ -3987,7 +3965,7 @@
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 49
+   "weight": 52
   },
   {
    "source": "source:websearch",
@@ -3999,19 +3977,19 @@
    "source": "source:github",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 11
+   "weight": 12
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 79
+   "weight": 81
   },
   {
    "source": "source:rss:DEV Community - Claude",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 5
+   "weight": 6
   },
   {
    "source": "source:rss:Zenn - Claude",
@@ -4034,39 +4012,8 @@
   {
    "source": "source:rss:Simon Willison",
    "target": "archive:2026-10",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-30",
-   "kind": "owns"
-  },
-  {
-   "source": "source:rss:Simon Willison",
-   "target": "digest:2026-10-30",
-   "kind": "fed"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-30",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "source:rss:DEV Community - Claude",
-   "target": "digest:2026-10-30",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-30",
-   "kind": "fed",
-   "weight": 3
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-10-30",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5380,6 +5327,28 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-29",
+   "kind": "owns"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-29",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-29",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-29",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5532,7 +5501,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 61
+   "weight": 64
   },
   {
    "source": "archive:2026-10",
@@ -5544,49 +5513,19 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 28
+   "weight": 29
   },
   {
    "source": "archive:2026-10",
    "target": "knowledge:mcp",
    "kind": "changed",
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 18
-  },
-  {
-   "source": "digest:2026-10-30",
-   "target": "growth:2026-10-30:278",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-30:278",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-30",
-   "target": "growth:2026-10-30:279",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-30:279",
-   "target": "knowledge:mcp",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-30",
-   "target": "growth:2026-10-30:280",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-30:280",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 19
   },
   {
    "source": "digest:2026-10-31",
@@ -6725,6 +6664,31 @@
   },
   {
    "source": "growth:2026-12-28:386",
+   "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-29",
+   "target": "growth:2026-12-29:387",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-29:387",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "growth:2026-12-29:387",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-29",
+   "target": "growth:2026-12-29:388",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-29:388",
    "target": "skill:growth-scan",
    "kind": "changed"
   },

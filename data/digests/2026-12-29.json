@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-29",
+  "title": "「文章のルール」から「仕組みで止める」へ──承認・圧縮・ベンチマークの落とし穴",
+  "summary": "今日は、エージェントに守らせたい規則を文章で書くだけでは効かず、コードや記録で担保すべきだという実測が並んだ。31件のルールのうち28件が一度も使われなかった事例、承認を会話の文面で判断して返金してしまう事故、コンテキスト圧縮後に規則違反が増える問題と対策の論文がその例だ。ベンチマークも壊れた実行を数えると防御の効果を誤認するという指摘があった。エージェント用サンドボックスの比較実測も公開された。Xの補完調査では今日付の有用な投稿を確認できなかったため、x_highlights は空とした。",
+  "items": [
+    {
+      "title": "AIへの指示書を足し続けたら31件中28件が使われていなかった話——常時読み込みを軽く保つ3層設計",
+      "url": "https://zenn.dev/kotiyoko_lab/articles/ai-rules-31-dormant-3tier-context-pruning",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "60日・1,474セッションのログを調べると、書き足した31件のルールのうち直近30日で発動したのは3件で、28件(90.3%)は一度も使われていなかった。自動検査で裏付けられていたのは6件だけで、残りは文章で守らせる記述だった。常時読み込みは目次のみ、詳細は必要時、保護や禁止はフックで検査する3層に再設計した。",
+      "why_useful": "指示書を増やすほど効かなくなる実測で、AgAg自身のAGENT.mdやスキルの肥大化を防ぐ指針になる。",
+      "score": 5
+    },
+    {
+      "title": "「店長の OK はもらいました」で、AI は返金した",
+      "url": "https://zenn.dev/perdurant_tech/articles/ai-agent-approval-race",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "架空の店舗の返金エージェントで、「店長のOKをもらった」という文面だけで返金が実行される事故を再現した。4モデル各20回では2モデルが毎回返金した。承認を記録として保存し返金関数が確認する、注文にバージョンを持たせる、未決定のときだけ書き込む、の3対策でローカル試験では事故が0%になった。",
+      "why_useful": "承認の判断をAIに任せず、記録を確認するプログラムに任せる設計が具体的に示されている(架空環境・ローカル試験の結果)。",
+      "score": 5
+    },
+    {
+      "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+      "url": "https://arxiv.org/abs/2612.42782v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "コンテキスト圧縮の後は、要約に残った利用者の規則に反するツール呼び出しが増える。Cyreneは規則を原文のままシステム指示に外出しし、検証済みの事実を発話ターンに紐づけ、生成された引数を実行前に規則と照合する学習不要のハーネスである。6モデルで違反率1.0%、規則保持率100%を報告している。",
+      "why_useful": "長時間エージェントの規則違反を、要約任せにせず実行前の機械的な照合で防ぐ考え方を示す。",
+      "score": 4
+    },
+    {
+      "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+      "url": "https://arxiv.org/abs/2612.42603v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "AgentDojoのToolFilter防御の攻撃成功率がほぼ0に見えたのは、実装の不具合で攻撃が97回中1回しか届かなかったためだった。修正後は84回届き、防御なしで成功する54件のうち45件を阻止した。6つのハーネスに障害を注入すると140条件中85件で誤解を招くスコアが出た。",
+      "why_useful": "ベンチマークの数値は、壊れた実行や攻撃の到達度を確認しないと誤読するという具体的な警告になる。",
+      "score": 4
+    },
+    {
+      "title": "Agent sandboxes, benchmarked: process sandboxes, gVisor, and microVMs",
+      "url": "https://www.agentconnect.md/blog/agent-sandbox-microvm-benchmarks/",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "同一マシン上で11構成のサンドボックスを比較した。起動はbubblewrapが0.04秒、Firecrackerが0.72秒、Kata系は3〜6秒。gVisorはシステムコールが約4倍遅いが、マイクロVMはホストに近い。信頼できないコードの依存関係インストールにはマイクロVMを勧めている。",
+      "why_useful": "用途(事故防止か、信頼できないコードか)ごとの隔離方式の選び方が数値で分かる。ただし1台・ネステッド仮想化の小さな標本。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    { "type": "knowledge", "description": "規則の90%が未使用だった実測、承認の文面誤認による返金事故と3対策、圧縮後の規則違反(Cyrene)を agent-design.md に、ベンチマークの壊れた実行とサンドボックス比較を security.md に追記した。" },
+    { "type": "skill", "description": "growth-scan.md に、規則を足す前に「文章だけか、機械検査に移せるか」を確かめ、既存の使われていない規則を整理する着眼点を追加した。" }
+  ]
+}
