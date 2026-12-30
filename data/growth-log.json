@@ -3141,5 +3141,21 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "knowledge",
+    "description": "単発評価の誤判定率と、誤動作ゼロでも完了率が低い問題を知識に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "type": "knowledge",
+    "description": "定期実行の古い回の後書き、並列実行の利用枠と古い計器、決定論的ハーネスへの流れを知識に追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
   }
 ]

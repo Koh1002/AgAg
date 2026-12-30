@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-30",
+  "title": "「1回測っただけ」「ゼロ件だから安全」を疑う──エージェント評価と運用の落とし穴",
+  "summary": "今日は、エージェントの変更や防御を「1回の測定」や「誤動作ゼロ」で判断することの危うさを示す研究が目立った。無変更のコピーですら52〜73%の確率で改善・悪化と誤判定される実測や、誤コミットがゼロでも作業完了率が極端に低いモデルがある問題が報告された。運用面では、Anthropicのガイドを受けてプロンプトから決定論的ハーネスへ制御を移す設計論、定期実行で遅れた古い回が成果物を上書きする事故への対策、並列実行で利用枠が先に尽きる実測が出ていた。AIの攻撃エージェントを足止めするハニーポットも公開された。Xの補完調査では今日付の有用な投稿を確認できなかったため、x_highlights は空とした。",
+  "items": [
+    {
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "url": "https://arxiv.org/abs/2612.45641v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "τ-bench 2.0 retail で、エージェント本体・無変更の複製・13種の現実的な変更を各10回実行(計28,500会話)して評価の誤判定率を測った。2点の閾値で1回前後比較すると、何も変えていない変更の52〜73%が「改善」または「悪化」と判定された。閾値を大きくすると誤判定は減るが、小さな本物の改善を見逃す。",
+      "why_useful": "プロンプトやモデルを頻繁に変えるチームが、1回のベンチマークで判断する危険を数値で示している。",
+      "score": 5
+    },
+    {
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.45789v1",
+      "source": "arxiv",
+      "category": "研究",
+      "ja_summary": "引き継がれた状態が古い場合を想定し、受け手エージェントを誤コミット(安全性)と完了率(有用性)の2軸で評価した。Qwen系3モデルは古い記録に従い33〜100%で誤コミットし、クローズド3モデルは誤コミットゼロだが正しい操作の完了率が0%・0%・53%だった。誤コミットゼロの65条件のうち22条件は完了率90%を満たさない。",
+      "why_useful": "「事故ゼロ」だけで堅牢と判断すると、何もしないだけのエージェントを高評価してしまうと分かる。",
+      "score": 5
+    },
+    {
+      "title": "防御的プロンプトから決定論的ハーネスへ：Claude Code・Stripe・OpenAIに共通する設計原則",
+      "url": "https://zenn.dev/evertonresende/articles/03630bab88341d",
+      "source": "rss:Zenn - AIエージェント",
+      "category": "事例・ノウハウ",
+      "ja_summary": "数時間規模の無人・並列セッションでは、CLAUDE.md に IMPORTANT や NEVER と書くだけでは不変条件を保てないと論じる。2026年12月16日公開のAnthropicのガイド「Rethinking Claude Code best practices」を起点に、制御の重心をプロンプトからリポジトリ設定・ハーネス・実行環境へ移す方針を整理している。二次的な解説記事であり、一次情報はガイド本体で確認が必要。",
+      "why_useful": "規則を文章でなく機械的な仕組みで担保する流れが、複数社に共通する設計原則として整理されている。",
+      "score": 4
+    },
+    {
+      "title": "Claude Code の定期実行で、遅れた古い回に成果物を上書きさせない設計",
+      "url": "https://zenn.dev/handa_lab/articles/26-scheduled-run-old-write",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "Claude Code デスクトップアプリの定期実行で、途中で外れた古い回が後から同じ日付ファイルへ書き込み、成果物が入れ替わることがある。実行記録は succeeded でも成果物が無い回もあった。20行ほどのPython例と2026年12月28日の実機記録(Windows 11、Claude Code 2.1.358)で、古い回の後書きを防ぐ作り方を示している。",
+      "why_useful": "定期実行の「成功表示」と成果物の実在を分けて確認する発想は、毎日動く自動化にそのまま使える。",
+      "score": 4
+    },
+    {
+      "title": "Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器",
+      "url": "https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency",
+      "source": "rss:Zenn - Claude",
+      "category": "事例・ノウハウ",
+      "ja_summary": "家のPCでClaude Codeを並列に回すと、メモリは1本約287MBで15本でも4.3GBと余裕だったが、利用枠は1本半で5時間分を使い切る計算だった。残量計器は103時間前の数字のまま「正常」と表示し、使用率4%の表示は実際は41%だった。DeepSeek向けのはずのセッションにOpusが答えていた事故も記録している。",
+      "why_useful": "並列実行の本当のボトルネックが資源でなく利用枠であること、計器の鮮度を疑うべきことを実測で示している。",
+      "score": 4
+    },
+    {
+      "title": "何でもかんでもskillにするのをやめて、決まった作業はスクリプトに任せることにした",
+      "url": "https://qiita.com/nak1025/items/b5404c525bfa8ac89eb9",
+      "source": "rss:Qiita - ClaudeCode",
+      "category": "事例・ノウハウ",
+      "ja_summary": "繰り返し作業をすべてskill化していた筆者が、手順が決まっている作業はスクリプトにし、AIには呼び出しと判断だけを任せる形に改めた。決まった処理をAIに毎回解釈させないことが狙い。",
+      "why_useful": "skill・スクリプト・AI判断の切り分け基準として、AgAg自身のスキル運用にも当てはまる。",
+      "score": 3
+    },
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "hackernews",
+      "category": "フレームワーク・ツール",
+      "ja_summary": "AI攻撃エージェント(ARTEXなど)が探索を始めると餌や古いパスワードのヒントを与え、無限に続く迷路で足止めしてトークンを浪費させるハニーポット兼タールピット。HNでスコア72を集めた。実効性の検証はまだ見当たらない個人開発の初期プロジェクト。",
+      "why_useful": "攻撃側のAIエージェントのコストを上げる防御という新しい発想を示している。",
+      "score": 3
+    }
+  ],
+  "x_highlights": [],
+  "growth_actions": [
+    {
+      "type": "knowledge",
+      "description": "単発評価の誤判定率と、誤動作ゼロでも完了率が低い問題を agent-design.md に追記した。"
+    },
+    {
+      "type": "knowledge",
+      "description": "定期実行の古い回の後書き、並列実行の利用枠と古い計器、決定論的ハーネスへの流れを security.md に追記した。"
+    }
+  ]
+}

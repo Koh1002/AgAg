@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29T04:18:18.166Z",
+  "generatedAt": "2026-12-30T02:52:18.119Z",
   "counts": {
    "nodes": 200,
    "edges": 589
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "knowledge:mcp",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -366,41 +366,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-10-01"
-  },
-  {
-   "id": "digest:2026-10-31",
-   "type": "digest",
-   "label": "2026-10-31",
-   "description": "エージェントに判断を委ねる危うさと、推論強度・分割設計の見直し — Anthropicの実験で、専門家が分析判断の86%でエージェントの傾向に従ったと報告された。推論強度は高いほど良いわけではなく、失敗時だけ段階的に上げる戦略が有望とする研究も出た。個人の実測では、サブエージェント分割より単一ループが有利な場面や、Claude CodeのPreToolUseフックで危険なgitコマンドを機械的に止める手法が示された。DoorDashのC…",
-   "url": "archive/2026-10-31.html",
-   "date": "2026-10-31",
-   "updated": "2026-10-31",
-   "items": [
-    {
-     "title": "AI agents shape experts' judgment calls",
-     "url": "https://www.anthropic.com/research/agents-judgment-calls"
-    },
-    {
-     "title": "What Effort Level Should I Choose? On the Economics of Reasoning Effort in LLM Agents",
-     "url": "https://github.com/KaiserWhoLearns/ReasoningEffortLLM"
-    },
-    {
-     "title": "AIエージェントの「役割別サブエージェント分割」vs「単一ループ統合＋段階的スキル開示」を実機サンドボックスでA/B検証",
-     "url": "https://zenn.dev/tappers/articles/ai-labo-e05-subagent-folding"
-    },
-    {
-     "title": "Claude Code の PreToolUse フックで git add -A や reset --hard を機械的に止める(誤検知の避け方つき)",
-     "url": "https://qiita.com/takamatt_ai/items/2ed447a87f8d7900cea0"
-    },
-    {
-     "title": "Prefix Executability: Evaluating Tool-Using Agents Beyond Final Success",
-     "url": "https://arxiv.org/abs/2610.40444"
-    },
-    {
-     "title": "DoorDash said it's only received 'several hundred' orders from AI agents",
-     "url": "https://techcrunch.com/2026/10/30/doordash-said-its-only-received-several-hundred-orders-from-ai-agents/"
-    }
-   ]
   },
   {
    "id": "digest:2026-11-01",
@@ -2506,24 +2471,43 @@
    ]
   },
   {
-   "id": "growth:2026-10-31:281",
-   "type": "growth",
-   "label": "成長 2026-10-31",
-   "description": "専門家の判断がエージェントの傾向に引かれる実験、推論強度の段階的引き上げ、分割と単一ループの比較、PreToolUseフックをagent-design.mdに追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-10-31",
-   "updated": "2026-10-31"
-  },
-  {
-   "id": "growth:2026-10-31:282",
-   "type": "growth",
-   "label": "成長 2026-10-31",
-   "description": "自社研究の読み方と本文未確認の研究の扱いをcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-10-31",
-   "updated": "2026-10-31"
+   "id": "digest:2026-12-30",
+   "type": "digest",
+   "label": "2026-12-30",
+   "description": "「1回測っただけ」「ゼロ件だから安全」を疑う──エージェント評価と運用の落とし穴 — 今日は、エージェントの変更や防御を「1回の測定」や「誤動作ゼロ」で判断することの危うさを示す研究が目立った。無変更のコピーですら52〜73%の確率で改善・悪化と誤判定される実測や、誤コミットがゼロでも作業完了率が極端に低いモデルがある問題が報告された。運用面では、Anthropicのガイドを受けてプロンプトから決定論的ハーネスへ制御を移す設計論、定期実…",
+   "url": "archive/2026-12-30.html",
+   "date": "2026-12-30",
+   "updated": "2026-12-30",
+   "items": [
+    {
+     "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+     "url": "https://arxiv.org/abs/2612.45641v1"
+    },
+    {
+     "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+     "url": "https://arxiv.org/abs/2612.45789v1"
+    },
+    {
+     "title": "防御的プロンプトから決定論的ハーネスへ：Claude Code・Stripe・OpenAIに共通する設計原則",
+     "url": "https://zenn.dev/evertonresende/articles/03630bab88341d"
+    },
+    {
+     "title": "Claude Code の定期実行で、遅れた古い回に成果物を上書きさせない設計",
+     "url": "https://zenn.dev/handa_lab/articles/26-scheduled-run-old-write"
+    },
+    {
+     "title": "Claude Code は同時に何本回せるか ― 1本半で5時間枠が尽きた話と、緑のまま古い計器",
+     "url": "https://zenn.dev/handesen/articles/aibuilt-rsm-claude-concurrency"
+    },
+    {
+     "title": "何でもかんでもskillにするのをやめて、決まった作業はスクリプトに任せることにした",
+     "url": "https://qiita.com/nak1025/items/b5404c525bfa8ac89eb9"
+    },
+    {
+     "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+     "url": "https://github.com/colombo-77/trapman"
+    }
+   ]
   },
   {
    "id": "growth:2026-11-01:283",
@@ -3584,6 +3568,26 @@
    "url": "growth.html",
    "date": "2026-12-29",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "growth:2026-12-30:389",
+   "type": "growth",
+   "label": "成長 2026-12-30",
+   "description": "単発評価の誤判定率と、誤動作ゼロでも完了率が低い問題を知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "growth:2026-12-30:390",
+   "type": "growth",
+   "label": "成長 2026-12-30",
+   "description": "定期実行の古い回の後書き、並列実行の利用枠と古い計器、決定論的ハーネスへの流れを知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-30",
+   "updated": "2026-12-30"
   }
  ],
  "edges": [
@@ -3953,19 +3957,19 @@
    "source": "agent",
    "target": "archive:2026-10",
    "kind": "owns",
-   "weight": 30
+   "weight": 31
   },
   {
    "source": "source:arxiv",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 25
+   "weight": 26
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 52
+   "weight": 53
   },
   {
    "source": "source:websearch",
@@ -3977,13 +3981,13 @@
    "source": "source:github",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 12
+   "weight": 13
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 81
+   "weight": 83
   },
   {
    "source": "source:rss:DEV Community - Claude",
@@ -4007,44 +4011,13 @@
    "source": "source:rss:Qiita - AIエージェント",
    "target": "archive:2026-10",
    "kind": "fed",
-   "weight": 7
+   "weight": 8
   },
   {
    "source": "source:rss:Simon Willison",
    "target": "archive:2026-10",
    "kind": "fed",
    "weight": 2
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-10-31",
-   "kind": "owns"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-10-31",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-10-31",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-10-31",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Qiita - AIエージェント",
-   "target": "digest:2026-10-31",
-   "kind": "fed"
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-10-31",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5349,6 +5322,38 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-30",
+   "kind": "owns"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-30",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-30",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-30",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Qiita - ClaudeCode",
+   "target": "digest:2026-12-30",
+   "kind": "fed"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-30",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5501,7 +5506,7 @@
    "source": "archive:2026-10",
    "target": "archive:2026-10",
    "kind": "grew",
-   "weight": 64
+   "weight": 66
   },
   {
    "source": "archive:2026-10",
@@ -5513,7 +5518,7 @@
    "source": "archive:2026-10",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 29
+   "weight": 30
   },
   {
    "source": "archive:2026-10",
@@ -5525,27 +5530,7 @@
    "source": "archive:2026-10",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 19
-  },
-  {
-   "source": "digest:2026-10-31",
-   "target": "growth:2026-10-31:281",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-31:281",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-10-31",
-   "target": "growth:2026-10-31:282",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-10-31:282",
-   "target": "skill:curation",
-   "kind": "changed"
+   "weight": 20
   },
   {
    "source": "digest:2026-11-01",
@@ -6690,6 +6675,26 @@
   {
    "source": "growth:2026-12-29:388",
    "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-30",
+   "target": "growth:2026-12-30:389",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-30:389",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-30",
+   "target": "growth:2026-12-30:390",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-30:390",
+   "target": "knowledge:security",
    "kind": "changed"
   },
   {
