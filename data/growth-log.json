@@ -3157,5 +3157,21 @@
     "files": [
       "agent/knowledge/security.md"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "knowledge",
+    "description": "ガードレール回避、サイレント障害での回復力の過大評価、マルチエージェントと多数決の比較を知識に追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "skill",
+    "description": "growth-scan.md に、拒否・失敗の返し方を点検する着眼点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

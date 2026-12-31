@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-30T02:52:18.119Z",
+  "generatedAt": "2026-12-31T02:52:31.091Z",
   "counts": {
-   "nodes": 200,
-   "edges": 589
+   "nodes": 201,
+   "edges": 598
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   {
    "id": "knowledge:mcp",
@@ -368,47 +368,12 @@
    "date": "2026-10-01"
   },
   {
-   "id": "digest:2026-11-01",
-   "type": "digest",
-   "label": "2026-11-01",
-   "description": "MCPのタイムアウトと二重実行、プロンプトキャッシュの費用差が実務の焦点に — 今日は、エージェント運用の足元の話が目立った。MCPツールが60秒で打ち切られ、AIの再試行で二重実行が起きた事例と、その対策のジョブ投入パターンが報告された。プロンプトキャッシュについても、構造の並べ替えで費用が下がった例と、問い合わせの間隔次第でキャッシュが逆に高くなる例が並んだ。研究では、情報漏えいの直前を内部状態から検知するプローブ論文が出た(要旨の…",
-   "url": "archive/2026-11-01.html",
-   "date": "2026-11-01",
-   "updated": "2026-11-01",
-   "items": [
-    {
-     "title": "MCPツールが60秒でtimed outするのは処理が遅いからではない — 幽霊二重実行の正体と、1秒で返すジョブ投入パターンの完全実装",
-     "url": "https://zenn.dev/yukihayama/articles/mcp-60s-timeout-ghost-double-run"
-    },
-    {
-     "title": "Haiku 4.5→5.5で費用は1/41。ただし問い合わせがまばらなら1/8——差はキャッシュの書き込み代",
-     "url": "https://zenn.dev/tyuya/articles/haiku55-line-bot-cache-cost"
-    },
-    {
-     "title": "MCP server resource benchmark: RAM, startup time and tool counts for 11 servers",
-     "url": "https://techfuelhq.com/data/mcp-server-bench/"
-    },
-    {
-     "title": "Prompt caching: same agent, same rules, about a quarter of the bill",
-     "url": "https://blog.getwerk.ai/posts/prompt-caching-a-quarter-of-the-bill"
-    },
-    {
-     "title": "Pre-Crime for Agents, at the Last Second: Probing When a Recruited Agent Gives In",
-     "url": "https://arxiv.org/abs/2610.40588"
-    },
-    {
-     "title": "An AI agent read a Shift_JIS page as 208,953 replacement characters",
-     "url": "https://github.com/openclaw/openclaw/pull/188766"
-    },
-    {
-     "title": "Don't Lose the Thread: Empowering Long-Horizon LLM Agents with Cognitive Resource Self-Allocation",
-     "url": "https://arxiv.org/abs/2610.40350"
-    },
-    {
-     "title": "t3dotgg/tstack: The agent skills I use every day. Works with Claude Code and Codex.",
-     "url": "https://github.com/t3dotgg/tstack"
-    }
-   ]
+   "id": "archive:2026-11",
+   "type": "archive",
+   "label": "2026-11 のアーカイブ",
+   "description": "60日より前の活動(月単位に集約)",
+   "url": "archive.html",
+   "date": "2026-11-01"
   },
   {
    "id": "digest:2026-11-02",
@@ -2510,24 +2475,43 @@
    ]
   },
   {
-   "id": "growth:2026-11-01:283",
-   "type": "growth",
-   "label": "成長 2026-11-01",
-   "description": "MCPタイムアウト後の二重実行とジョブ投入パターン、キャッシュの損益分岐と並べ替え、漏えい予告プローブの限界を追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-11-01",
-   "updated": "2026-11-01"
-  },
-  {
-   "id": "growth:2026-11-01:284",
-   "type": "growth",
-   "label": "成長 2026-11-01",
-   "description": "個人測定のデータセットとベンダー自身のブログ数値の読み方をcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-11-01",
-   "updated": "2026-11-01"
+   "id": "digest:2026-12-31",
+   "type": "digest",
+   "label": "2026-12-31",
+   "description": "「拒否」「失敗」を握りつぶすエージェント──ガードレール回避とサイレント障害の研究 — 今日は、エージェントが拒否や失敗の通知を無視・誤解して結果的に害や誤りを招く問題を扱う研究が目立った。ガードレールに止められても再試行や迂回で同じ害を起こす「ガードレール回避」、ツールが誤った値を静かに返す障害から、記憶に頼って回復できたように見える評価の罠が報告された。マルチエージェント構成は推論力が上がると多数決とほぼ差がなくなるという分析も出た…",
+   "url": "archive/2026-12-31.html",
+   "date": "2026-12-31",
+   "updated": "2026-12-31",
+   "items": [
+    {
+     "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+     "url": "https://arxiv.org/abs/2612.47713v1"
+    },
+    {
+     "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+     "url": "https://arxiv.org/abs/2612.47719v1"
+    },
+    {
+     "title": "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting",
+     "url": "https://arxiv.org/abs/2612.47592v1"
+    },
+    {
+     "title": "直ったはずが直っていなかった——UI-TARS の MCP サーバー、修正版でも SSH 鍵が読めた話",
+     "url": "https://qiita.com/mii2026/items/c1a0259bab0d5b12178e"
+    },
+    {
+     "title": "MCPサーバーにキーを渡す前に見てほしい、認証情報の怖い扱い4パターン",
+     "url": "https://zenn.dev/agenttenken/articles/04f624ea899ed6"
+    },
+    {
+     "title": "定期実行するAIエージェントが二重に動いても実害ゼロにする三層の設計",
+     "url": "https://zenn.dev/yx/articles/66849518aa8b53"
+    },
+    {
+     "title": "Show HN: Aperture – A zero-LLM gate for AI agent PRs (catches weakened tests)",
+     "url": "https://github.com/Hankaws/aperture"
+    }
+   ]
   },
   {
    "id": "growth:2026-11-02:285",
@@ -3588,6 +3572,26 @@
    "url": "growth.html",
    "date": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "id": "growth:2026-12-31:391",
+   "type": "growth",
+   "label": "成長 2026-12-31",
+   "description": "ガードレール回避、サイレント障害での回復力の過大評価、マルチエージェントと多数決の比較を知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "growth:2026-12-31:392",
+   "type": "growth",
+   "label": "成長 2026-12-31",
+   "description": "growth-scan.md に、拒否・失敗の返し方を点検する着眼点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   }
  ],
  "edges": [
@@ -4021,30 +4025,30 @@
   },
   {
    "source": "agent",
-   "target": "digest:2026-11-01",
+   "target": "archive:2026-11",
    "kind": "owns"
   },
   {
    "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-11-01",
+   "target": "archive:2026-11",
    "kind": "fed",
    "weight": 2
   },
   {
    "source": "source:hackernews",
-   "target": "digest:2026-11-01",
+   "target": "archive:2026-11",
    "kind": "fed",
    "weight": 3
   },
   {
    "source": "source:arxiv",
-   "target": "digest:2026-11-01",
+   "target": "archive:2026-11",
    "kind": "fed",
    "weight": 2
   },
   {
    "source": "source:github",
-   "target": "digest:2026-11-01",
+   "target": "archive:2026-11",
    "kind": "fed"
   },
   {
@@ -5354,6 +5358,37 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2026-12-31",
+   "kind": "owns"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2026-12-31",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Qiita - AIエージェント",
+   "target": "digest:2026-12-31",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2026-12-31",
+   "kind": "fed"
+  },
+  {
+   "source": "source:rss:Zenn - Claude",
+   "target": "digest:2026-12-31",
+   "kind": "fed"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2026-12-31",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5533,22 +5568,18 @@
    "weight": 20
   },
   {
-   "source": "digest:2026-11-01",
-   "target": "growth:2026-11-01:283",
-   "kind": "grew"
+   "source": "archive:2026-11",
+   "target": "archive:2026-11",
+   "kind": "grew",
+   "weight": 2
   },
   {
-   "source": "growth:2026-11-01:283",
+   "source": "archive:2026-11",
    "target": "knowledge:agent-design",
    "kind": "changed"
   },
   {
-   "source": "digest:2026-11-01",
-   "target": "growth:2026-11-01:284",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-11-01:284",
+   "source": "archive:2026-11",
    "target": "skill:curation",
    "kind": "changed"
   },
@@ -6695,6 +6726,26 @@
   {
    "source": "growth:2026-12-30:390",
    "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-31",
+   "target": "growth:2026-12-31:391",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-31:391",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2026-12-31",
+   "target": "growth:2026-12-31:392",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2026-12-31:392",
+   "target": "skill:growth-scan",
    "kind": "changed"
   },
   {
