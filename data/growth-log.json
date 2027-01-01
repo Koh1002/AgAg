@@ -3173,5 +3173,21 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "knowledge",
+    "description": "名義分離、間接インジェクションと囮ページ、モデル挙動変化の報告を知識に追記した。",
+    "files": [
+      "agent/knowledge/security.md"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "skill",
+    "description": "growth-scan.md に、単発報告を再現条件つきで扱う着眼点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]

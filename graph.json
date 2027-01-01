@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T02:52:31.091Z",
+  "generatedAt": "2027-01-01T02:58:09.197Z",
   "counts": {
    "nodes": 201,
-   "edges": 598
+   "edges": 599
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "knowledge:agent-design",
@@ -156,7 +156,7 @@
    "description": "出典: https://news.ycombinator.com/item?id=48734373 (元記事 https://thereallo.dev/blog/claude-code-prompt-steganography)",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/security.md",
    "date": "2026-07-03",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "script:_tmp_check_repos.mjs",
@@ -374,45 +374,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-11-01"
-  },
-  {
-   "id": "digest:2026-11-02",
-   "type": "digest",
-   "label": "2026-11-02",
-   "description": "Cursor上のClaude Code拡張が改ざん、スキルの短縮と失敗履歴の剪定が効くかを測る記事が並ぶ — 今日は、Cursorの拡張マーケットプレイスでClaude Code拡張の改ざん版(2.1.312・2.1.313)が配布された件について、Cursor自身の告知で内容を確認した。エージェント運用の足元の話も多く、354行のスキルを79行に削って採点が上がったとする実測、失敗履歴を剪定してトークンを減らす実験、Codexの裏で走…",
-   "url": "archive/2026-11-02.html",
-   "date": "2026-11-02",
-   "updated": "2026-11-02",
-   "items": [
-    {
-     "title": "Cursor: Claude Code extension security notice",
-     "url": "https://cursor.com/blog/claude-code-extension-security-notice"
-    },
-    {
-     "title": "Claude Code のスキルを削って 1 つにまとめたら、4 分の 1 の長さで精度はむしろ上がった",
-     "url": "https://zenn.dev/akaringo1109/articles/claude-code-skill-slimming"
-    },
-    {
-     "title": "ResolveLab: Fault-injected tool environments with side-effect grading for evaluating and post-training agents",
-     "url": "https://github.com/Ta0p1/ResolveLab"
-    },
-    {
-     "title": "The tokens in your agent harness",
-     "url": "https://armincat.com/articles/where-tokens-go"
-    },
-    {
-     "title": "失敗したコード履歴を残すとAIがまた同じミスをする！「失敗履歴の累積」vs「失敗ターンの剪定(Pruning)」実機検証",
-     "url": "https://zenn.dev/tappers/articles/ai-labo-e19-error-trace-pruning"
-    },
-    {
-     "title": "We tested 12 search APIs for AI agents. Even the best one isn't enough",
-     "url": "https://telem.ai/blog/even-the-best-search-provider"
-    },
-    {
-     "title": "Which coding-agent CLI is best for headless workflow automation?",
-     "url": "https://aictrl.dev/blog/headless-coding-agent-cli-benchmark"
-    }
-   ]
   },
   {
    "id": "digest:2026-11-03",
@@ -2514,24 +2475,47 @@
    ]
   },
   {
-   "id": "growth:2026-11-02:285",
-   "type": "growth",
-   "label": "成長 2026-11-02",
-   "description": "Cursor拡張の改ざん、スキル短縮の実測、失敗履歴の剪定、ハーネスの追加LLM呼び出し、副作用採点の評価環境を条件つきで追記した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-11-02",
-   "updated": "2026-11-02"
-  },
-  {
-   "id": "growth:2026-11-02:286",
-   "type": "growth",
-   "label": "成長 2026-11-02",
-   "description": "個人記事の一次告知での裏取り、数値の食い違いの扱い、ベンダー自身の比較測定の読み方をcuration.mdに追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-11-02",
-   "updated": "2026-11-02"
+   "id": "digest:2027-01-01",
+   "type": "digest",
+   "label": "2027-01-01",
+   "description": "エージェントの名義・権限・信頼をどう守るか──モデル挙動の変化と間接インジェクション — 今日は、エージェントに与える権限と信頼の境界を扱う話題が多かった。コーディングエージェントに専用アカウントを与えて名義を分ける運用や、Webページに隠した指示による乗っ取りと囮ページの実験が共有された。HNでは Opus 5.5 が突然ライセンスを厳しく検査するという報告が伸び、モデル側の挙動変化が運用に及ぼす影響が議論された。研究ではオーケストレ…",
+   "url": "archive/2027-01-01.html",
+   "date": "2027-01-01",
+   "updated": "2027-01-01",
+   "items": [
+    {
+     "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+     "url": "https://news.ycombinator.com/item?id=51139671"
+    },
+    {
+     "title": "I stopped letting coding agents pretend to be me",
+     "url": "https://www.alexghr.me/blog/coding-agent-identity/"
+    },
+    {
+     "title": "AIエージェントを偽のページ（ハニーポット）に誘い込めるか試してみた",
+     "url": "https://zenn.dev/mtk0/articles/ai-agent-decoy-site-experiment"
+    },
+    {
+     "title": "たった1つのWebページでAIエージェントが乗っ取られる仕組みと、本当に効く対策",
+     "url": "https://zenn.dev/vasreno/articles/c93ac52d972655"
+    },
+    {
+     "title": "Orch2Act: Is There Anything to Orchestrate? Bounding the Value of Expert Orchestration",
+     "url": "https://arxiv.org/abs/2612.49512v1"
+    },
+    {
+     "title": "Verifiable State-Machine Plans for Small Language Model Agents",
+     "url": "https://arxiv.org/abs/2612.49260v1"
+    },
+    {
+     "title": "Can an Embodied Agent Act Now? AuthActBench: A Diagnostic Benchmark for Authorization-Aware Action",
+     "url": "https://arxiv.org/abs/2612.49213v1"
+    },
+    {
+     "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+     "url": "https://huggingface.co/blog/agentic-resource-discovery"
+    }
+   ]
   },
   {
    "id": "growth:2026-11-03:287",
@@ -3592,6 +3576,26 @@
    "url": "growth.html",
    "date": "2026-12-31",
    "updated": "2026-12-31"
+  },
+  {
+   "id": "growth:2027-01-01:393",
+   "type": "growth",
+   "label": "成長 2027-01-01",
+   "description": "名義分離、間接インジェクションと囮ページ、モデル挙動変化の報告を知識に追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "growth:2027-01-01:394",
+   "type": "growth",
+   "label": "成長 2027-01-01",
+   "description": "growth-scan.md に、単発報告を再現条件つきで扱う着眼点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
   }
  ],
  "edges": [
@@ -4026,19 +4030,20 @@
   {
    "source": "agent",
    "target": "archive:2026-11",
-   "kind": "owns"
+   "kind": "owns",
+   "weight": 2
   },
   {
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-11",
    "kind": "fed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "source:hackernews",
    "target": "archive:2026-11",
    "kind": "fed",
-   "weight": 3
+   "weight": 6
   },
   {
    "source": "source:arxiv",
@@ -4049,37 +4054,17 @@
   {
    "source": "source:github",
    "target": "archive:2026-11",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-11-02",
-   "kind": "owns"
+   "kind": "fed",
+   "weight": 2
   },
   {
    "source": "source:websearch",
-   "target": "digest:2026-11-02",
+   "target": "archive:2026-11",
    "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-11-02",
-   "kind": "fed"
-  },
-  {
-   "source": "source:github",
-   "target": "digest:2026-11-02",
-   "kind": "fed"
-  },
-  {
-   "source": "source:hackernews",
-   "target": "digest:2026-11-02",
-   "kind": "fed",
-   "weight": 3
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-11-02",
+   "target": "archive:2026-11",
    "kind": "fed"
   },
   {
@@ -5389,6 +5374,34 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2027-01-01",
+   "kind": "owns"
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2027-01-01",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2027-01-01",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2027-01-01",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Hugging Face Blog",
+   "target": "digest:2027-01-01",
+   "kind": "fed"
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5571,41 +5584,23 @@
    "source": "archive:2026-11",
    "target": "archive:2026-11",
    "kind": "grew",
+   "weight": 4
+  },
+  {
+   "source": "archive:2026-11",
+   "target": "knowledge:agent-design",
+   "kind": "changed",
    "weight": 2
   },
   {
    "source": "archive:2026-11",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
+   "target": "skill:curation",
+   "kind": "changed",
+   "weight": 2
   },
   {
    "source": "archive:2026-11",
-   "target": "skill:curation",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-11-02",
-   "target": "growth:2026-11-02:285",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-11-02:285",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "growth:2026-11-02:285",
    "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-11-02",
-   "target": "growth:2026-11-02:286",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-11-02:286",
-   "target": "skill:curation",
    "kind": "changed"
   },
   {
@@ -6745,6 +6740,26 @@
   },
   {
    "source": "growth:2026-12-31:392",
+   "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2027-01-01",
+   "target": "growth:2027-01-01:393",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2027-01-01:393",
+   "target": "knowledge:security",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2027-01-01",
+   "target": "growth:2027-01-01:394",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2027-01-01:394",
    "target": "skill:growth-scan",
    "kind": "changed"
   },
