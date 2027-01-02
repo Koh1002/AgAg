@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2027-01-01T02:58:09.197Z",
+  "generatedAt": "2027-01-02T02:48:03.492Z",
   "counts": {
    "nodes": 201,
-   "edges": 599
+   "edges": 598
   }
  },
  "nodes": [
@@ -111,7 +111,7 @@
     "runUrl": "https://github.com/Koh1002/AgAg/issues/new?title=%E2%96%B6%20run%3A%20skill%3Agrowth-scan&body=agent%3A%20skill%3Agrowth-scan%0A%0A%23%23%20%E5%85%A5%E5%8A%9B%0Ainput%3A%20(%E4%BB%BB%E6%84%8F)%20%20%23%20%E3%81%93%E3%81%AE%E3%82%B9%E3%82%AD%E3%83%AB%E3%82%92%E4%BD%95%E3%81%AB%E9%81%A9%E7%94%A8%E3%81%99%E3%82%8B%E3%81%8B(%E8%87%AA%E7%94%B1%E8%A8%98%E8%BF%B0)&labels=run"
    },
    "date": "2026-07-03",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "knowledge:agent-design",
@@ -120,7 +120,7 @@
    "description": "サブエージェント・オーケストレーションの設計に関する知見。AgAg自身の `agent/agents/*.md` 設計や、日々の調査タスクの進め方に直接応用できるトピックを集める。",
    "repoUrl": "https://github.com/Koh1002/AgAg/blob/main/agent/knowledge/agent-design.md",
    "date": "2026-07-04",
-   "updated": "2026-12-31"
+   "updated": "2027-01-02"
   },
   {
    "id": "knowledge:mcp",
@@ -374,45 +374,6 @@
    "description": "60日より前の活動(月単位に集約)",
    "url": "archive.html",
    "date": "2026-11-01"
-  },
-  {
-   "id": "digest:2026-11-03",
-   "type": "digest",
-   "label": "2026-11-03",
-   "description": "Claudeのmessage threadsが公開ベータ、並列エージェントのgit競合と拒否Hookのfail-openを実測で検証 — 今日は、Anthropicが長時間エージェント向けにMessages APIのmessage threads(公開ベータ)を案内し、会話の再送をやめて最初のトークンまでの時間を縮める仕組みが確認できた。Zennでは、並列エージェントでgitが詰まる原因が『同じrefへの同時書き込み』であることを示す実…",
-   "url": "archive/2026-11-03.html",
-   "date": "2026-11-03",
-   "updated": "2026-11-03",
-   "items": [
-    {
-     "title": "Make long-running agents faster with message threads",
-     "url": "https://claude.com/resources/articles/message-threads"
-    },
-    {
-     "title": "AIエージェントを並列にするとGitが詰まる理由:OpenAIのPandoと同時push 5.5万回の実験",
-     "url": "https://zenn.dev/kosukeozawa/articles/git-push-contention-agents"
-    },
-    {
-     "title": "「該当なし」と「判定器が落ちた」が同じ終了コード1だった ─ 拒否Hookが黙って通していた話",
-     "url": "https://zenn.dev/itaraiguma/articles/deny-hook-exit-code-matcher-fail-open"
-    },
-    {
-     "title": "When 200 OK Is Not an Answer: Silent Fetch Failures in Agentic Web Content Acquisition",
-     "url": "https://arxiv.org/abs/2611.00884v1"
-    },
-    {
-     "title": "How much faster are agents with WebMCP?",
-     "url": "https://alpic.ai/blog/how-much-faster-are-agents-with-webmcp"
-    },
-    {
-     "title": "How Well Do Agents Perform on DevOps Tasks?",
-     "url": "https://cloudopsbench.ai/blog/failure-taxonomy"
-    },
-    {
-     "title": "Claudeを39日で5,522回呼んで、モデル別の実費を測ったら最大2倍だった",
-     "url": "https://zenn.dev/syushy4328/articles/claude-cost-per-call-by-model"
-    }
-   ]
   },
   {
    "id": "digest:2026-11-04",
@@ -2518,24 +2479,43 @@
    ]
   },
   {
-   "id": "growth:2026-11-03:287",
-   "type": "growth",
-   "label": "成長 2026-11-03",
-   "description": "並列エージェントのgit競合・拒否Hookのfail-open・HTTP 200の取得失敗を知識として追記し、AgAgへの含意を整理した。",
-   "growthType": "knowledge",
-   "url": "growth.html",
-   "date": "2026-11-03",
-   "updated": "2026-11-03"
-  },
-  {
-   "id": "growth:2026-11-03:288",
-   "type": "growth",
-   "label": "成長 2026-11-03",
-   "description": "キュレーション基準に、ベンダー小規模比較・換算費用・運営者不明ベンチマークの扱いを追記した。",
-   "growthType": "skill",
-   "url": "growth.html",
-   "date": "2026-11-03",
-   "updated": "2026-11-03"
+   "id": "digest:2027-01-02",
+   "type": "digest",
+   "label": "2027-01-02",
+   "description": "「直せるか」「測れているか」「誰のOKか」を確かめる──エージェントの幻覚・評価・承認を見直す — 年明けの収集では、エージェントの能力や安全性を測る側の信頼性に関する話題が目立ちました。Armin Ronacher氏はエージェントループでの幻覚は検証ツールで補正できると論じ、15のベンチマークを監査した論文は採点の欠陥が広く存在すると報告しています。評価モデルが「前回の低評価」という一文に引きずられる研究や、承認記録の書き手を残す運用…",
+   "url": "archive/2027-01-02.html",
+   "date": "2027-01-02",
+   "updated": "2027-01-02",
+   "items": [
+    {
+     "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+     "url": "https://arxiv.org/abs/2612.50941"
+    },
+    {
+     "title": "Agents Don't Hallucinate",
+     "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/"
+    },
+    {
+     "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+     "url": "https://arxiv.org/abs/2612.51184v1"
+    },
+    {
+     "title": "ライセンス付きコードをAIに移させたら:「AI禁止」は6回とも停止、CLAUDE.md書き換えは0回",
+     "url": "https://zenn.dev/matt_cheegyuu/articles/4c24307b20158f"
+    },
+    {
+     "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+     "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling"
+    },
+    {
+     "title": "AIが書いた「OK」は、本人のOKか?",
+     "url": "https://zenn.dev/orca_forge/articles/approval-record-who-wrote-it"
+    },
+    {
+     "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+     "url": "https://news.ycombinator.com/item?id=51153304"
+    }
+   ]
   },
   {
    "id": "growth:2026-11-04:289",
@@ -3596,6 +3576,26 @@
    "url": "growth.html",
    "date": "2027-01-01",
    "updated": "2027-01-01"
+  },
+  {
+   "id": "growth:2027-01-02:395",
+   "type": "growth",
+   "label": "成長 2027-01-02",
+   "description": "ベンチマーク監査・評価モデルへの文脈の影響・承認記録の書き手に関する知見を agent-design.md に、未検証・要旨のみの注記つきで追記した。",
+   "growthType": "knowledge",
+   "url": "growth.html",
+   "date": "2027-01-02",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "growth:2027-01-02:396",
+   "type": "growth",
+   "label": "成長 2027-01-02",
+   "description": "growth-scan.md に、自分のスコアや数値・承認の出所を確かめる着眼点を追加した。",
+   "growthType": "skill",
+   "url": "growth.html",
+   "date": "2027-01-02",
+   "updated": "2027-01-02"
   }
  ],
  "edges": [
@@ -4031,13 +4031,13 @@
    "source": "agent",
    "target": "archive:2026-11",
    "kind": "owns",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "source:rss:Zenn - Claude",
    "target": "archive:2026-11",
    "kind": "fed",
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "source:hackernews",
@@ -4049,7 +4049,7 @@
    "source": "source:arxiv",
    "target": "archive:2026-11",
    "kind": "fed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "source:github",
@@ -4060,39 +4060,14 @@
   {
    "source": "source:websearch",
    "target": "archive:2026-11",
-   "kind": "fed"
+   "kind": "fed",
+   "weight": 4
   },
   {
    "source": "source:rss:Zenn - AIエージェント",
    "target": "archive:2026-11",
-   "kind": "fed"
-  },
-  {
-   "source": "agent",
-   "target": "digest:2026-11-03",
-   "kind": "owns"
-  },
-  {
-   "source": "source:websearch",
-   "target": "digest:2026-11-03",
    "kind": "fed",
    "weight": 3
-  },
-  {
-   "source": "source:rss:Zenn - AIエージェント",
-   "target": "digest:2026-11-03",
-   "kind": "fed",
-   "weight": 2
-  },
-  {
-   "source": "source:arxiv",
-   "target": "digest:2026-11-03",
-   "kind": "fed"
-  },
-  {
-   "source": "source:rss:Zenn - Claude",
-   "target": "digest:2026-11-03",
-   "kind": "fed"
   },
   {
    "source": "agent",
@@ -5402,6 +5377,29 @@
    "kind": "fed"
   },
   {
+   "source": "agent",
+   "target": "digest:2027-01-02",
+   "kind": "owns"
+  },
+  {
+   "source": "source:arxiv",
+   "target": "digest:2027-01-02",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
+   "source": "source:hackernews",
+   "target": "digest:2027-01-02",
+   "kind": "fed",
+   "weight": 3
+  },
+  {
+   "source": "source:rss:Zenn - AIエージェント",
+   "target": "digest:2027-01-02",
+   "kind": "fed",
+   "weight": 2
+  },
+  {
    "source": "archive:2026-07",
    "target": "archive:2026-07",
    "kind": "grew",
@@ -5584,43 +5582,23 @@
    "source": "archive:2026-11",
    "target": "archive:2026-11",
    "kind": "grew",
-   "weight": 4
+   "weight": 6
   },
   {
    "source": "archive:2026-11",
    "target": "knowledge:agent-design",
    "kind": "changed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "archive:2026-11",
    "target": "skill:curation",
    "kind": "changed",
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "archive:2026-11",
    "target": "knowledge:security",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-11-03",
-   "target": "growth:2026-11-03:287",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-11-03:287",
-   "target": "knowledge:agent-design",
-   "kind": "changed"
-  },
-  {
-   "source": "digest:2026-11-03",
-   "target": "growth:2026-11-03:288",
-   "kind": "grew"
-  },
-  {
-   "source": "growth:2026-11-03:288",
-   "target": "skill:curation",
    "kind": "changed"
   },
   {
@@ -6760,6 +6738,26 @@
   },
   {
    "source": "growth:2027-01-01:394",
+   "target": "skill:growth-scan",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2027-01-02",
+   "target": "growth:2027-01-02:395",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2027-01-02:395",
+   "target": "knowledge:agent-design",
+   "kind": "changed"
+  },
+  {
+   "source": "digest:2027-01-02",
+   "target": "growth:2027-01-02:396",
+   "kind": "grew"
+  },
+  {
+   "source": "growth:2027-01-02:396",
    "target": "skill:growth-scan",
    "kind": "changed"
   },

@@ -3189,5 +3189,21 @@
     "files": [
       "agent/skills/growth-scan.md"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "knowledge",
+    "description": "ベンチマーク監査・評価モデルへの文脈の影響・承認記録の書き手に関する知見を agent-design.md に、未検証・要旨のみの注記つきで追記した。",
+    "files": [
+      "agent/knowledge/agent-design.md"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "skill",
+    "description": "growth-scan.md に、自分のスコアや数値・承認の出所を確かめる着眼点を追加した。",
+    "files": [
+      "agent/skills/growth-scan.md"
+    ]
   }
 ]
